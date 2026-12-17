@@ -2,6 +2,9 @@
 
 Run from the repo root:
 
+python src/build_title_roles.py
+python src/build_title_roles.py --postings "data/linkedin_job_postings_2023-2024.csv" --alt-titles "data/reference/onet/onet_job_titles.csv" --occupations "data/reference/onet/occupation_data.csv"
+
     python src/build_title_roles.py
     python src/build_title_roles.py --postings data/other_postings.csv
     python src/build_title_roles.py --similar
@@ -35,18 +38,40 @@ import re
 import sys
 from collections import Counter
 from pathlib import Path
+from config import DEFAULT_POSTINGS
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_POSTINGS = REPO_ROOT / "data" / "linkedin_job_postings_2023-2024.csv"
 DEFAULT_ALT_TITLES = REPO_ROOT / "data" / "reference" / "onet" / "onet_job_titles.csv"
 DEFAULT_OCCUPATIONS = REPO_ROOT / "data" / "reference" / "onet" / "occupation_data.csv"
 DEFAULT_OVERRIDES = REPO_ROOT / "data" / "reference" / "title_overrides.csv"
 DEFAULT_MAPPING = REPO_ROOT / "data" / "title_roles.csv"
 
 # words dropped from a title before matching, they never decide the level
-_TITLE_LEVEL_WORDS = {"senior", "sr", "junior", "jr", "lead", "principal", "staff", "associate", "entry", "level"}
+_TITLE_LEVEL_WORDS = {
+    "senior",
+    "sr",
+    "junior",
+    "jr",
+    "lead",
+    "principal",
+    "staff",
+    "associate",
+    "entry",
+    "level",
+}
 _TITLE_LEVEL_SUFFIXES = {"i", "ii", "iii", "iv", "v", "1", "2", "3", "4", "5"}
-_TITLE_NOISE = {"remote", "hybrid", "onsite", "contract", "contractor", "temporary", "temp", "fulltime", "parttime"}
+_TITLE_NOISE = {
+    "remote",
+    "hybrid",
+    "onsite",
+    "contract",
+    "contractor",
+    "temporary",
+    "temp",
+    "fulltime",
+    "parttime",
+}
+
 
 
 def _clean_words(text):
@@ -57,7 +82,10 @@ def _clean_words(text):
     words = [w for w in text.split() if w.lower() not in _TITLE_NOISE]
     while words and words[0].lower() in _TITLE_LEVEL_WORDS:
         words.pop(0)
-    while words and (words[-1].lower() in _TITLE_LEVEL_SUFFIXES or words[-1].lower() in _TITLE_LEVEL_WORDS):
+    while words and (
+        words[-1].lower() in _TITLE_LEVEL_SUFFIXES
+        or words[-1].lower() in _TITLE_LEVEL_WORDS
+    ):
         words.pop()
     return words
 
@@ -152,17 +180,12 @@ def load_onet(alt_path, occ_path):
                 continue
             for name in (row["Job Title"], row.get("Short Title")):
                 key = title_key(name)
-                if key and key not in TOO_GENERIC:
-                    claims.setdefault(key, set()).add(role)
-
-    clashes = 0
-    for key, roles in claims.items():
-        if key in lookup:  # an occupation's own name always wins
-            continue
-        if len(roles) == 1:
-            lookup[key] = next(iter(roles))
-        else:
-            clashes += 1  # "sales", "director", "account manager": too generic to pick one, left unmapped
+                if not key:
+                    continue
+                if lookup.setdefault(key, role) != role:
+                    clashes += (
+                        1  # two occupations share this title, the first one kept it
+                    )
     return lookup, clashes
 
 
@@ -176,7 +199,9 @@ def load_overrides(path):
         reader = csv.DictReader(f)
         missing = {"title", "role"} - set(reader.fieldnames or [])
         if missing:
-            raise SystemExit(f"{path.name} is missing column(s): {', '.join(sorted(missing))}")
+            raise SystemExit(
+                f"{path.name} is missing column(s): {', '.join(sorted(missing))}"
+            )
         for row in reader:
             key, role = title_key(row["title"]), (row["role"] or "").strip()
             if key and role:
@@ -189,7 +214,9 @@ def count_titles(postings_path, title_column):
     with open(postings_path, encoding="utf-8", newline="") as f:
         reader = csv.DictReader(f)
         if title_column not in (reader.fieldnames or []):
-            raise SystemExit(f"column '{title_column}' not found. Columns are: {', '.join(reader.fieldnames or [])}")
+            raise SystemExit(
+                f"column '{title_column}' not found. Columns are: {', '.join(reader.fieldnames or [])}"
+            )
         raw_counts = Counter(row[title_column] for row in reader)
     counts, candidates = Counter(), {}
     for raw, n in raw_counts.items():  # clean each distinct title once, not every row
@@ -280,7 +307,12 @@ def main(argv=None):
     parser.add_argument("--alt-titles", type=Path, default=DEFAULT_ALT_TITLES)
     parser.add_argument("--occupations", type=Path, default=DEFAULT_OCCUPATIONS)
     parser.add_argument("--overrides", type=Path, default=DEFAULT_OVERRIDES)
-    parser.add_argument("--mapping", type=Path, default=DEFAULT_MAPPING, help="where the mapping CSV is written")
+    parser.add_argument(
+        "--mapping",
+        type=Path,
+        default=DEFAULT_MAPPING,
+        help="where the mapping CSV is written",
+    )
     parser.add_argument("--title-column", default="title")
     parser.add_argument("--similar", action="store_true", help="also match titles that contain a known title (about half are right)")
     parser.add_argument("--suggestions", type=Path, default=Path("reports/suggested_titles.csv"))
@@ -303,10 +335,14 @@ def main(argv=None):
     by_source = Counter()
     for _, _, source, n, *_ in rows:
         by_source[source or "unmapped"] += n
-    print(f"{len(rows)} distinct cleaned titles, {len(set(r[1] for r in rows if r[1]))} roles, {len(overrides)} overrides")
-    print(f"O*NET titles claimed by two occupations (left unmapped): {clashes}")
-    for source in ("override", "onet", "similar", "unmapped"):
-        print(f"{source}: {by_source[source]} of {total} postings ({100 * by_source[source] / total:.1f}%)")
+    print(
+        f"{len(rows)} distinct cleaned titles, {len(set(r[1] for r in rows if r[1]))} roles, {len(overrides)} overrides"
+    )
+    print(f"O*NET titles claimed by two occupations (first one kept): {clashes}")
+    for source in ("override", "onet", "unmapped"):
+        print(
+            f"{source}: {by_source[source]} of {total} postings ({100 * by_source[source] / total:.1f}%)"
+        )
     print(f"wrote {args.mapping}")
     print(f"wrote {suggested} suggestions to {args.suggestions}, check them and copy the good ones into the overrides")
 

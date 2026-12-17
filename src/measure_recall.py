@@ -27,11 +27,15 @@ import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from extract_skills import SKILL_SEPARATOR, extract_skills, has_description, split_skills
+from extract_skills import (
+    SKILL_SEPARATOR,
+    extract_skills,
+    has_description,
+    split_skills,
+)
 from skill_dictionary import SkillDictionary, load_skill_dictionary
+from config import DEFAULT_POSTINGS, REPO_ROOT, normalize_row
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_POSTINGS = REPO_ROOT / "synthetic_job_postings.csv"
 DEFAULT_LABELS = REPO_ROOT / "data" / "skill_labels_sample.csv"
 DEFAULT_REPORT = REPO_ROOT / "reports" / "recall_check.md"
 
@@ -90,18 +94,23 @@ def prefill_expected(description: str, sd: SkillDictionary) -> list[str]:
     if not m:
         return []
     items = [s.strip() for s in re.split(r",\s*|\s+and\s+", m.group(1)) if s.strip()]
-    return [sd.normalize(s) or s for s in items]  # unknown terms stay as written, so they show up as misses
+    return [
+        sd.normalize(s) or s for s in items
+    ]  # unknown terms stay as written, so they show up as misses
 
 
 def make_sample(rows: list[dict], sd: SkillDictionary) -> list[dict]:
-    sample = random.Random(SAMPLE_SEED).sample(rows, SAMPLE_SIZE)
+    normalized = [normalize_row(r) for r in rows]
+    sample = random.Random(SAMPLE_SEED).sample(normalized, SAMPLE_SIZE)
     sample.sort(key=lambda r: int(r["posting_id"]))
     return [
         {
             "posting_id": r["posting_id"],
             "job_title": r["job_title"],
             "description": r["description"],
-            "expected_skills": SKILL_SEPARATOR.join(prefill_expected(r["description"], sd)),
+            "expected_skills": SKILL_SEPARATOR.join(
+                prefill_expected(r["description"], sd)
+            ),
         }
         for r in sample
     ]
@@ -135,11 +144,17 @@ def report(result: RecallResult, labels_name: str) -> str:
 
 
 def main(argv: list[str] | None = None) -> None:
-    parser = argparse.ArgumentParser(description="Measure skill extraction recall on a labelled sample.")
+    parser = argparse.ArgumentParser(
+        description="Measure skill extraction recall on a labelled sample."
+    )
     parser.add_argument("--labels", type=Path, default=DEFAULT_LABELS)
     parser.add_argument("--report", type=Path, default=DEFAULT_REPORT)
     parser.add_argument("--postings", type=Path, default=DEFAULT_POSTINGS)
-    parser.add_argument("--make-sample", action="store_true", help="draw a new sample and overwrite the labels file")
+    parser.add_argument(
+        "--make-sample",
+        action="store_true",
+        help="draw a new sample and overwrite the labels file",
+    )
     args = parser.parse_args(argv)
 
     sd = load_skill_dictionary()
@@ -152,7 +167,9 @@ def main(argv: list[str] | None = None) -> None:
             writer = csv.DictWriter(f, fieldnames=list(sample[0]))
             writer.writeheader()
             writer.writerows(sample)
-        print(f"Wrote {len(sample)} postings to {args.labels}. Review expected_skills by hand before measuring.")
+        print(
+            f"Wrote {len(sample)} postings to {args.labels}. Review expected_skills by hand before measuring."
+        )
         return
 
     with args.labels.open(encoding="utf-8", newline="") as f:

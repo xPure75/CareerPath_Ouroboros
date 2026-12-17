@@ -1,0 +1,80 @@
+{
+  "role_a": "Data Analyst",
+  "role_b": "Data Engineer",
+  "shared": [
+    {
+      "skill": "SQL",
+      "share_a": 0.92,
+      "share_b": 0.85
+    },
+    {
+      "skill": "Python",
+      "share_a": 0.57,
+      "share_b": 0.88
+    }
+  ],
+  "only_a": [
+    {
+      "skill": "Excel",
+      "share": 0.75
+    },
+    {
+      "skill": "Data Visualization",
+      "share": 0.6
+    },
+    {
+      "skill": "Communication",
+      "share": 0.58
+    },
+    {
+      "skill": "Tableau",
+      "share": 0.57
+    },
+    {
+      "skill": "Power BI",
+      "share": 0.45
+    },
+    {
+      "skill": "R",
+      "share": 0.24
+    },
+    {
+      "skill": "Statistics",
+      "share": 0.22
+    }
+  ],
+  "only_b": [
+    {
+      "skill": "ETL",
+      "share": 0.62
+    },
+    {
+      "skill": "AWS",
+      "share": 0.61
+    },
+    {
+      "skill": "Spark",
+      "share": 0.44
+    },
+    {
+      "skill": "Docker",
+      "share": 0.39
+    },
+    {
+      "skill": "Git",
+      "share": 0.38
+    },
+    {
+      "skill": "Java",
+      "share": 0.34
+    },
+    {
+      "skill": "PostgreSQL",
+      "share": 0.33
+    },
+    {
+      "skill": "Azure",
+      "share": 0.23
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "skills": [
+    "SQL",
+    "Python",
+    "Excel"
+  ],
+  "matches": [
+    {
+      "role": "Data Analyst",
+      "match_score": 0.46,
+      "matched_skills": [
+        "SQL",
+        "Excel",
+        "Python"
+      ],
+      "missing_skills": [
+        {
+          "skill": "Data Visualization",
+          "share": 0.6
+        },
+        {
+          "skill": "Communication",
+          "share": 0.58
+        },
+        {
+          "skill": "Tableau",
+          "share": 0.57
+        },
+        {
+          "skill": "Power BI",
+          "share": 0.45
+        },
+        {
+          "skill": "R",
+          "share": 0.24
+        }
+      ]
+    },
+    {
+      "role": "Analytics Analyst",
+      "match_score": 0.41,
+      "matched_skills": [
+        "SQL",
+        "Excel",
+        "Python"
+      ],
+      "missing_skills": [
+        {
+          "skill": "Tableau",
+          "share": 0.65
+        },
+        {
+          "skill": "Communication",
+          "share": 0.61
+        },
+        {
+          "skill": "Data Visualization",
+          "share": 0.59
+        },
+        {
+          "skill": "Power BI",
+          "share": 0.53
+        },
+        {
+          "skill": "Statistics",
+          "share": 0.45
+        }
+      ]
+    },
+    {
+      "role": "ETL Developer",
+      "match_score": 0.35,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        {
+          "skill": "ETL",
+          "share": 0.62
+        },
+        {
+          "skill": "AWS",
+          "share": 0.55
+        },
+        {
+          "skill": "Docker",
+          "share": 0.45
+        },
+        {
+          "skill": "Git",
+          "share": 0.45
+        },
+        {
+          "skill": "Spark",
+          "share": 0.42
+        }
+      ]
+    },
+    {
+      "role": "ML Scientist",
+      "match_score": 0.35,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        {
+          "skill": "Machine Learning",
+          "share": 0.86
+        },
+        {
+          "skill": "R",
+          "share": 0.59
+        },
+        {
+          "skill": "Statistics",
+          "share": 0.55
+        },
+        {
+          "skill": "TensorFlow",
+          "share": 0.41
+        },
+        {
+          "skill": "Communication",
+          "share": 0.36
+        }
+      ]
+    },
+    {
+      "role": "Data Engineer",
+      "match_score": 0.34,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        {
+          "skill": "ETL",
+          "share": 0.62
+        },
+        {
+          "skill": "AWS",
+          "share": 0.61
+        },
+        {
+          "skill": "Spark",
+          "share": 0.44
+        },
+        {
+          "skill": "Docker",
+          "share": 0.39
+        },
+        {
+          "skill": "Git",
+          "share": 0.38
+        }
+      ]
+    }
+  ]
+}

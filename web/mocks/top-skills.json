@@ -1,0 +1,69 @@
+{
+  "role": "Data Analyst",
+  "role_postings": 259,
+  "skills": [
+    {
+      "rank": 1,
+      "skill": "SQL",
+      "category": "Programming",
+      "postings": 238,
+      "share": 0.9189
+    },
+    {
+      "rank": 2,
+      "skill": "Excel",
+      "category": "BI & Visualization",
+      "postings": 195,
+      "share": 0.7529
+    },
+    {
+      "rank": 3,
+      "skill": "Data Visualization",
+      "category": "BI & Visualization",
+      "postings": 155,
+      "share": 0.5985
+    },
+    {
+      "rank": 4,
+      "skill": "Communication",
+      "category": "Soft Skills",
+      "postings": 150,
+      "share": 0.5792
+    },
+    {
+      "rank": 5,
+      "skill": "Python",
+      "category": "Programming",
+      "postings": 147,
+      "share": 0.5676
+    },
+    {
+      "rank": 5,
+      "skill": "Tableau",
+      "category": "BI & Visualization",
+      "postings": 147,
+      "share": 0.5676
+    },
+    {
+      "rank": 7,
+      "skill": "Power BI",
+      "category": "BI & Visualization",
+      "postings": 116,
+      "share": 0.4479
+    },
+    {
+      "rank": 8,
+      "skill": "R",
+      "category": "Programming",
+      "postings": 63,
+      "share": 0.2432
+    },
+    {
+      "rank": 9,
+      "skill": "Statistics",
+      "category": "Analytics",
+      "postings": 58,
+      "share": 0.2239
+    }
+  ]
+}

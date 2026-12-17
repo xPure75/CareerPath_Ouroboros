@@ -1,0 +1,50 @@
+[
+  {
+    "role": "Data Analyst",
+    "postings": 259
+  },
+  {
+    "role": "Business Analyst",
+    "postings": 210
+  },
+  {
+    "role": "Data Engineer",
+    "postings": 189
+  },
+  {
+    "role": "Data Scientist",
+    "postings": 110
+  },
+  {
+    "role": "Analytics Analyst",
+    "postings": 51
+  },
+  {
+    "role": "Business Systems Analyst",
+    "postings": 40
+  },
+  {
+    "role": "ETL Developer",
+    "postings": 40
+  },
+  {
+    "role": "Big Data Engineer",
+    "postings": 37
+  },
+  {
+    "role": "Research Data Scientist",
+    "postings": 33
+  },
+  {
+    "role": "Prompt Engineer",
+    "postings": 30
+  },
+  {
+    "role": "Data Ninja",
+    "postings": 24
+  },
+  {
+    "role": "ML Scientist",
+    "postings": 22
+  }
+]

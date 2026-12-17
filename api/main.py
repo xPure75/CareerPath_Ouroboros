@@ -18,7 +18,8 @@ from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.staticfiles import StaticFiles
 
 from . import data as app_data
-from .models import Role, Skill, TopSkillsResponse
+from .models import Role, Skill, SkillGapResponse, TopSkillsResponse
+from skill_gap import match_roles
 from top_skills import DEFAULT_N, UnknownRoleError, top_skills
 
 WEB_DIST = Path(__file__).resolve().parent.parent / "web" / "dist"
@@ -59,6 +60,16 @@ def create_app(data_dir: str | Path | None = None, web_dist: Path | None = WEB_D
             raise HTTPException(status_code=404, detail=str(e)) from None
         name = counts.resolve(role)
         return {"role": name, "role_postings": counts.roles[name], "skills": ranked}
+
+    @app.get("/api/skill-gap", response_model=SkillGapResponse)
+    def get_skill_gap(
+        request: Request,
+        skills: list[str] = Query(default=[]),
+    ):
+        """Rank roles matching the user's skills and list missing in-demand skills (CP-32)."""
+        counts = get_data(request).counts
+        raw_skills = [part for item in skills for part in item.split(",")]
+        return match_roles(raw_skills, counts=counts)
 
     if web_dist and web_dist.is_dir():
         app.mount("/", StaticFiles(directory=web_dist, html=True), name="web")

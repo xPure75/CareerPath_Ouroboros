@@ -1,8 +1,0 @@
-[35mdata/postings_with_skills.csv[m[36m:[m[32m1[m[36m:[mposting_id,job_title,company,location,posted_date,[1;31msalary_usd[m,experience_level,description,skills,skills_flag
-[35mexploration.ipynb[m[36m:[m[32m36[m[36m:[m      " 5   [1;31msalary_usd[m        656 non-null    float64\n",
-[35mexploration.ipynb[m[36m:[m[32m68[m[36m:[m         "name": "[1;31msalary_usd[m",
-[35mexploration.ipynb[m[36m:[m[32m122[m[36m:[m       "Name: [1;31msalary_usd[m, dtype: float64"
-[35mexploration.ipynb[m[36m:[m[32m131[m[36m:[m    "df['[1;31msalary_usd[m'].describe()"
-[35mexploration.ipynb[m[36m:[m[32m153[m[36m:[m    "plt.hist(df['[1;31msalary_usd[m'].dropna(), bins=20, edgecolor='black')\n",
-[35mexploration.ipynb[m[36m:[m[32m180[m[36m:[m    "            y='[1;31msalary_usd[m',\n",
-[35msynthetic_job_postings.csv[m[36m:[m[32m1[m[36m:[mposting_id,job_title,company,location,posted_date,[1;31msalary_usd[m,experience_level,description

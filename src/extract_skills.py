@@ -24,14 +24,11 @@ import argparse
 import csv
 from collections import Counter
 from pathlib import Path
-from config import DEFAULT_POSTINGS, REPO_ROOT, normalize_row
 
-from skill_dictionary import (
-    DEFAULT_DICTIONARY_PATH,
-    SkillDictionary,
-    load_skill_dictionary,
-)
+from skill_dictionary import DEFAULT_DICTIONARY_PATH, SkillDictionary, load_skill_dictionary
 
+REPO_ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_POSTINGS = REPO_ROOT / "synthetic_job_postings.csv"
 DEFAULT_OUT = REPO_ROOT / "data" / "postings_with_skills.csv"
 
 SKILL_SEPARATOR = "; "
@@ -50,7 +47,6 @@ def has_description(text: str | None) -> bool:
 
 def extract_skills(row: dict, sd: SkillDictionary) -> tuple[list[str], str]:
     """Return (skills, flag) for one posting row with ``description`` and ``job_title``."""
-    row = normalize_row(row)
     description = row.get("description")
     if not has_description(description):
         return [], FLAG_NO_DESCRIPTION
@@ -73,9 +69,7 @@ def split_skills(value: str) -> list[str]:
 
 
 def main(argv: list[str] | None = None) -> None:
-    parser = argparse.ArgumentParser(
-        description="Add a skills column to every job posting."
-    )
+    parser = argparse.ArgumentParser(description="Add a skills column to every job posting.")
     parser.add_argument("--postings", type=Path, default=DEFAULT_POSTINGS)
     parser.add_argument("--dictionary", type=Path, default=DEFAULT_DICTIONARY_PATH)
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)

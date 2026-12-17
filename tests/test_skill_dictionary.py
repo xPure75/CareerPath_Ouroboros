@@ -5,7 +5,11 @@ from pathlib import Path
 import pytest
 
 from skill_counts import build_tables
-from skill_dictionary import SkillDictionary, SkillDictionaryError, load_skill_dictionary
+from skill_dictionary import (
+    SkillDictionary,
+    SkillDictionaryError,
+    load_skill_dictionary,
+)
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
@@ -23,15 +27,22 @@ def _write(tmp_path, text):
 
 # --- merging spelling variants -------------------------------------------------
 
+
 @pytest.mark.parametrize(
     "term, skill",
     [
-        ("SQL", "SQL"), ("Sql", "SQL"), ("sql", "SQL"),
-        ("Python3", "Python"), ("python", "Python"),
-        ("PowerBI", "Power BI"), ("power  bi", "Power BI"),
+        ("SQL", "SQL"),
+        ("Sql", "SQL"),
+        ("sql", "SQL"),
+        ("Python3", "Python"),
+        ("python", "Python"),
+        ("PowerBI", "Power BI"),
+        ("power  bi", "Power BI"),
         ("Amazon Web Services", "AWS"),
-        ("Postgres", "PostgreSQL"), ("postgresql", "PostgreSQL"),
-        ("ML", "Machine Learning"), ("machine learning", "Machine Learning"),
+        ("Postgres", "PostgreSQL"),
+        ("postgresql", "PostgreSQL"),
+        ("ML", "Machine Learning"),
+        ("machine learning", "Machine Learning"),
         ("Tensorflow", "TensorFlow"),
         ("ETL pipelines", "ETL"),
         ("R", "R"),
@@ -48,9 +59,14 @@ def test_normalize_rejects_unknown_and_wrong_case_short_terms(sd, term):
 
 # --- finding mentions in text ---------------------------------------------------
 
+
 def test_find_mentions_returns_text_as_written_and_canonical(sd):
     text = "Required skills: Sql, PowerBI, Python3. Experience level: 3-5 years."
-    assert sd.find_mentions(text) == [("Sql", "SQL"), ("PowerBI", "Power BI"), ("Python3", "Python")]
+    assert sd.find_mentions(text) == [
+        ("Sql", "SQL"),
+        ("PowerBI", "Power BI"),
+        ("Python3", "Python"),
+    ]
 
 
 def test_word_boundaries(sd):
@@ -84,7 +100,9 @@ def test_title_removal_matches_whole_words_only(sd):
     # Removing "BA" from inside "Rba" would leave a stray "R" that matches the R skill.
     text = "Hiring a BA at Rba Holdings. Skills: SQL."
     assert sd.skills_in(text, title="BA") == ["SQL"]
-    assert sd.skills_in("Hiring a ba. Skills: SQL", title="BA") == ["SQL"]  # still case-insensitive
+    assert sd.skills_in("Hiring a ba. Skills: SQL", title="BA") == [
+        "SQL"
+    ]  # still case-insensitive
 
 
 def test_skills_in_is_distinct_in_order(sd):
@@ -98,6 +116,7 @@ def test_empty_text(sd):
 
 # --- dictionary file validation -------------------------------------------------
 
+
 def test_shipped_dictionary_loads(sd):
     assert len(sd.skills) >= 20
     assert all(sd.categories[s] for s in sd.skills), "every skill needs a category"
@@ -110,7 +129,10 @@ def test_duplicate_skill_is_rejected(tmp_path):
 
 
 def test_alias_used_by_two_skills_is_rejected(tmp_path):
-    p = _write(tmp_path, "skill,category,aliases\nPostgreSQL,Databases,Postgres\nPostgres DB,Databases,postgres\n")
+    p = _write(
+        tmp_path,
+        "skill,category,aliases\nPostgreSQL,Databases,Postgres\nPostgres DB,Databases,postgres\n",
+    )
     with pytest.raises(SkillDictionaryError, match="used by both"):
         load_skill_dictionary(p)
 
@@ -123,16 +145,25 @@ def test_missing_column_is_rejected(tmp_path):
 
 # --- before/after counts --------------------------------------------------------
 
+
 def test_counts_merge_variants_and_count_postings_once(sd):
     rows = [
-        {"job_title": "Data Analyst", "description": "Required skills: SQL, sql, Excel."},
+        {
+            "job_title": "Data Analyst",
+            "description": "Required skills: SQL, sql, Excel.",
+        },
         {"job_title": "BA", "description": "Required skills: Sql."},
-        {"job_title": "ML Scientist", "description": "Hiring a ML Scientist. Skills: Python."},
+        {
+            "job_title": "ML Scientist",
+            "description": "Hiring a ML Scientist. Skills: Python.",
+        },
     ]
     before, after = build_tables(rows, sd)
     after_by_skill = {r["skill"]: r for r in after}
 
-    assert after_by_skill["SQL"]["postings"] == 2  # posting 1 counted once despite two spellings
+    assert (
+        after_by_skill["SQL"]["postings"] == 2
+    )  # posting 1 counted once despite two spellings
     assert after_by_skill["SQL"]["postings_canonical_spelling_only"] == 1
     assert "Machine Learning" not in after_by_skill  # came only from the job title
     assert {r["spelling"] for r in before} == {"SQL", "sql", "Sql", "Excel", "Python"}
@@ -150,22 +181,45 @@ LEAD_IN = re.compile(
 
 
 def test_matcher_finds_exactly_the_listed_skills_in_every_posting(sd):
-    with (REPO_ROOT / "synthetic_job_postings.csv").open(encoding="utf-8", newline="") as f:
+    with (REPO_ROOT / "tests" / "fixtures" / "synthetic_job_postings.csv").open(
+        encoding="utf-8", newline=""
+    ) as f:
         rows = list(csv.DictReader(f))
 
-    with_text = [r for r in rows if (r["description"] or "").strip().lower() not in ("", "null")]
+    with_text = [
+        r for r in rows if (r["description"] or "").strip().lower() not in ("", "null")
+    ]
     checked = 0
     for row in with_text:
         m = LEAD_IN.search(row["description"])
-        assert m, f"posting {row['posting_id']}: no skill list found, the test needs a new lead-in phrase"
-        listed = [s.strip() for s in re.split(r",\s*|\s+and\s+", m.group(1)) if s.strip()]
+        assert (
+            m
+        ), f"posting {row['posting_id']}: no skill list found, the test needs a new lead-in phrase"
+        listed = [
+            s.strip() for s in re.split(r",\s*|\s+and\s+", m.group(1)) if s.strip()
+        ]
 
         unknown = [s for s in listed if sd.normalize(s) is None]
-        assert not unknown, f"posting {row['posting_id']}: not in the dictionary: {unknown}"
+        assert (
+            not unknown
+        ), f"posting {row['posting_id']}: not in the dictionary: {unknown}"
 
         expected = {sd.normalize(s) for s in listed}
         found = set(sd.skills_in(row["description"], title=row["job_title"]))
-        assert found == expected, f"posting {row['posting_id']}: found {sorted(found)}, listed {sorted(expected)}"
+        assert (
+            found == expected
+        ), f"posting {row['posting_id']}: found {sorted(found)}, listed {sorted(expected)}"
         checked += 1
 
     assert checked == len(with_text) > 900
+
+
+def test_counts_run_on_linkedin_sample(sd):
+    with (REPO_ROOT / "tests" / "fixtures" / "linkedin_sample.csv").open(
+        encoding="utf-8", newline=""
+    ) as f:
+        rows = list(csv.DictReader(f))
+    before, after = build_tables(rows, sd)
+    assert len(rows) == 500
+    assert len(after) > 0
+    assert len(before) >= len(after)

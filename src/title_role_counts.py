@@ -35,9 +35,9 @@ from collections import Counter
 from pathlib import Path
 
 from build_title_roles import DEFAULT_MAPPING, title_key
+from config import DEFAULT_POSTINGS
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_POSTINGS = REPO_ROOT / "data" / "processed" / "postings_clean.csv"
 DEFAULT_OUT_FILE = REPO_ROOT / "data" / "processed" / "postings_with_roles.csv"
 DEFAULT_REPORTS = REPO_ROOT / "reports"
 TARGET = 0.9
@@ -52,7 +52,10 @@ LINKEDIN_LEVELS = {
     "executive": "Senior",
 }
 MAX_YEARS = 30  # a bigger number is the company's age, not a requirement
-YEARS = re.compile(r"(\d+)\s*(?:(?:-|–|to)\s*\d+\s*)?\+?\s*(?:years?|yrs?)\b(?!\s*(?:of age|old))", re.IGNORECASE)
+YEARS = re.compile(
+    r"(\d+)\s*(?:(?:-|–|to)\s*\d+\s*)?\+?\s*(?:years?|yrs?)\b(?!\s*(?:of age|old))",
+    re.IGNORECASE,
+)
 TITLE_SENIOR_WORDS = {"senior", "sr", "lead", "principal"}
 TITLE_ENTRY_WORDS = {"junior", "jr", "entry", "intern", "internship", "trainee"}
 
@@ -71,13 +74,17 @@ class ExperienceLevels:
 
     def level_for(self, years):
         # the highest level whose start is at or below this many years
-        return max((lv for lv in self.min_years if self.min_years[lv] <= years), key=self.min_years.get)
+        return max(
+            (lv for lv in self.min_years if self.min_years[lv] <= years),
+            key=self.min_years.get,
+        )
 
     def title_for(self, role, level):
         # "Jr. Data Scientist", "Data Scientist" or "Sr. Data Scientist"
         if not role or not level:
             return None
         return " ".join(f"{self.prefixes[level]} {role}".split())
+
 
 def level_from_title(title):
     words = re.sub(r"[^a-z0-9 ]", " ", str(title or "").lower()).split()
@@ -101,7 +108,10 @@ def resolve_level(label, title, description, lv):
     # returns (level, where it came from)
     mapped = LINKEDIN_LEVELS.get(str(label or "").strip().lower())
     if mapped == "Mid-Senior":
-        senior = level_from_title(title) == "Senior" or level_from_years(description, lv) == "Senior"
+        senior = (
+            level_from_title(title) == "Senior"
+            or level_from_years(description, lv) == "Senior"
+        )
         return ("Senior" if senior else "Mid"), "column"
     if mapped:
         return mapped, "column"
@@ -122,23 +132,45 @@ def load_mapping(path):
 
 def process(postings_path, mapping, lv, out_path, title_col, level_col, desc_col):
     # one pass over the postings: writes the output file, returns the counts for the report
-    stats = {"total": 0, "mapped": 0, "roles": Counter(), "levels": Counter(), "sources": Counter(), "unmapped": Counter(), "example": {}}
+    stats = {
+        "total": 0,
+        "mapped": 0,
+        "roles": Counter(),
+        "levels": Counter(),
+        "sources": Counter(),
+        "unmapped": Counter(),
+        "example": {},
+    }
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    with open(postings_path, encoding="utf-8", newline="") as src, out_path.open("w", encoding="utf-8", newline="") as dst:
+    with open(postings_path, encoding="utf-8", newline="") as src, out_path.open(
+        "w", encoding="utf-8", newline=""
+    ) as dst:
         reader = csv.DictReader(src)
         fields = reader.fieldnames or []
         if title_col not in fields:
-            raise SystemExit(f"column '{title_col}' not found. Columns are: {', '.join(fields)}. Use --title-column.")
-        for name, option in [(level_col, "--level-column"), (desc_col, "--description-column")]:
+            raise SystemExit(
+                f"column '{title_col}' not found. Columns are: {', '.join(fields)}. Use --title-column."
+            )
+        for name, option in [
+            (level_col, "--level-column"),
+            (desc_col, "--description-column"),
+        ]:
             if name not in fields:
-                print(f"warning: column '{name}' not found, treated as empty ({option})", file=sys.stderr)
-        writer = csv.DictWriter(dst, fieldnames=fields + ["standard_role", "level", "standard_title"])
+                print(
+                    f"warning: column '{name}' not found, treated as empty ({option})",
+                    file=sys.stderr,
+                )
+        writer = csv.DictWriter(
+            dst, fieldnames=fields + ["standard_role", "level", "standard_title"]
+        )
         writer.writeheader()
         for row in reader:
             title = row.get(title_col) or ""
             key = title_key(title)
             role = mapping.get(key, "")
-            level, source = resolve_level(row.get(level_col), title, row.get(desc_col), lv)
+            level, source = resolve_level(
+                row.get(level_col), title, row.get(desc_col), lv
+            )
             row["standard_role"] = role
             row["level"] = level or ""
             row["standard_title"] = lv.title_for(role, level) or ""
@@ -179,14 +211,28 @@ def write_reports(stats, reports_dir, postings_name):
     lines += [f"| {l} | {n} |" for l, n in stats["levels"].most_common()]
     lines += ["", "## Most common roles", "", "| Role | Postings |", "|---|---:|"]
     lines += [f"| {r} | {n} |" for r, n in stats["roles"].most_common(25)]
-    lines += ["", "## Most common unmapped titles", "", "Add these to `data/reference/title_overrides.csv`.", "", "| Title | Postings | Example |", "|---|---:|---|"]
+    lines += [
+        "",
+        "## Most common unmapped titles",
+        "",
+        "Add these to `data/reference/title_overrides.csv`.",
+        "",
+        "| Title | Postings | Example |",
+        "|---|---:|---|",
+    ]
     top = stats["unmapped"].most_common(25)
     lines += [f"| {t or '(blank)'} | {n} | {stats['example'][t]} |" for t, n in top]
-    (reports_dir / "title_role_counts.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (reports_dir / "title_role_counts.md").write_text(
+        "\n".join(lines) + "\n", encoding="utf-8"
+    )
 
-    with (reports_dir / "unmapped_titles.csv").open("w", encoding="utf-8", newline="") as f:
+    with (reports_dir / "unmapped_titles.csv").open(
+        "w", encoding="utf-8", newline=""
+    ) as f:
         writer = csv.writer(f)
-        writer.writerow(["title", "role", "postings"])  # fill in role, then copy the rows to the overrides file
+        writer.writerow(
+            ["title", "role", "postings"]
+        )  # fill in role, then copy the rows to the overrides file
         for t, n in stats["unmapped"].most_common(500):
             if t:
                 writer.writerow([t, "", n])
@@ -205,7 +251,15 @@ def main(argv=None):
     args = parser.parse_args(argv)
 
     mapping = load_mapping(args.mapping)
-    stats = process(args.postings, mapping, ExperienceLevels(), args.out_file, args.title_column, args.level_column, args.description_column)
+    stats = process(
+        args.postings,
+        mapping,
+        ExperienceLevels(),
+        args.out_file,
+        args.title_column,
+        args.level_column,
+        args.description_column,
+    )
     print(write_reports(stats, args.reports, args.postings.name))
 
 

@@ -19,29 +19,40 @@ import csv
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from CareerPath_Ouroboros.src.skill_dictionary import DEFAULT_DICTIONARY_PATH, SkillDictionary, load_skill_dictionary
+from config import DEFAULT_POSTINGS, REPO_ROOT, normalize_row
+from skill_dictionary import (
+    DEFAULT_DICTIONARY_PATH,
+    SkillDictionary,
+    load_skill_dictionary,
+)
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_POSTINGS = REPO_ROOT / "synthetic_job_postings.csv"
 DEFAULT_OUT = REPO_ROOT / "reports"
 
 
 def _rank(counter: Counter) -> dict[str, int]:
     """Competition ranking (1, 2, 2, 4) by count, ties broken alphabetically for display."""
     ranks, prev, rank = {}, None, 0
-    for i, (key, n) in enumerate(sorted(counter.items(), key=lambda kv: (-kv[1], kv[0])), start=1):
+    for i, (key, n) in enumerate(
+        sorted(counter.items(), key=lambda kv: (-kv[1], kv[0])), start=1
+    ):
         if n != prev:
             rank, prev = i, n
         ranks[key] = rank
     return ranks
 
 
-def count_skills(rows: list[dict], sd: SkillDictionary) -> tuple[Counter, Counter, dict[str, Counter]]:
+def count_skills(
+    rows: list[dict], sd: SkillDictionary
+) -> tuple[Counter, Counter, dict[str, Counter]]:
     """Return (postings per raw spelling, postings per skill, raw spellings seen per skill)."""
     before, after = Counter(), Counter()
     variants: dict[str, Counter] = defaultdict(Counter)
     for row in rows:
-        mentions = sd.find_mentions(row.get("description") or "", title=row.get("job_title"))
+        row = normalize_row(row)
+        mentions = sd.find_mentions(
+            row.get("description") or "", title=row.get("job_title")
+        )
         before.update({raw for raw, _ in mentions})
         after.update({skill for _, skill in mentions})
         for raw, skill in set(mentions):
@@ -49,7 +60,9 @@ def count_skills(rows: list[dict], sd: SkillDictionary) -> tuple[Counter, Counte
     return before, after, variants
 
 
-def build_tables(rows: list[dict], sd: SkillDictionary) -> tuple[list[dict], list[dict]]:
+def build_tables(
+    rows: list[dict], sd: SkillDictionary
+) -> tuple[list[dict], list[dict]]:
     before, after, variants = count_skills(rows, sd)
     total = len(rows)
     before_rank, after_rank = _rank(before), _rank(after)
@@ -73,14 +86,18 @@ def build_tables(rows: list[dict], sd: SkillDictionary) -> tuple[list[dict], lis
             "rank": after_rank[skill],
             "postings_canonical_spelling_only": before.get(skill, 0),
             "rank_before": before_rank.get(skill, ""),
-            "spellings_merged": "; ".join(f"{raw} ({c})" for raw, c in variants[skill].most_common()),
+            "spellings_merged": "; ".join(
+                f"{raw} ({c})" for raw, c in variants[skill].most_common()
+            ),
         }
         for skill, n in sorted(after.items(), key=lambda kv: (after_rank[kv[0]], kv[0]))
     ]
     return before_table, after_table
 
 
-def _markdown(before_table: list[dict], after_table: list[dict], total: int, source: str) -> str:
+def _markdown(
+    before_table: list[dict], after_table: list[dict], total: int, source: str
+) -> str:
     lines = [
         "# Skill counts before and after merging spellings",
         "",
@@ -113,7 +130,7 @@ def main(argv: list[str] | None = None) -> None:
 
     before_table, after_table = build_tables(rows, sd)
     args.out.mkdir(parents=True, exist_ok=True)
-    md =_markdown(before_table, after_table, len(rows), args.postings.name)
+    md = _markdown(before_table, after_table, len(rows), args.postings.name)
     (args.out / "skill_counts.md").write_text(md, encoding="utf-8")
     print(md)
 

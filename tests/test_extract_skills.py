@@ -16,6 +16,7 @@ from measure_recall import RECALL_TARGET, SAMPLE_SIZE, measure
 from skill_dictionary import SkillDictionary, load_skill_dictionary
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+FIXTURES = REPO_ROOT / "tests" / "fixtures"
 
 
 @pytest.fixture(scope="module")
@@ -30,7 +31,12 @@ def _read(path: Path) -> list[dict]:
 
 @pytest.fixture(scope="module")
 def postings() -> list[dict]:
-    return _read(REPO_ROOT / "synthetic_job_postings.csv")
+    return _read(FIXTURES / "linkedin_sample.csv")
+
+
+@pytest.fixture(scope="module")
+def synthetic_postings() -> list[dict]:
+    return _read(FIXTURES / "synthetic_job_postings.csv")
 
 
 @pytest.fixture(scope="module")
@@ -40,22 +46,34 @@ def labels() -> list[dict]:
 
 # --- one posting ----------------------------------------------------------------
 
+
 def test_skills_are_standard_names_in_order(sd):
-    row = {"job_title": "Data Analyst", "description": "Required skills: sql, PowerBI, Python3, SQL."}
+    row = {
+        "job_title": "Data Analyst",
+        "description": "Required skills: sql, PowerBI, Python3, SQL.",
+    }
     assert extract_skills(row, sd) == (["SQL", "Power BI", "Python"], FLAG_OK)
 
 
 def test_job_title_is_ignored(sd):
-    row = {"job_title": "ETL Developer", "description": "Hiring a ETL Developer. Required skills: Docker, SQL."}
+    row = {
+        "job_title": "ETL Developer",
+        "description": "Hiring a ETL Developer. Required skills: Docker, SQL.",
+    }
     assert extract_skills(row, sd) == (["Docker", "SQL"], FLAG_OK)
 
 
 def test_description_without_skills_is_flagged(sd):
-    row = {"job_title": "Data Analyst", "description": "We value curiosity and learning."}
+    row = {
+        "job_title": "Data Analyst",
+        "description": "We value curiosity and learning.",
+    }
     assert extract_skills(row, sd) == ([], FLAG_NO_SKILLS)
 
 
-@pytest.mark.parametrize("placeholder", ["", "   ", "null", "NULL", "?", "N/A", "none", None])
+@pytest.mark.parametrize(
+    "placeholder", ["", "   ", "null", "NULL", "?", "N/A", "none", None]
+)
 def test_missing_description_is_flagged_separately(sd, placeholder):
     row = {"job_title": "Data Analyst", "description": placeholder}
     assert extract_skills(row, sd) == ([], FLAG_NO_DESCRIPTION)
@@ -64,8 +82,15 @@ def test_missing_description_is_flagged_separately(sd, placeholder):
 
 # --- the new columns --------------------------------------------------------------
 
+
 def test_columns_are_added_and_originals_kept(sd):
-    rows = [{"posting_id": "1", "job_title": "BA", "description": "Required skills: Excel, Agile."}]
+    rows = [
+        {
+            "posting_id": "1",
+            "job_title": "BA",
+            "description": "Required skills: Excel, Agile.",
+        }
+    ]
     out = add_skill_columns(rows, sd)
     assert out[0] == {**rows[0], "skills": "Excel; Agile", "skills_flag": FLAG_OK}
     assert "skills" not in rows[0], "input rows must not be changed"
@@ -78,20 +103,34 @@ def test_split_skills_reverses_the_column():
 
 def test_every_posting_gets_a_flag(sd, postings):
     out = add_skill_columns(postings, sd)
-    assert len(out) == len(postings)
+    assert len(out) == len(postings) == 500
     flags = {r["skills_flag"] for r in out}
     assert flags <= {FLAG_OK, FLAG_NO_SKILLS, FLAG_NO_DESCRIPTION}
-    no_description = [r for r in out if r["skills_flag"] == FLAG_NO_DESCRIPTION]
-    assert len(no_description) == 20  # 10 "null" + 10 blank, per the Data Evaluation
+    assert all(
+        not has_description(r.get("description"))
+        for r in out
+        if r["skills_flag"] == FLAG_NO_DESCRIPTION
+    )
     assert all(r["skills"] for r in out if r["skills_flag"] == FLAG_OK)
 
 
 # --- recall measurement -----------------------------------------------------------
 
+
 def test_measure_counts_hits_misses_and_extras(sd):
     labels = [
-        {"posting_id": "1", "job_title": "", "description": "Skills: SQL, Excel.", "expected_skills": "SQL; Excel; Tableau"},
-        {"posting_id": "2", "job_title": "", "description": "Skills: Python, Docker.", "expected_skills": "Python"},
+        {
+            "posting_id": "1",
+            "job_title": "",
+            "description": "Skills: SQL, Excel.",
+            "expected_skills": "SQL; Excel; Tableau",
+        },
+        {
+            "posting_id": "2",
+            "job_title": "",
+            "description": "Skills: Python, Docker.",
+            "expected_skills": "Python",
+        },
     ]
     r = measure(labels, sd)
     assert (r.true_positives, r.false_negatives, r.false_positives) == (3, 1, 1)
@@ -101,17 +140,23 @@ def test_measure_counts_hits_misses_and_extras(sd):
     assert r.extra == [("2", "Docker")]
 
 
-def test_label_sample_matches_the_dataset(labels, postings, sd):
-    by_id = {r["posting_id"]: r for r in postings}
+def test_label_sample_matches_the_dataset(labels, synthetic_postings, sd):
+    by_id = {r["posting_id"]: r for r in synthetic_postings}
     assert len(labels) == SAMPLE_SIZE == 50
     assert len({r["posting_id"] for r in labels}) == 50, "posting IDs must be unique"
     for row in labels:
-        assert row["description"] == by_id[row["posting_id"]]["description"], "labels file is out of date"
+        assert (
+            row["description"] == by_id[row["posting_id"]]["description"]
+        ), "labels file is out of date"
         for skill in split_skills(row["expected_skills"]):
-            assert sd.normalize(skill) == skill, f"posting {row['posting_id']}: '{skill}' is not a standard skill name"
+            assert (
+                sd.normalize(skill) == skill
+            ), f"posting {row['posting_id']}: '{skill}' is not a standard skill name"
 
 
 def test_recall_meets_cp52_target(labels, sd):
     """CP-52 acceptance: at least 80% recall on a sample of 50 postings."""
     result = measure(labels, sd)
-    assert result.recall >= RECALL_TARGET, f"recall {result.recall:.1%}; missed: {result.missed}"
+    assert (
+        result.recall >= RECALL_TARGET
+    ), f"recall {result.recall:.1%}; missed: {result.missed}"

@@ -10,3 +10,4 @@ processed/postings_with_roles.csv
 # Generated reports
 reports/title_role_counts.md
 reports/unmapped_titles.csv
+__pycache__/

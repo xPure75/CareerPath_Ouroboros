@@ -1,6 +1,6 @@
 """Build data/app/ (roles, skills, role-skill counts) for the web app.
 
-LOCAL TEST STAND-IN for CP-88 (Wilson's ticket). It reads the postings that
+DEMO BRANCH stand-in for CP-88 (Wilson's ticket), written with Claude Code via Matthew. It reads the postings that
 already have skills and maps each job title to a standard role with
 data/title_roles.csv, so the site can run end to end before CP-88 lands.
 

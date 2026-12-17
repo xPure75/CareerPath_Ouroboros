@@ -1,6 +1,6 @@
 """Skill gap (CP-32) and role comparison (CP-92) from the role-skill counts.
 
-LOCAL TEST STAND-IN for Elton's and Kainen's tickets, so the Skill Gap and
+DEMO BRANCH stand-in for Elton's and Kainen's tickets (written with Claude Code via Matthew), so the Skill Gap and
 Compare Roles pages can be seen working. The shapes match api/models.py.
 """
 

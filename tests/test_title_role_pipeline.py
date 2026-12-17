@@ -42,7 +42,8 @@ def test_overrides_win_over_onet(tmp_path, onet_files):
     p = tmp_path / "o.csv"
     p.write_text("title,role\nData Analyst,Data Analyst\n", encoding="utf-8")
     rows = build_mapping({"data analyst": 5, "tax accountant": 3, "chef": 2}, {}, onet, load_overrides(p))
-    assert rows == [("data analyst", "Data Analyst", "override", 5), ("tax accountant", "Accountants and Auditors", "onet", 3), ("chef", "", "", 2)]
+    # build_mapping adds two "similar title" columns; the mapping file keeps the first four
+    assert [r[:4] for r in rows] == [("data analyst", "Data Analyst", "override", 5), ("tax accountant", "Accountants and Auditors", "onet", 3), ("chef", "", "", 2)]
 
 
 def test_missing_overrides_file_is_fine(tmp_path):

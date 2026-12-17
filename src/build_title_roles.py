@@ -173,6 +173,7 @@ def load_onet(alt_path, occ_path):
             lookup.setdefault(key, title)
 
     claims = {}  # alternate title -> every occupation that lists it
+    clashes = 0  # alternate titles listed by more than one occupation
     with open(alt_path, encoding="utf-8-sig", newline="") as f:
         for row in csv.DictReader(f):
             role = occupations.get(row["O*NET-SOC Code"])

@@ -18,7 +18,8 @@ from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.staticfiles import StaticFiles
 
 from . import data as app_data
-from .models import Role, Skill, SkillGapResponse, TopSkillsResponse
+from .models import CompareResponse, Role, Skill, SkillGapResponse, TopSkillsResponse
+from compare_roles import compare_roles
 from skill_gap import match_roles
 from top_skills import DEFAULT_N, UnknownRoleError, top_skills
 
@@ -70,6 +71,18 @@ def create_app(data_dir: str | Path | None = None, web_dist: Path | None = WEB_D
         counts = get_data(request).counts
         raw_skills = [part for item in skills for part in item.split(",")]
         return match_roles(raw_skills, counts=counts)
+
+    @app.get("/api/compare", response_model=CompareResponse)
+    def get_compare(
+        request: Request,
+        role_a: str = Query(min_length=1),
+        role_b: str = Query(min_length=1),
+    ):
+        """Skills two roles share and the ones only each asks for (CP-25)."""
+        try:
+            return compare_roles(role_a, role_b, get_data(request).counts)
+        except UnknownRoleError as e:
+            raise HTTPException(status_code=404, detail=str(e)) from None
 
     if web_dist and web_dist.is_dir():
         app.mount("/", StaticFiles(directory=web_dist, html=True), name="web")

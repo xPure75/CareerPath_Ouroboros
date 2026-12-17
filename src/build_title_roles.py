@@ -314,7 +314,7 @@ def main(argv=None):
         default=DEFAULT_MAPPING,
         help="where the mapping CSV is written",
     )
-    parser.add_argument("--title-column", default="title")
+    parser.add_argument("--title-column", default="job_title")  # cleaned data (config.COLUMN_MAP)
     parser.add_argument("--similar", action="store_true", help="also match titles that contain a known title (about half are right)")
     parser.add_argument("--suggestions", type=Path, default=Path("reports/suggested_titles.csv"))
     args = parser.parse_args(argv)

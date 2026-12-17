@@ -1,0 +1,107 @@
+[
+  {
+    "skill": "SQL",
+    "category": "Programming",
+    "postings": 759
+  },
+  {
+    "skill": "Python",
+    "category": "Programming",
+    "postings": 583
+  },
+  {
+    "skill": "Communication",
+    "category": "Soft Skills",
+    "postings": 468
+  },
+  {
+    "skill": "Excel",
+    "category": "BI & Visualization",
+    "postings": 414
+  },
+  {
+    "skill": "Data Visualization",
+    "category": "BI & Visualization",
+    "postings": 278
+  },
+  {
+    "skill": "Tableau",
+    "category": "BI & Visualization",
+    "postings": 252
+  },
+  {
+    "skill": "Power BI",
+    "category": "BI & Visualization",
+    "postings": 234
+  },
+  {
+    "skill": "AWS",
+    "category": "Cloud",
+    "postings": 212
+  },
+  {
+    "skill": "Statistics",
+    "category": "Analytics",
+    "postings": 197
+  },
+  {
+    "skill": "ETL",
+    "category": "Data Engineering",
+    "postings": 167
+  },
+  {
+    "skill": "Git",
+    "category": "DevOps",
+    "postings": 157
+  },
+  {
+    "skill": "Machine Learning",
+    "category": "Analytics",
+    "postings": 153
+  },
+  {
+    "skill": "R",
+    "category": "Programming",
+    "postings": 152
+  },
+  {
+    "skill": "Spark",
+    "category": "Data Engineering",
+    "postings": 125
+  },
+  {
+    "skill": "Project Management",
+    "category": "Methods",
+    "postings": 123
+  },
+  {
+    "skill": "Agile",
+    "category": "Methods",
+    "postings": 105
+  },
+  {
+    "skill": "Docker",
+    "category": "DevOps",
+    "postings": 101
+  },
+  {
+    "skill": "Java",
+    "category": "Programming",
+    "postings": 88
+  },
+  {
+    "skill": "PostgreSQL",
+    "category": "Databases",
+    "postings": 86
+  },
+  {
+    "skill": "TensorFlow",
+    "category": "Analytics",
+    "postings": 69
+  },
+  {
+    "skill": "Azure",
+    "category": "Cloud",
+    "postings": 67
+  }
+]

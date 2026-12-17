@@ -31,3 +31,60 @@ This project uses the **LinkedIn Job Postings (2023–2024)** dataset from Kaggl
    ```text
    data/raw/linkedin_job_postings_2023-2024.csv
    ```
+## Running the web app
+
+The site has two parts: a FastAPI server in `api/` and a React front end in
+`web/`. The server reads the summary files in `data/app/` (built by
+`src/build_app_data.py`). Until those exist, use the sample data in
+`tests/fixtures/app/`.
+
+You need Python 3.11+ and Node.js 20+.
+
+```bash
+pip install fastapi uvicorn httpx pytest
+cd web && npm install && cd ..
+```
+
+**One address (what users see).** Build the front end, then start the server.
+It serves the site at http://localhost:8000 and the API under `/api`.
+
+```bash
+cd web && npm run build && cd ..
+uvicorn api.main:app --reload                                       # reads data/app/
+CAREERPATH_DATA_DIR=tests/fixtures/app uvicorn api.main:app --reload  # sample data
+```
+
+On Windows PowerShell, set the variable first: `$env:CAREERPATH_DATA_DIR = "tests/fixtures/app"`.
+
+**While working on the pages.** Keep the server running and start the front
+end's dev server in a second terminal. It reloads on save at
+http://localhost:5173 and forwards `/api` to the server.
+
+```bash
+cd web
+npm run dev        # every endpoint from the API
+npm run dev:mock   # /api/skill-gap and /api/compare from web/mocks/ until they are merged
+```
+
+**API.** The response shapes are in `api/models.py`, with a sample of each in
+`web/mocks/`. Interactive docs are at http://localhost:8000/docs.
+
+| Endpoint | Ticket | Example |
+|---|---|---|
+| `GET /api/roles` | CP-71 | |
+| `GET /api/skills` | CP-71 | |
+| `GET /api/top-skills` | CP-22 | `?role=Data Analyst&n=10` |
+| `GET /api/skill-gap` | CP-32 | `?skills=SQL&skills=Python` |
+| `GET /api/compare` | CP-92 | `?role_a=Data Analyst&role_b=Data Engineer` |
+
+**Tests.** `python -m pytest` runs the pipeline and endpoint tests.
+
+### Folder layout
+
+```text
+api/            FastAPI server: main.py (routes), data.py (loads data/app/), models.py (API contract)
+web/            React front end (Vite): src/pages/, src/components/, mocks/
+src/            Data pipeline and feature logic (top_skills.py, extract_skills.py, ...)
+data/app/       Small summary files the site reads (CP-88)
+tests/          pytest tests; tests/fixtures/app/ is sample app data
+```

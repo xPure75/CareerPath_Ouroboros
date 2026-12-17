@@ -5,15 +5,22 @@ Run from the repo root:
 python src/build_title_roles.py
 python src/build_title_roles.py --postings "data/linkedin_job_postings_2023-2024.csv" --alt-titles "data/reference/onet/onet_job_titles.csv" --occupations "data/reference/onet/occupation_data.csv"
 
-If the first option doesnt work, use the 2nd command.
+    python src/build_title_roles.py
+    python src/build_title_roles.py --postings data/other_postings.csv
+    python src/build_title_roles.py --similar
 
 How a title gets its role (first match wins):
 1. data/reference/title_overrides.csv (title,role). The team's file always wins,
    even when O*NET says something different.
 2. O*NET: the title matches an occupation title or one of its alternate titles
-   ("Alternate Titles.txt" joined to "Occupation Data.txt"). The role is the O*NET
-   occupation title.
+   (onet_job_titles.csv joined to occupation_data.csv). The role is the O*NET
+   occupation title. An alternate title that several occupations share ("sales",
+   "account manager") is too generic to pick one, so it is left unmapped.
 3. Otherwise the role is blank. These titles show up in the unmapped list.
+   Only with --similar, a title that contains a known title ("cardiac registered
+   nurse" contains "registered nurse") takes that role, marked source "similar".
+   Without the flag these matches are only written to reports/suggested_titles.csv
+   to check by hand (about half are right).
 
 Titles are compared after cleaning (title_key): lowercase, no punctuation, and no
 level words or numerals, so "Sr. Accountant" and "Staff Accountant II" both
@@ -64,6 +71,7 @@ _TITLE_NOISE = {
     "fulltime",
     "parttime",
 }
+
 
 
 def _clean_words(text):
@@ -122,6 +130,36 @@ def title_candidates(raw):
     return [c for c in candidates if c]
 
 
+TOO_GENERIC = {"director", "directors"}  # "Producers and Directors" must not claim every director title
+
+
+def singular(word):
+    # "therapists" -> "therapist", "secretaries" -> "secretary", "nurses" -> "nurse"
+    if word.endswith("ies") and len(word) > 4:
+        return word[:-3] + "y"
+    if word.endswith(("sses", "ches", "shes", "xes")):
+        return word[:-2]
+    if word.endswith("s") and not word.endswith(("ss", "us", "is")):
+        return word[:-1]
+    return word
+
+
+def occupation_keys(title):
+    # O*NET names are plural ("Physical Therapists") but postings say "physical therapist"
+    key = title_key(title)
+    keys = [key]
+    if "," in title or not key:  # titles with commas ("..., All Other") are too broad to shorten
+        return keys
+    parts = [p.split() for p in key.split(" and ")]
+    if len(parts) == 2 and all(len(p) == 1 for p in parts):  # "accountants and auditors"
+        keys += [singular(parts[0][0]), parts[1][0], singular(parts[1][0]), parts[0][0]]
+        keys = [k for k in keys if k not in TOO_GENERIC]
+    else:
+        words = key.split()
+        keys.append(" ".join(words[:-1] + [singular(words[-1])]))
+    return keys
+
+
 def load_onet(alt_path, occ_path):
     # returns {cleaned title: O*NET occupation title}
     occupations = {}
@@ -131,9 +169,10 @@ def load_onet(alt_path, occ_path):
 
     lookup = {}
     for title in occupations.values():  # an occupation's own title comes first
-        lookup.setdefault(title_key(title), title)
+        for key in occupation_keys(title):
+            lookup.setdefault(key, title)
 
-    clashes = 0
+    claims = {}  # alternate title -> every occupation that lists it
     with open(alt_path, encoding="utf-8-sig", newline="") as f:
         for row in csv.DictReader(f):
             role = occupations.get(row["O*NET-SOC Code"])
@@ -187,7 +226,33 @@ def count_titles(postings_path, title_column):
     return counts, candidates
 
 
-def build_mapping(counts, candidates, onet, overrides):
+def build_similar_index(onet, overrides):
+    # known titles of 2+ words, grouped by their last word (the last word names the job)
+    known = dict(onet)
+    known.update(overrides)
+    index = {}
+    for key, role in known.items():
+        words = key.split()
+        if len(words) >= 2 and "all other" not in role.lower():
+            index.setdefault(words[-1], []).append((key, role))
+    return index
+
+
+def find_similar(key, index):
+    # a known title whose words all appear, in order, inside this longer title, and end on the same word
+    words = key.split()
+    best_key, best_role = "", ""
+    for known, role in index.get(words[-1], []):
+        known_words = known.split()
+        if known == key or len(known_words) / len(words) < 0.6:
+            continue
+        rest = iter(words)
+        if all(w in rest for w in known_words) and len(known_words) > len(best_key.split()):
+            best_key, best_role = known, role
+    return best_role, best_key
+
+
+def build_mapping(counts, candidates, onet, overrides, index=None, use_similar=False):
     # returns rows of (title, role, source, postings), biggest first
     rows = []
     for key, n in counts.items():
@@ -204,7 +269,12 @@ def build_mapping(counts, candidates, onet, overrides):
                 if k in onet:
                     role, source = onet[k], "onet"
                     break
-        rows.append((key, role, source, n))
+        suggestion = ("", "")
+        if not role and index is not None:  # nothing exact: look for a known title inside this one
+            suggestion = find_similar(key, index)
+            if use_similar and suggestion[0]:
+                role, source = suggestion[0], "similar"
+        rows.append((key, role, source, n, *suggestion))
     rows.sort(key=lambda r: (-r[3], r[0]))
     return rows
 
@@ -215,7 +285,20 @@ def write_mapping(rows, path):
     with path.open("w", encoding="utf-8", newline="") as f:
         writer = csv.writer(f)
         writer.writerow(["title", "role", "source", "postings"])
-        writer.writerows(rows)
+        writer.writerows(r[:4] for r in rows)
+
+
+def write_suggestions(rows, path, limit=500):
+    # unmapped titles that contain a known title, biggest first, for a person to check and copy into the overrides
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    found = [r for r in rows if r[4] and r[2] != "override"][:limit]
+    with path.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow(["title", "suggested_role", "because_it_contains", "postings", "ok"])
+        for title, role, source, n, suggested, known in found:
+            writer.writerow([title, suggested, known, n, ""])
+    return len(found)
 
 
 def main(argv=None):
@@ -231,17 +314,26 @@ def main(argv=None):
         help="where the mapping CSV is written",
     )
     parser.add_argument("--title-column", default="title")
+    parser.add_argument("--similar", action="store_true", help="also match titles that contain a known title (about half are right)")
+    parser.add_argument("--suggestions", type=Path, default=Path("reports/suggested_titles.csv"))
     args = parser.parse_args(argv)
 
     onet, clashes = load_onet(args.alt_titles, args.occupations)
     overrides = load_overrides(args.overrides)
+    not_onet = sorted({role for role in overrides.values() if role not in set(onet.values())})
+    if not_onet:
+        print(f"override roles that are not O*NET occupation names (typo?): {len(not_onet)}")
+        for role in not_onet[:20]:
+            print(f"  {role}")
     counts, candidates = count_titles(args.postings, args.title_column)
-    rows = build_mapping(counts, candidates, onet, overrides)
+    index = build_similar_index(onet, overrides)
+    rows = build_mapping(counts, candidates, onet, overrides, index, args.similar)
     write_mapping(rows, args.mapping)
+    suggested = write_suggestions(rows, args.suggestions)
 
     total = sum(r[3] for r in rows)
     by_source = Counter()
-    for _, _, source, n in rows:
+    for _, _, source, n, *_ in rows:
         by_source[source or "unmapped"] += n
     print(
         f"{len(rows)} distinct cleaned titles, {len(set(r[1] for r in rows if r[1]))} roles, {len(overrides)} overrides"
@@ -252,6 +344,7 @@ def main(argv=None):
             f"{source}: {by_source[source]} of {total} postings ({100 * by_source[source] / total:.1f}%)"
         )
     print(f"wrote {args.mapping}")
+    print(f"wrote {suggested} suggestions to {args.suggestions}, check them and copy the good ones into the overrides")
 
 
 if __name__ == "__main__":

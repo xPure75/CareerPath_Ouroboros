@@ -35,11 +35,6 @@ def postings() -> list[dict]:
 
 
 @pytest.fixture(scope="module")
-def synthetic_postings() -> list[dict]:
-    return _read(FIXTURES / "synthetic_job_postings.csv")
-
-
-@pytest.fixture(scope="module")
 def labels() -> list[dict]:
     return _read(REPO_ROOT / "data" / "skill_labels_sample.csv")
 
@@ -140,8 +135,8 @@ def test_measure_counts_hits_misses_and_extras(sd):
     assert r.extra == [("2", "Docker")]
 
 
-def test_label_sample_matches_the_dataset(labels, synthetic_postings, sd):
-    by_id = {r["posting_id"]: r for r in synthetic_postings}
+def test_label_sample_matches_the_dataset(labels, postings, sd):
+    by_id = {r["posting_id"]: r for r in postings}
     assert len(labels) == SAMPLE_SIZE == 50
     assert len({r["posting_id"] for r in labels}) == 50, "posting IDs must be unique"
     for row in labels:

@@ -1,51 +1,1088 @@
 posting_id,job_title,description,expected_skills
-2,Business Analyst,"Northwind Analytics is hiring a Business Analyst. Required skills: Excel, Communication. Experience level: 6+ years. Collaborate with cross-functional teams.",Excel; Communication
-12,Data Analyst (Remote),"We are looking for a Data Analyst (Remote) to join our team. Required skills: Communication, Data Visualization, Excel, SQL, Power BI. Experience level: 3-5 years. Competitive pay and benefits.",Communication; Data Visualization; Excel; SQL; Power BI
-35,Data Scientist,"Cobalt Labs is hiring a Data Scientist. Our stack includes Machine Learning, Python. Experience level: 3-5 years. Collaborate with cross-functional teams.",Machine Learning; Python
-36,Business Systems Analyst,"Join Atlas Manufacturing as a Business Systems Analyst and help turn data into decisions. Required skills: SQL, Agile. Experience level: 3-5 years. Collaborate with cross-functional teams.",SQL; Agile
-56,Sr. Data Engineer,"We are looking for a Sr. Data Engineer to join our team. Our stack includes Sql, Azure, Python3, ETL pipelines, Java, Docker, Spark. Experience level: 6+ years. Collaborate with cross-functional teams.",SQL; Azure; Python; ETL; Java; Docker; Spark
-72,ETL Developer,null,
-94,Data Analyst (Remote),"Exciting opportunity for a Data Analyst (Remote) at a growing company. You will use SQL, Tableau, Excel daily. Experience level: 0-2 years. Hybrid work available.",SQL; Tableau; Excel
-126,Sr. Business Analyst,"Exciting opportunity for a Sr. Business Analyst at a growing company. Required skills: Power BI, Excel, Agile, Project Management, SQL, Communication. Experience level: 6+ years. Equal opportunity employer.",Power BI; Excel; Agile; Project Management; SQL; Communication
-144,Data Analyst II,"Exciting opportunity for a Data Analyst II at a growing company. You will use Communication, Excel, Tableau, SQL daily. Experience level: 3-5 years. Collaborate with cross-functional teams.",Communication; Excel; Tableau; SQL
-163,Data Analyst,"We are looking for a Data Analyst to join our team. Must have working knowledge of Tableau, Data Visualization, SQL, R, Communication, PowerBI, Excel. Experience level: 6+ years. Hybrid work available.",Tableau; Data Visualization; SQL; R; Communication; Power BI; Excel
-175,Sr. Data Analyst,"Orion Logistics is hiring a Sr. Data Analyst. Experience with Data Visualization, SQL, Excel, R is required. Experience level: 6+ years. We value curiosity and learning.",Data Visualization; SQL; Excel; R
-188,Data Analyst II,"Join Pinecrest Health as a Data Analyst II and help turn data into decisions. Experience with Data Visualization, Excel, SQL, Power BI, Tableau, Communication is required. Experience level: 6+ years. Competitive pay and benefits.",Data Visualization; Excel; SQL; Power BI; Tableau; Communication
-237,Data Analyst,"Join Redwood Energy as a Data Analyst and help turn data into decisions. Must have working knowledge of Excel, Statistics, Data Visualization, Tableau, Python, SQL, Communication, Power BI. Experience level: 3-5 years. Competitive pay and benefits.",Excel; Statistics; Data Visualization; Tableau; Python; SQL; Communication; Power BI
-243,Business Analyst,"Exciting opportunity for a Business Analyst at a growing company. Must have working knowledge of Agile, Excel, Communication, Data Visualization. Experience level: 6+ years. Equal opportunity employer.",Agile; Excel; Communication; Data Visualization
-275,Data Analyst (Remote),"Lakeshore Financial is hiring a Data Analyst (Remote). Experience with Communication, PowerBI, Python, Excel, sql is required. Experience level: 3-5 years. Collaborate with cross-functional teams.",Communication; Power BI; Python; Excel; SQL
-281,Jr Data Analyst,"Exciting opportunity for a Jr Data Analyst at a growing company. Required skills: Tableau, SQL, Communication. Experience level: 0-2 years. Hybrid work available.",Tableau; SQL; Communication
-355,Sr. Data Engineer,"We are looking for a Sr. Data Engineer to join our team. Our stack includes AWS, SQL, Docker, Git, Python. Experience level: 6+ years. Equal opportunity employer.",AWS; SQL; Docker; Git; Python
-380,Data Analyst (Remote),"We are looking for a Data Analyst (Remote) to join our team. Required skills: Tableau, Data Visualization, Python, SQL, Excel. Experience level: 3-5 years. Hybrid work available.",Tableau; Data Visualization; Python; SQL; Excel
-388,Data Scientist II,"BlueRiver Systems is hiring a Data Scientist II. Experience with TensorFlow, SQL, Git, Python, Machine Learning is required. Experience level: 0-2 years. Collaborate with cross-functional teams.",TensorFlow; SQL; Git; Python; Machine Learning
-397,Business Systems Analyst,"Harbor Insurance is hiring a Business Systems Analyst. Our stack includes Excel, Tableau, Agile, Communication, Project Management. Experience level: 3-5 years. Equal opportunity employer.",Excel; Tableau; Agile; Communication; Project Management
-417,Jr Business Analyst,"Meridian Media is hiring a Jr Business Analyst. Must have working knowledge of sql, Communication, Power BI, Project Management. Experience level: 0-2 years. Competitive pay and benefits.",SQL; Communication; Power BI; Project Management
-423,Data Scientist,"Quartz Software is hiring a Data Scientist. Experience with Tensorflow, Git, Python, Statistics is required. Experience level: 6+ years. Hybrid work available.",TensorFlow; Git; Python; Statistics
-426,Data Analyst (Remote),"We are looking for a Data Analyst (Remote) to join our team. Experience with Communication, Python, Excel, SQL, Data Visualization is required. Experience level: 3-5 years. Collaborate with cross-functional teams.",Communication; Python; Excel; SQL; Data Visualization
-449,Sr. Business Analyst,"We are looking for a Sr. Business Analyst to join our team. You will use Communication, Agile, Project Management, SQL daily. Experience level: 6+ years. Equal opportunity employer.",Communication; Agile; Project Management; SQL
-451,Business Analyst,"Harbor Insurance is hiring a Business Analyst. Must have working knowledge of Power BI, SQL, Project Management, Communication, Agile, Tableau, Excel. Experience level: 6+ years. Hybrid work available.",Power BI; SQL; Project Management; Communication; Agile; Tableau; Excel
-494,Data Scientist,"Join Orion Logistics as a Data Scientist and help turn data into decisions. Experience with Python, Sql, Machine Learning, Communication, R is required. Experience level: 0-2 years. We value curiosity and learning.",Python; SQL; Machine Learning; Communication; R
-496,Data Ninja II,"Atlas Manufacturing is hiring a Data Ninja II. Our stack includes Machine Learning, TensorFlow, Python, R. Experience level: 3-5 years. Competitive pay and benefits.",Machine Learning; TensorFlow; Python; R
-501,Jr Data Analyst,"Lakeshore Financial is hiring a Jr Data Analyst. Must have working knowledge of Python, SQL, Excel, Statistics, PowerBI. Experience level: 0-2 years. We value curiosity and learning.",Python; SQL; Excel; Statistics; Power BI
-512,ETL Developer,"Lakeshore Financial is hiring a ETL Developer. You will use Docker, ETL, Azure, Python daily. Experience level: 3-5 years. We value curiosity and learning.",Docker; ETL; Azure; Python
-525,Business Systems Analyst,"Exciting opportunity for a Business Systems Analyst at a growing company. Experience with Excel, Agile, Communication is required. Experience level: 6+ years. We value curiosity and learning.",Excel; Agile; Communication
-558,Sr. Data Engineer,"We are looking for a Sr. Data Engineer to join our team. You will use ETL, Python, Azure, SQL, Spark, Docker daily. Experience level: 6+ years. We value curiosity and learning.",ETL; Python; Azure; SQL; Spark; Docker
-590,Research Data Scientist,"BlueRiver Systems is hiring a Research Data Scientist. Must have working knowledge of SQL, Communication, Machine Learning, Git, python. Experience level: 3-5 years. Hybrid work available.",SQL; Communication; Machine Learning; Git; Python
-634,Data Analyst (Remote),"Exciting opportunity for a Data Analyst (Remote) at a growing company. Experience with Excel, SQL, Python, Tableau is required. Experience level: 0-2 years. Equal opportunity employer.",Excel; SQL; Python; Tableau
-641,Big Data Engineer,"Exciting opportunity for a Big Data Engineer at a growing company. Our stack includes Amazon Web Services, SQL, Python3. Experience level: 0-2 years. We value curiosity and learning.",AWS; SQL; Python
-646,Data Engineer,"We are looking for a Data Engineer to join our team. You will use SQL, Azure, ETL, Python3 daily. Experience level: 0-2 years. Competitive pay and benefits.",SQL; Azure; ETL; Python
-744,Jr Business Analyst,"Cobalt Labs is hiring a Jr Business Analyst. Required skills: Agile, Data Visualization, Power BI, Communication. Experience level: 0-2 years. Collaborate with cross-functional teams.",Agile; Data Visualization; Power BI; Communication
-797,Data Scientist II,"Exciting opportunity for a Data Scientist II at a growing company. Must have working knowledge of SQL, Python, TensorFlow. Experience level: 0-2 years. Hybrid work available.",SQL; Python; TensorFlow
-818,Data Scientist,"Exciting opportunity for a Data Scientist at a growing company. You will use SQL, Statistics, Communication, Machine Learning, TensorFlow, Python, R daily. Experience level: 0-2 years. Equal opportunity employer.",SQL; Statistics; Communication; Machine Learning; TensorFlow; Python; R
-851,Data Engineer II,"Join BlueRiver Systems as a Data Engineer II and help turn data into decisions. Experience with ETL, Spark, SQL, Python is required. Experience level: 3-5 years. Equal opportunity employer.",ETL; Spark; SQL; Python
-876,data engineer,"Orion Logistics is hiring a data engineer. Must have working knowledge of Spark, SQL, Docker, Python, ETL. Experience level: 6+ years. Hybrid work available.",Spark; SQL; Docker; Python; ETL
-879,Sr. Data Analyst,"We are looking for a Sr. Data Analyst to join our team. You will use Communication, Tableau, SQL, Python, R, Power BI daily. Experience level: 6+ years. Collaborate with cross-functional teams.",Communication; Tableau; SQL; Python; R; Power BI
-902,Sr. Data Analyst,"Join Pinecrest Health as a Sr. Data Analyst and help turn data into decisions. You will use Communication, Power BI, Excel, Data Visualization, Tableau, Python daily. Experience level: 6+ years. We value curiosity and learning.",Communication; Power BI; Excel; Data Visualization; Tableau; Python
-917,Data Ninja II,"Exciting opportunity for a Data Ninja II at a growing company. Experience with Machine Learning, Python, Statistics is required. Experience level: 3-5 years. Competitive pay and benefits.",Machine Learning; Python; Statistics
-921,Data Analyst,"Orion Logistics is hiring a Data Analyst. Required skills: Communication, SQL, Excel, Tableau, PowerBI, Python, R. Experience level: 6+ years. Hybrid work available.",Communication; SQL; Excel; Tableau; Power BI; Python; R
-942,Analytics Analyst,"Sunrise Foods is hiring a Analytics Analyst. Experience with Excel, Python, SQL is required. Experience level: 3-5 years. Hybrid work available.",Excel; Python; SQL
-965,Data Engineer,"Orion Logistics is hiring a Data Engineer. You will use Sql, AWS, Python, Git daily. Experience level: 0-2 years. Competitive pay and benefits.",SQL; AWS; Python; Git
-971,Sr. Data Scientist,null,
-989,Sr. Data Analyst,"Exciting opportunity for a Sr. Data Analyst at a growing company. Our stack includes SQL, Tableau, Data Visualization, Statistics. Experience level: 6+ years. We value curiosity and learning.",SQL; Tableau; Data Visualization; Statistics
-1002,Sr. Data Scientist,"Lakeshore Financial is hiring a Sr. Data Scientist. Required skills: R, Git, Machine Learning, Amazon Web Services, TensorFlow, Statistics, python, SQL. Experience level: 6+ years. Equal opportunity employer.",R; Git; Machine Learning; AWS; TensorFlow; Statistics; Python; SQL
-1006,Research Data Scientist,"Summit Retail Group is hiring a Research Data Scientist. Must have working knowledge of Statistics, Tensorflow, Machine Learning, Communication, Python, SQL. Experience level: 0-2 years. We value curiosity and learning.",Statistics; TensorFlow; Machine Learning; Communication; Python; SQL
+3884897659,"BMXO or X Ray Tech $1,000 Sign on Bonus Must be State Certified","Description:
+Job Purpose
+Performs imaging of the patient used for the diagnosis and treatment of medical problems. Handles the complete process from obtaining images, sending imaging, receiving results, and routing results to appropriate provider/location. Assists location Medical Associates with daily office duties when job duties are complete. Position includes travel to other locations for mobile x-ray services
+Duties and Responsibilities:
+Provide outstanding customer service to improve customer satisfaction and relationship.Assist with monthly supply orders of x-ray products.Stay up to date on policies and procedures.Must maintain stellar customer service skills at all times in all areas of the role.Use beam-restrictive devices and patient-shielding techniques to minimize radiation exposure to patient and staff.Process exposed radiographs using film processors or computer-generated methods.Perform basic general x-rays of the chest, hand, wrist, forearm, elbow, knee, foot or ankle under supervision of physician.Explain process and position patient for x-ray; adjusting restriction devices; moving and adjusting equipment to set exposure factors.Any additional duties assigned.
+Requirements:
+Qualifications include:Excellent customer service skillsProven experience in an independent roleFamiliarity with company policies and healthcare regulationsHigh School diploma or equivalentBasic Machine Operator (BMO) LicenseXray Technician CertificationBasic computer knowledge
+Working Conditions:
+This position may require evening, weekend, or holiday work. This position requires many hours in a sitting or standing position. This position may require travel to various office locations.
+PM20 
+PI239174488",Customer Service
+3885807394,CDL B Truck Driver,"Greetings!One of our clients is looking for a Truck Driver at Vienna, OH. Kindly share a copy of your updated resume along with the details like your expected hourly rate, location and the availability to start if the below mentioned requirements suit your skills.
+Work Location: 4020 - LSD Vienna OhioJob Title: Production and/or Manufacturing - Truck Driver
+Job Description: Truck Driver/Production Technician
+Physical Work Location: 1551 Vienna Parkway, Vienna, OH 44473
+Shift/Hours (any rotating shifts): This will be steady 7:00am to 3:00pm (With some OT when needed – infrequent)
+Interview Type: In person Vienna facility
+Assignment Duration: 6-9 months
+Any key specifics you are looking for in a candidate: CDL a plus must have a clean driving record – past driving experience in a manufacturing setting a must…This will more then likely turn into Temp to perm within the first year with no issues.
+• How much of this job will be driving vs production technician? As currently needed several times per week. Will also be trained in our shipping department packaging product and loading out trucks.• How far will they have to travel with the shipments? Within 100 mile radius home every night.• Are they going across state lines? To PA as needed infrequent we are 10 minutes from the border…
+PRIMARY DUTIES
+Operate commercial vehicle in compliance with all applicable laws and regulations.Transport material from one location to another.Safely load and unload material, ensuring that it is properly secured.
+SECONDARY DUTIES
+Operate distribution center/warehouse tools and equipment.Check dimensions of material before, during and after processing to maintain specified tolerances.Count and weigh pieces, weigh scrap and keep segregated by grades. Stencil, stamp, and/or attach ID tags to material and packages, as required. Color code various products, as required. Verify and package orders to customer specification. Transports material between workstations using side loaders, lift trucks and floor operated overhead cranes. Keeps production records and operates transmission equipment to enter, receive and send data.Perform other duties as directed including general labor duties.
+REQUIREMENTS
+High school diploma or equivalentMeet requirements on basic math & measuring skills assessmentCDL Class B required1 - 3 years previous manufacturing experience (preferred)
+Thanks and Regards,Sonali KhedekarExecutive - US RecruitmentNityo Infotech Corp.Suite 1285 , 666Plainsboro RoadPlainsboro , NJ , 08536Phone : +1 551 309 0580 Ext : 4009eFax : +1-412-202-0301sonali.khedekar@nityo.com",
+3885841861,"Registered Nurse, FT Nights Medical Intensive Care Unit","Employment Type
+
+Full time
+
+Shift
+
+12 Hour Night Shift
+
+Description
+
+Reporting to the Practice Coordinator, the Registered Nurse (Level I, II, III or IV) is responsible for coordinating and delivering patient care utilizing the nursing process. The Registered Nurse, after appropriate educational preparation, is capable of expanding the scope of practice in general or specialty areas of nursing. The criteria and specific job duties of the three levels are defined by each department area specific criteria.
+
+Requirements
+
+ Current licensure as a Registered Nurse in the State of California is required. Current American Heart Association (AHA) Healthcare Provider CPR card is required. Valid Advanced Cardiac Life Support (ACLS) certification is required within three (3) months of hire into position. Ability to communicate effectively with patients, family, and health care personnel is required. Ability to handle varying issues in the midst of any situation and work effectively individually and as a member of a team within a stress producing environment.
+
+Pay Range $44.23 -64.14 *may be adjusted based on career ladder placement
+
+Our Commitment to Diversity and Inclusion
+
+Trinity Health is one of the largest not-for-profit, Catholic healthcare systems in the nation. Built on the foundation of our Mission and Core Values, we integrate diversity, equity, and inclusion in all that we do. Our colleagues have different lived experiences, customs, abilities, and talents. Together, we become our best selves. A diverse and inclusive workforce provides the most accessible and equitable care for those we serve. Trinity Health is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other status protected by law.
+
+00486181",Communication; Teamwork
+3886204594,Software Engineer,"Senior Software Engineer ($40 per hour)Mercor is seeking Senior Software Engineers with experience in solving Data Structures and Algorithms problems. This role pays $40/hr. Mercor connects US companies with global talent, offering engineers the opportunity to work in diverse settings through our platform.
+Qualifications:Minimum of 3 years of software engineering experience. Strong skills solving Data Structures and Algorithms problems Familiarity with a variety of languages including but not limited to Python, C++ Proficiency in English.
+ 
+Why Mercor?Work on impactful projects connecting US companies with global talent. Experience diverse company cultures and projects. Opportunities for professional growth and development.You can learn more about us at http://mercor.com
+",Python; C++
+3887483182,MERCHANDISE ASSISTANT MANAGER,"Store Dollar Tree
+
+Work where you love to shop! Dollar Tree is hiring in your neighborhood. Avoid long commutes and set your own course to success by applying today.
+
+We offer generous benefits, flexible work schedules and the ability to work today and get paid tomorrow.
+
+Responsible for assisting with merchandising and freight processing tasks that have been delegated and assigned by the Store Manager. Assist with the hiring, training and development of store associates as delegated by the Store Manager
+
+Principal Duties and Responsibilities:
+
+Assist with all store functions and day-to-day store activities as directed by the Store ManagerAble to perform all opening and closing procedures in the absence of the Store ManagerAssist the Store Manager in protecting and securing all company assets, including store cashAdhere to all policies and procedures including safety guidelinesMaintain a professional and friendly environment with customers, subordinates and supervisorsMaintain all areas of the store, including the stockroom and sales floor, to company standards to include recoveryWhen the Store Manager is not on the premises, direct supervisory responsibility for all hourly AssociatesProcess all SSC Corporate directives including Pull and Hold/Destroy, Task Compliance, Key Survey informationrequests and any additional communications related to store activities as delegated by the Store ManagerAssist the Store Manager on the receipt and return of DSD merchandiseFollow the VIP and DSD Policies and ProceduresAssist Store Manager in the management of freight flowMeet or exceed productivity standardsAssist the Store Manager in ordering and stocking all merchandise needs, including frozen & refrigeratedAssist the Store Manager in maintaining stockroom organizationAssist the Store Manager in ensuring that the sales floor is sales effective on a daily basisAssist the Store Manager in planning, merchandising and maintaining Clip Strips and Power Panels with sales effective itemsAssist the Store Manager in planning and implementing monthly Sales Planners
+
+Minimum Requirements/Qualifications
+
+Prefer prior retail and management experienceStrong communication, interpersonal, and written skillsAbility to lift, bend and transport merchandise weighing up to 50lbsAbility to work in a high energy, team environment
+
+
+We value our Associates' contributions to our success, which drives us to invest in the most important element of our organization: our people.
+
+As we work towards a healthier future, we provide eligible associates with the following:
+
+Health and welfare programs including medical, pharmacy, dental, and vision
+
+Employee Assistance Program
+
+Paid Time Off
+
+Retirement Plans
+
+Employee Stock Purchase Program
+
+This job specification should not be construed to imply that these requirements are the exclusive standards of the position. This is not to be considered a complete list of job duties, which appear in the job description for this position, and which may be amended from time to time at the discretion of Dollar Tree. Incumbents will follow any other instructions and perform any other related duties as may be required by their supervisor.
+
+Dollar Tree is an equal opportunity employer.",Communication; Teamwork
+3888028954,"Senior Product Manager, US Middle Market","DescriptionHartford, CT| Boston, MA| Stamford, CT| Exton, PA| Philadelphia, PA| New York, NY| Atlanta, GA| Chicago, ILAs a newly established business division of AXA XL Americas, our Middle Market business focuses on the expansion of AXA XL’s current offerings to mid-sized clients in the US Commercial P&C market.
+
+As a Industry Practice Manager supporting the Middle Market organization, you will play an integral role in AXA XL’s US go-to-market strategy and drive product development and key capabilities to ensure success in target industry sectors within North America.
+
+You will leverage your technical expertise and underwriting experience in the Technology, Financial Institutions and Professional Services industry segments to deliver profitable growth.DISCOVER your opportunity What will your essential responsibilities include?
+
+Work in close collaboration with Product and Underwriting counterparts as well as broker partners to identify and develop products, key coverages, and endorsements that will differentiate our offering in the market within your assigned industry segmentsDrive underwriting strategy and risk selection through understanding of the competitive marketplace, preferred risk characteristics, lessons from loss trends, and competitor offeringsProvide underwriting guidance and training to underwriters as well as handling referrals and complex account queriesCollaborate effectively with aligned Actuarial support and drive key strategies and rating initiatives to ensure competitiveness of pricing and the appropriate level of pricing sophistication to enable growth at profitable returnsEstablish strong working relationships with cross-functional groups including Claims, Compliance, Regulatory, Legal and other functions to engage and collaborate on issues and emerging trends related to your aligned industry sectorsWork on behalf of Middle Market team and underwriters as liaison on compliance topics, review all regulatory and compliance components of products the business intends to write, and advise on any business strategies that require input from regulatory or complianceRepresent AXA XL as a subject matter expert and thought leader at industry conferences enabling the organization to see around corners and stay ahead of industry trends and emerging risksBring an entrepreneurial mindset and willingness to lean into opportunities outside your specific areas of responsibility in support of our overall Middle Market buildYou will report to the Head of Product & Analytics.QualificationsSHARE your talentWe’re looking for someone who has these abilities and skills:Eight or more years of Commercial Property & Casualty insurance experience in the field of product management, product development, underwriting or referral underwriting with a focus on the Financial Institutions, Technology, and Professional Services industry segments and the Middle Market account spaceMinimum education requires a College Degree with relevant experience.Ability to communicate effectively with others, both verbally and in writingTeam player who takes initiative and is able to work independentlyStrong analytical skillsAble to manage time, meet deadlines and adjust to competing prioritiesUnderstanding of the need for accurate and timely management information; effectively manages up and escalates issues that may impact business strategies or operational goals
+
+FIND your futureAXA XL, the P&C and specialty risk division of AXA, is known for solving complex risks. For mid-sized companies, multinationals and even some inspirational individuals we don’t just provide re/insurance, we reinvent it.How? By combining a comprehensive and efficient capital platform, data-driven insights, leading technology, and the best talent in an agile and inclusive workspace, empowered to deliver top client service across all our lines of business property, casualty, professional, financial lines and specialty.With an innovative and flexible approach to risk solutions, we partner with those who move the world forward.Learn more at axaxl.comInclusion & DiversityAXA XL is committed to equal employment opportunity and will consider applicants regardless of gender, sexual orientation, age, ethnicity and origins, marital status, religion, disability, or any other protected characteristic. At AXA XL, we know that an inclusive culture and a diverse workforce enable business growth and are critical to our success. That’s why we have made a strategic commitment to attract, develop, advance and retain the most diverse workforce possible, and create an inclusive culture where everyone can bring their full selves to work and can reach their highest potential. It’s about helping one another — and our business — to move forward and succeed.Five Business Resource Groups focused on gender, LGBTQ+, ethnicity and origins, disability and inclusion with 20 Chapters around the globe Robust support for Flexible Working Arrangements Enhanced family friendly leave benefits Named to the Diversity Best Practices Index Signatory to the UK Women in Finance CharterLearn more at axaxl.com/about-us/inclusion-and-diversity.
+
+AXA XL is an Equal Opportunity Employer.Sustainability At AXA XL, Sustainability is integral to our business strategy. In an ever-changing world, AXA XL protects what matters most for our clients and communities. We know that sustainability is at the root of a more resilient future. Our 2023-26 Sustainability strategy, called “Roots of resilience,” focuses on protecting natural ecosystems, addressing climate change, and embedding sustainable practices across our operations. Our Pillars:Valuing nature: How we impact nature affects how nature impacts us. Resilient ecosystems - the foundation of a sustainable planet and society – are essential to our future. We’re committed to protecting and restoring nature – from mangrove forests to the bees in our backyard – by increasing biodiversity awareness and inspiring clients and colleagues to put nature at the heart of their plans.Addressing climate change: The effects of a changing climate are far reaching and significant. Unpredictable weather, increasing temperatures, and rising sea levels cause both social inequalities and environmental disruption. We're building a net zero strategy, developing insurance products and services, and mobilizing to advance thought leadership and investment in societal-led solutions.Integrating ESG: All companies have a role to play in building a more resilient future. Incorporating ESG considerations into our internal processes and practices builds resilience from the roots of our business. We’re training our colleagues, engaging our external partners, and evolving our sustainability governance and reporting.AXA Hearts in Action:
+
+We have established volunteering and charitable giving programs to help colleagues support causes that matter most to them, known as AXA XL’s “Hearts in Action” programs. These include our Matching Gifts program, Volunteering Leave, and our annual volunteering day – the Global Day of Giving. For more information, please see Sustainability at AXA XL.The U.S. pay range for this position is ($118,500- 233,000). Actual pay will be determined based upon the individual’s skills, experience, and location. We strive for market alignment and internal equity with our colleagues’ pay.At AXA XL, we know how important physical, mental, and financial health are to our employees, which is why we are proud to offer benefits such as a competitive retirement savings plan, health and wellness programs, and many other benefits.
+
+Wealsobelieve in fostering our colleagues' development and offer a wide range of learning opportunities for colleagues to hone their professional skills and to position themselves for the next step of their careers.
+
+For more details aboutAXA XL’s benefits offerings, please visit US-Benefits-at-a-Glance_2023_US.pdf (myaxaxlbenefits.com).Job Field: UnderwritingJob Type: StandardSchedule: Full-time",Teamwork; Communication; Time Management
+3889209988,Sales Manager,"Position Summary: Our Sales Manager has managing partnerresponsibilities for a team of 5-25 Executive Consultants in marketing J.Galt's SaaS memberships and consulting services. In addition, the ManagingPartner/Sales Manager represents J. Galt in attracting memberships throughchannel partners, strategic alliances, chambers of commerce, and state,trade, and professional associations.
+Our Mission: We believe in helping small and medium-sized businessessucceed. It is tragic that most business owners carry the credit needs oftheir business. They often rely on personal credit cards, or they signpersonally for the business to access the funding, equipment, or facilities thebusiness requires to operate.
+What We Do: J. Galt Finance Suite offers a SaaS platform and consultativeservices to small and medium-sized business owners. Our system includes aproven 7-step process to build credit for a business around the business EINwithout personal guarantees or using the owner’s personal credit profile.
+J. Galt is seeking six-figure sales talent and aggressive growth-orientedexecutives with a proven track record of success. Successful candidates willpossess a(n):
+• Minimum 10 years of successful business experience in a marketing-intensive business• Uncompromising need for top-level earnings• High energy, self-disciplined, self-starter with a positive attitude• Goal-oriented with a lifelong quest for personal development and career growth• Persuasive communication skills in oral & written form• Comfortable speaking in front of groups in person or virtually• Top-notch consultative sales skills• Comfortable marketing to professionals and C-level executives• Superior time management and organization skills and a desire to work from a home-based office• Professional appearance and demeanor• Passion to market a SaaS product that solves a small business owner's most vexing problem
+Why J. Galt? | What We Offer• 1st-year Earnings Expectations of $125k-$175k• Long-term Earnings Expectations of $350k+• Weekly Personal Production Earnings• Weekly Override Team Production Earnings• $7,500 Quick Start Bonus after 90 Days.• $5,000 Monthly Personal Performance Bonus• $5,000 Monthly Business Unit Performance Bonus• 5-Figure Quarterly and 6-Figure Annual Bonus Opportunities for Top Producers• Substantial opportunity for promotion and career advancement• Additional earnings from cross-promotion strategies with sister companies in the cost-reduction consulting space
+Promotion Opportunities: Chief Revenue Officer | Equity Stakeholder
+Main Duties & ResponsibilitiesThe Managing Partner contributes significantly to personal production,key channel relationships, as well as hiring, training, and developing ateam of 5-25 Executive Consultants. In summation, a Managing Partnerhas complete control of a J. Galt business credit consulting practice.
+Responsibilities Include:• Attracting memberships through channel partners• Forming strategic alliances with state, trade, and professionalassociations• Forming partnerships with chambers of commerce• In-person and virtual presentations• Delivering business credit seminars to groups of 5-50 business owners• Monitoring and improving the sales performance of direct reports• Developing sales strategies• Managing the sales process through the J. Galt Sales App• Leading team meetings• Meeting monthly, quarterly, and annual sales targets",Communication; Presentation Skills; Time Management
+3889411969,Technology Specialist III - Senior Cloud Database Architect & Engineer - Digital and Technology Partners - Remote,"Employer Industry: Healthcare Technology
+
+Why Consider This Job Opportunity
+
+ Salary up to $202,155 Annually Opportunity for career advancement and growth within the organization Remote work with minimal onsite requirements Supportive and inclusive work environment Chance to work on innovative projects and drive business objectives
+
+What To Expect (Job Responsibilities)
+
+ Design and develop scalable and efficient database solutions Lead database projects and coordinate activities across technical teams Provide regular updates on project progress and implement mitigation strategies Implement automated database provisioning and deployment processes Collaborate with stakeholders to integrate database solutions into applications
+
+What Is Required (Qualifications)
+
+ Bachelors degree in a technical discipline; Masters degree preferred Minimum 8 years of experience in related roles Hands-on experience with automation tools and frameworks Expertise in database performance tuning and optimization Strong communication and interpersonal abilities
+
+How To Stand Out (Preferred Qualifications)
+
+ Relevant certifications such as Oracle Certified Professional, Microsoft Certified: Azure Database Administrator Associate
+
+#HealthcareTechnology #DatabaseArchitect #RemoteWorkOpportunity #CompetitivePay #CareerGrowth
+
+At Talentify, we prioritize candidate privacy and champion equal-opportunity employment. Central to our mission is our partnership with companies that share this commitment. We aim to foster a fair, transparent, and secure hiring environment for all. If you encounter any employer not adhering to these principles, please bring it to our attention immediately.
+
+Talentify is not the EOR (Employer of Record) for this position. Our role in this specific opportunity is to connect outstanding candidates with a top-tier employer.
+
+Talentify helps candidates around the world to discover and stay focused on the jobs they want until they can complete a full application in the hiring company career page/ATS.",Communication; Azure; Teamwork; Stakeholder Management
+3891008882,User Interface Architect,"
+Mandatory Skills: UI, React, .Net and Azure.Roles and Responsibilities:· Experience of React JS, Redux and other react eco system libraries such as react-Dom, react-jss, etc.· Experience in developing micro frontends.· Strong JavaScript fundamentals including OOJS concepts,· CSS and Preprocessors (SCSS)· Good understanding of build systems such as webpack, vite.· Trouble shooting complex issues. have very good understanding of browser dev tools.· Strong knowledge of react and redux dev tools.· Developing reusable components and publishing them as library for cross app consumption.· Good understanding of Azure cloud including services app insights, app services, AD, Functions· Decent knowledge of .net technologies to implement APIs and deploy them in azure cloud.· Basic knowledge in micro services and its tool set such as monitoring tools, logging, create reusable nuget packages.· Should have worked on Agile SAFe based projects. ",React; Azure; JavaScript; Problem Solving; Agile; Cascading style sheets CSS; Microsoft .NET Framework
+3894256371,Project Manager,"We are seeking a Project Manager to join our team and manage construction projects from conception to completion.
+
+Responsibilities
+
+Manage all aspects of construction projects, including scheduling, budgeting, and quality controlDevelop and maintain project budgets, schedules, and progress reportsCollaborate with clients, design teams, subcontractors, and vendors to ensure project successEnsure compliance with project plans, specifications, and regulatory requirementsMonitor and manage project risks and implement mitigation strategiesProvide leadership and mentorship to project teamsDrive innovation and continuous improvement in project management practicesOther duties as assigned
+
+Qualifications
+
+Bachelor's degree in engineering, construction management, or related field5+ years of experience in construction and heavy civil industryStrong project management skills, including scheduling, budgeting, and quality controlExcellent communication and interpersonal skillsAbility to manage multiple projects and priorities simultaneouslyKnowledge of industry regulations and safety standards
+
+Equal Opportunity Employer/Protected Veterans/Individuals with Disabilities
+
+The contractor will not discharge or in any other manner discriminate against employees or applicants because they have inquired about, discussed, or disclosed their own pay or the pay of another employee or applicant. However, employees who have access to the compensation information of other employees or applicants as a part of their essential job functions cannot disclose the pay of other employees or applicants to individuals who do not otherwise have access to compensation information, unless the disclosure is (a) in response to a formal complaint or charge, (b) in furtherance of an investigation, proceeding, hearing, or action, including an investigation conducted by the employer, or (c) consistent with the contractor’s legal duty to furnish information. 41 CFR 60-1.35(c)",Teamwork; Leadership; Mentoring; Project Management; Communication
+3894561702,Aircraft Technician - Sheet Metal,"Company Description
+
+SEGULA TECHNOLOGIES is hiring a Aircraft Technician to join our client´s growing team in:
+
+Columbus,MS
+
+With a global presence in 28 countries with 140 offices worldwide, SEGULA fosters a close relationship with its customers thanks to the expertise of its 11,000 employees.
+
+SEGULA TECHNOLOGIES is an Engineering and Design Services company with a proven ability to boost innovation and competitiveness within the major industrial sectors, including Aerospace & Defense, Automotive, Energy, Rail, Naval, Pharmaceutical, Oil & Gas.
+
+Job Description
+
+Install Sheet metal parts and assemblies in aircraft; assure that installations are attached without endangering aircraft structure or systems operations and functions.Fitting and assembling skins, frames, and other components. Work will consist of drilling, fitting, and riveting of the many sub-assemblies of the helicopter, including such items as tail booms and stabilizers.Assist in the development of patterns or templates to simplify manufacturing processes and to assure proper dimensions
+
+Qualifications
+
+Minimum of six (6) years of experience working on aircraft sheetmetal, preferably rotorcraft.Ability to read and interpret blueprints, sketches and diagrams, and apply standard shop practices in the fabrication and repair modifications of aircraft structures and repairs.Current A&P license is a plus.Must be able to read, write, and speak English.
+
+Additional Information
+
+Segula Technologies is a EEOC Employer.",
+3894880279,"Sales Director - U.S. Trade, Contract & Hospitality","The Company MasayaCo is a rapidly expanding, vertically integrated furniture, ADU, and building products company based in Nicaragua. We are striving to become a fully sustainable furniture and home products leader. MasayaCo handcrafts well-designed, generational-quality wood and woven furniture made from FSC Certified solid wood sourced from our own and other reforested teak plantations. We have a serious reforestation orientation: we’ve planted more than 1.2 million trees and manage over 1,300 acres of former cattle pastures. MasayaCo markets and sells to environmentally conscious residential customers and commercial clients in the US and Latin America through our showrooms and our ecommerce sites.Core Values:· We care about the planet and people.· We plant new forests to fight climate change. · We design and craft products that are made to last for generations. · We are who we say we are.· We are proud to be unique, colorful, and bold.
+About the JobThe Sales Director of MasayaCo’s furniture division is a newly created position reporting to our Senior Vice President of Furniture. MasayaCo is seeking experienced, dynamic, and self-motivated commercial furniture professionals with strong relationship- and business-building records. The successful candidate will be responsible for leading, managing, and growing our U.S. Trade, Contract and Hospitality business. The Sales Director will help train, guide, and collaborate with our showroom-based sales associates and our growing network of independent sales representatives. Qualifications - Candidates should ideally have:· 5+ years of experience in the Trade, Contract and/or Hospitality channels.· Successful track record of building and maintaining meaningful customer relationships.· Contact list of dealers, A+D firms, procurement companies and designers.· History of generating strong, consistent, and profitable sales growth.· Passion for, and a background in design, architecture, or design.· Associate, B.S., or B.A. degree or equivalent experience.· Several years of retail sales/management experience.· Desire to make a meaningful positive impact on the environment.· Ability to effectively communicate, stay organized, prioritize, and make timely decisions.· Bilingual preferred (English and Spanish)
+Key Responsibilities and Tasks:Become an expert on MasayaCo’s powerful story and unique products and capabilities.Introduce and promote the MasayaCo brand, products and custom capabilities to dealers, A+D firms, procurement companies and designers.Establish relationships with the following professional audience: architectural firms, interior design firms, hospitality companies, procurement agencies, contract furniture dealers, real estate developers, restaurant groups, and contract end-users.Position MasayaCo as a design leader and great resource for commercial projects.Build relationships with decision makers and influencers in the furniture selection process.Help manage projects and communicate effectively with key players in client organizations throughout the life of projects to ensure customer satisfaction and build trust and loyalty.Meet regularly with current clients and prospect new customers through in-person meetings, lunch and learns, product presentations, and via email and phone follow ups.Direct quotes, purchases, and availability inquiries to the proper parties at MasayaCo.Help evaluate, expand, and improve MasayaCo’s network of independent sales reps.Provide consultative sales experience for our customers and guide them to proper application. Share deep knowledge of MasayaCo products and capabilities.Assist in facilitating physical interaction with our products by providing examples of our work and getting customers into our showroom spaces.Arrange meetings and events in showrooms for existing and prospective customers.Request tools/collateral needed to reach the contract/trade audience most effectively.Build and maintain up-to-date projects and prospects data in HubSpot.Regularly report projects updates to executive team through KPI’s/dashboard.Communicate consistently and professionally with customers. Maintain brand standards in all communication and presentations.Maintain and properly leverage inventory and loaner program for in-market demos.
+Compensation & Benefits:· Competitive annual salary.· Quarterly bonuses for meeting budgeted financial goals and achieving non-financial objectives.· Annual bonus for meeting budgeted financial goals and achieving non-financial objectives.· Health insurance reimbursement.· Deep discounts on company products.
+Other Details:· Preferred Location: Los Angeles, CA· Hybrid with Some Travel Required",Teamwork; Communication; Time Management; Project Management; Presentation Skills; HubSpot software
+3894887819,Accounting Manager - $120k + Bonus,"Henderson Harbor Group is a NYC Metro based Recruiting firm that specializes in the placement of Technology, Finance, Accounting, and Tax professionals. Founded in 2008, the Search division recruits highly skilled professionals on a direct hire and consulting basis primarily in the tri-state area, as well as through our national affiliate networks.
+Our client, an international leader in technology in healthcare, is seeking a highly skilled Accounting Manager to join their New Jersey location financial team. This position will oversee financial operations within specific divisions, ensuring accuracy, compliance, and efficiency within accounting processes. The role will be responsible for maintaining accurate financial records, implementing financial policies and procedures, and providing strategic insights to support business decision-making.
+Compensation: up to $120,000 plus Bonus
+Workplace Policy: Hybrid
+Responsibilities:
+Oversee day-to-day, monthly and annual accounting operations, including balance sheets, income statements, general ledgers, and journal entriesPrepare monthly, quarterly, and annual financial statements and reports for management reviewEnsure compliance with GAAP and IFRS requirements, as well as internal financial policies and proceduresOversee and manage year-end external auditsDevelop and maintain internal controls to safeguard company assets and mitigate financial risksManage budgeting and forecasting processes for the Group Services divisionCollaborate with cross-functional teams to streamline financial processes and optimize efficiencyProvide leadership and guidance to accounting staff, fostering a culture of accountability, professionalism, and continuous improvementStay informed about industry trends, regulations, and best practices to ensure compliance and drive operational excellence
+Qualifications:
+Bachelor's degree in Accounting, Finance, or related fieldMBA, CPA , or related certification preferredMinimum of 5 years of progressive experience in accountingMinimum of 3 years of management experienceStrong knowledge of US GAAP, financial reporting standards, and regulatory requirementsProficiency in accounting software, ERP, and advanced MS Excel skillsExcellent communication, interpersonal, and leadership skillsDetail-oriented with a high level of accuracy and integrity",Teamwork; Leadership; Excel; Communication; Attention to Detail
+3895564739,Route Trainee - UniFirst,"UniFirst is seeking a driven customer focused Route Trainee to join the UniFirst team. As a Route Trainee, you will support the Service Department by helping Route Service Representatives with loading and unloading trucks, delivering and picking up customer products, maintaining vehicle safety, and covering assigned routes when needed. When covering routes, this individual will drive a company vehicle to and from customer stops along an assigned route. This role is physical, dynamic, and consists of being indoors/outdoors. Routes are serviced daytime hours Monday through Friday because in the UniFirst culture, we believe nights and weekends should be reserved for personal and family time.
+
+This position is ideal for individuals who prefer their work day to always be a little different and want to get their foot in the door to establish a career in Route Service. This individual may have the opportunity to move into a commissioned Route Service Representative position upon satisfactory performance reviews and appropriate tenure.
+
+What's in it for you?
+
+Training
+
+Our Team Partners get quality skills training designed to enhance their performance and assist them with their career potential and advancement.
+
+Career Mobility
+
+Some companies like to promote from within, we love to! Nearly all our Senior Executives started at UniFirst in our Service Department.
+
+Culture
+
+Our family culture is what makes UniFirst an organization that stands out from the rest. Did we mention no nights or weekends?
+
+Diversity
+
+At UniFirst, you'll find an environment packed with different cultures, personalities, and backgrounds because we believe it takes many kinds of people to make us successful.
+
+What You'll Be Doing
+
+ Service customers in a professional manner using effective communication skills and resolving customer issues  Ensure accurate invoice inventories  Perform inventory audits  Maintain route vehicle reports, safety inspections and general appearance  Attend daily account collections with Route Service Manager and assist with Account Receivable collections
+
+
+Qualifications
+
+What we're looking for:
+
+ 21 years of age Valid driver's license Reliable transportation Must meet pre-employment DOT physical requirements Physically capable of lifting up to 50 pounds Communication and language skills Basic computer proficiency Prior customer service, route sales, delivery and/or entrepreneurial experience preferred
+
+
+Benefits & Perks
+
+401K with Company Match, Profit Sharing, Health Insurance, Employee Assistance Program, Life Insurance, Paid Time Off, Direct Payroll Deposit, Tuition Reimbursement, 30% Employee Discount, Employee Referral Bonuses.
+
+About UniFirst
+
+The fabric of UniFirst is woven from its very unique family culture where our Team Partners enjoy a small company feel while taking advantage of the resources and stability that come with being a 1.5-billion-dollar organization.
+
+UniFirst is an international leader in the $18 billion-dollar garment services industry. We currently employ over 13,000 team partners who serve 300,000 business customer locations throughout the U.S., Canada, and Europe. We were included in the top 10 of Selling Power magazine's ""Best Companies to Sell For"" list and recognized on Forbes magazine's ""Platinum 400 - Best Big Companies"" list. As an 80-year old company focused on annual growth, there's never been a better time to join our team.
+
+There's a lot to love about UniFirst, where you come first.
+
+UniFirst is an equal opportunity employer. We do not discriminate in hiring or employment against any individual on the basis of race, color, gender, national origin, ancestry, religion, physical or mental disability, age, veteran status, sexual orientation, gender identity or expression, marital status, pregnancy, citizenship, or any other factor protected by anti-discrimination laws 
+
+UniFirst is an equal employment/affirmative action employer. If you need accommodation for any part of the application process because of a medical condition or disability, please send an e-mail to TalentAcquisition@unifirst.com or call to let us know the nature of your request.
+
+UniFirst Recruiters and/or representatives will not ask job seekers to provide personal financial information when submitting a job application. Please be vigilant as such requests for information may be fraudulent.",Communication; Customer Service
+3895567346,(Part Time) Production Team Partner - Soiled Linen Sorter - UniFirst,"Production Team Partner - Soiled Linen Sorter 
+
+ Our Production Team is Kind of a Big Deal! 
+
+UniFirst is seeking a reliable and dedicated (Part-Time) Production Team Partner to join our UniFirst community. As a Team Partner in the Production Department, you will be working with a team to help ensure all soiled items are accounted for to get properly laundered. At UniFirst we offer a part-time schedule from Monday - Friday, enjoy weekends off!! We have an immediate opening and provide on the job training.
+
+Pay & Benefits
+
+On the job training & great hourly pay, Paid Time Off, Paid Holidays, Direct Payroll Deposit, & Employee Referral Bonuses.
+
+ What's in it for you? 
+
+Training
+
+Our Team Partners receive ongoing cross-training, exposing them to different areas of production. Cross training enhances their performance and assists them with their career potential and advancement.
+
+Work Life Balance
+
+We offer a part-time schedule! Work up to 29 hours a week, Monday - Friday!
+
+Career Growth
+
+Some companies like to promote from within, we love to! Many of our managers started at UniFirst working on the production floor! There's also the opportunity to transition to a full-time employee at our company!
+
+Culture
+
+Our family culture is what makes UniFirst an organization that stands out from the rest.
+
+Diversity
+
+At UniFirst, you'll find an environment packed with different cultures, personalities, and backgrounds. We believe our diversity makes us who we are, and we strive every day to build a culture where everyone feels welcome.
+
+What You'll Be Doing
+
+ Count soiled wipers, cloths, aprons, towels, etc. coming back from customer stops Ensure all soiled items are accounted for to get properly laundered, folded, and returned to the customer Report processes accurately Maintain a clean work area Follow all safety policies, HACCP and medical guidelines Perform other duties as described by area supervisor or management
+
+
+Qualifications
+
+ What we're looking for: 
+
+ High school education and/or GED equivalent preferred  Must be at least 18 years of age or older  Ability to stand for several hours during shift  Ability to read, write, and communicate clearly with management  Ability to perform basic mathematical functions using American standard units in weight, measurement, volume, and distance  Ability to lift up to 10 lbs. and push up to 25 lbs. 
+
+
+About UniFirst
+
+The fabric of UniFirst is woven from its very unique family culture where our Team Partners enjoy a small company feel while taking advantage of the resources and stability that come with being a 2-billion-dollar organization.
+
+UniFirst is an international leader in the $18 billion-dollar garment services industry. We currently employ over 14,000 team partners who serve 300,000 business customer locations throughout the U.S., Canada, and Europe. We were included in the top 10 of Selling Power magazine's ""Best Companies to Sell For"" list and recognized on Forbes magazine's ""Platinum 400 - Best Big Companies"" list. As an 80-year old company focused on annual growth, there's never been a better time to join our team.
+
+UniFirst is an equal opportunity employer. We do not discriminate in hiring or employment against any individual on the basis of race, color, gender, national origin, ancestry, religion, physical or mental disability, age, veteran status, sexual orientation, gender identity or expression, marital status, pregnancy, citizenship, or any other factor protected by anti-discrimination laws.
+
+UniFirst is an equal employment/affirmative action employer. If you need accommodation for any part of the application process because of a medical condition or disability, please send an e-mail to TalentAcquisition@unifirst.com or call to let us know the nature of your request.
+
+UniFirst Recruiters and/or representatives will not ask job seekers to provide personal financial information when submitting a job application. Please be vigilant as such requests for information may be fraudulent.",Communication
+3899524244,Aircraft Technician,"AIRCRAFT MAINTENANCE TECHNICIAN
+POSITION SUMMARY: Plans, fabricates, installs, assembles, repairs, operates, tests, and troubleshoots systems on VIP aircraft in accordance with technical manuals, engineering drawings, and FAA regulations. ESSENTIAL JOB FUNCTIONS: Read, interpret and understand blueprints and other documents to accurately determine and plan the work steps to be performed.Fabricate and install parts and assemblies per drawing or structural repair manual.Perform the operations of testing and troubleshooting aircraft systems utilizing an educational level of knowledge, skills and understanding about integrated systems.Anticipate, specify, develop, implement, and maintain tools used on aircraft systems.Work directly with engineering to help facilitate installations.Observe company rules and regulations, including housekeeping and proper use of safety methods and the safe operation of equipment.Adheres to all recordkeeping requirements and paperwork to ensure work is performed in accordance with stated documents. Complete all sign offs and component removal/installation sheets at time task is performed but prior to end of shift.Other duties as assigned not specifically stated herein. MINIMUM QUALIFICATIONS, EDUCATION, EXPERIENCE, LICENSES, ETC: High school diploma, or GED. Relevant trade school attendance is a plus.Advanced knowledge of the systems installation process as it specifically relates to the corporate aviation industry, in a completions environment. Ability to read, write, speak, and understand the English language. ",Problem Solving
+3901379399,Web Developer,"DataAnnotation is committed to creating quality AI. Join our team to help train AI chatbots while gaining the flexibility of remote work and choosing your own schedule.
+We are looking for a proficient Web Developer to join our team to train our AI chatbots to code. You will work with the chatbots that we are building in order to measure their progress, as well as write and evaluate code.
+In this role you will need to be proficient in at least one programming language (Python, JavaScript, HTML, C++, C# and SQL) and able to solve coding problems (think LeetCode, HackerRank, etc). For each coding problem, you must be able to explain how your solution solves the problem.
+Benefits:
+This is a full-time or part-time REMOTE positionYou’ll be able to choose which projects you want to work onYou can work on your own scheduleProjects are paid hourly, starting at $40+ USD per hour, with bonuses for high-quality and high-volume work
+Responsibilities:
+Come up with diverse problems and solutions for a coding chatbot Write high-quality answers and code snippetsEvaluate code quality produced by AI models for correctness and performance
+Qualifications:
+Fluency in English (native or bilingual)Proficient in at least one programming language (Python, JavaScript, HTML, C++, C# and SQL)Excellent writing and grammar skillsA bachelor's degree (completed or in progress)
+Note: Data Annotation payment is made via PayPal. We will never ask for any money from you. PayPal will handle any currency conversions from USD.",Python; JavaScript; Hypertext markup language HTML; C++; C#; SQL
+3901961521,Springboard Innovation Fellow at Hillel at The George Washington University,"Springboard Fellow 
+
+Hillel at The George Washington University 
+
+Role Overview
+
+Make your mark on Jewish student life by joining Hillel at the George Washington University (GW Hillel) as the Springboard Fellow. You will build one on one relationships with students, plan and execute engaging events and programs around campus, and help inspire students to make a commitment to Jewish life . GW Hillel, located in the heart of our nation’s capital, welcomes students each year who are thirsty to make a difference in the world. Our collaborative staff team work together to help them do so through a Jewish lens, providing the sense of belonging and community to help them navigate life’s challenges and make a positive impact. 
+
+The GW Hillel Springboard Fellow will continue to play a key role in this process. You will inherently understand that this work begins with engagement, hitting campus to listen closely to the needs and hopes of our student population. You will use this information to take advantage of our city as a learning laboratory, helping students find meaningful opportunities for volunteering, education, bridge building, and more. These opportunities should enhance their understanding of the world, how they can make change, and how they strengthen their own identity. You will be well-versed in the moment facing the Jewish community right now, and will support students in taking ownership of their Jewish experience. You'll wake up each day (or at least most) and be genuinely excited and enthusiastic about creating an inviting place that inspires students to explore, experience, and create vibrant Jewish lives. This is so much more than your average 9-to-5.
+
+About The Springboard Fellowship
+
+The Springboard Fellowship is a paid, two-year fellowship that brings recent college grads with raw talent, passion, and skills needed to reimagine and redesign Jewish student life to college campuses across North America.
+
+Trained in Relationship-Based Engagement, Human-Centered Design and other entrepreneurial frameworks, you will be exposed to the most successful initiatives from across the Hillel movement. Fellows will work with students to imagine, create, and refine experiences for Jewish life that dramatically impact student engagement, efficiently and strategically apply and scale successful initiatives from across the movement, and give birth to cutting-edge ideas that have the potential to transform how Hillel and creates inclusive spaces for #AllKindsOfJewish.
+
+We’re looking for people who embrace challenges, take risks, fail, and learn from the past, while maintaining their passion and sense of humor. Extensive Jewish education is not necessary — just an interest in creating a vibrant Jewish community, a commitment to learning, and the desire to make a difference in the lives of students.
+
+Goals
+
+Actively contribute to shaping GW Hillel by engaging more students than ever before through education, programming, and one on one engagement. Collaborate with students, colleagues, and relevant campus partners to build relationships and develop programs that meet the moment and support the vision of GW Hillel. 
+
+What You'll Do
+
+You will look at Judaism and the Jewish community through a lens of empathy and bridge-building. You will use Washington, DC as your classroom- attending marches, protests, embassies, concerts, galleries, and so much more. You’ll work with the greater DC community and all of the organizations based in the city. You’ll have a front row seat to the global stage, and you’ll help to make it relevant, relatable, and attainable for college students. You’ll actively help students explore their role in the greater DC community and all that it has to offer.You will be radically warm and welcoming, listening to students with all backgrounds and opinions equally. You will be motivated and able to turn ideas into actions, thinking critically about event planning and program logistics. You will try new things and understand that the GW Hillel team will play to your strengths; while your stated job description will be rooted in identity building, you will have an understanding that each staff member has the opportunity to grow and manage other needed work projects for the organization. Your work will fit into the ecosphere of GW Hillel by- Embracing Empathy: You have deep compassion and understanding of others values and opinions and know this job is not specifically to follow your own passion projects; you are able to support students in reacting and engaging with their community empathetically. Promoting Nuance: You are willing to facilitate conversations and experiences that bring together diverse perspectives for productive conversations. You are unafraid of healthy and respectful disagreement and discomfort that leads to stronger ties. Student Engagement: You listen thoughtfully to the needs of our students and will be unafraid to reach out to any and everyone. You meet students where they are on campus and in their own Jewish journeys. 
+
+Who You Are
+
+You’re A Relationship-Builder: You thrive on meeting new people, understanding their interests, and forging meaningful connections. You’re A Collaborative Team Player: You enjoy working collaboratively with a team to solve problems and explore new initiatives. You’re A Passionate Learner: You love learning and continuously building up your Jewish knowledge. You’re An Innovative Educator: You believe in infusing education into captivating experiences that stimulate the imagination. You’re A Facilitator: You thrive in creating spaces for students to converse, share ideas, and explore and develop their own ideas on relevant issues. You’re A Recent College Grad: Whatever your degree, you are excited about Jewish life on campus and have experience as a participant and maybe even as an educator in a Jewish educational setting. You’re A Creative Thinker: You are constantly reimagining the ordinary, seeking ways to repurpose and improve things.You’re A Bold Visionary: Think big and creatively, viewing everything as a possibility and embracing a risk-taking, entrepreneurial spirit. 
+
+~You’re A Springboard Fellow ~ 
+
+What You’ll Bring To The Job
+
+0 -3 years professional work experience Bachelor's degree This is an in-person role location in Washington, DC; remote work is not available for this position Strong entrepreneurial spirit. Things may not always go according to plan and you must be willing to take risks and learn your wins as well as your losses.Confidence initiating and running programs, and comfort asking questions.Ability to collaborate across teams both inside and outside of Hillel.Willingness to admit what you don’t know, and excitement to learn in those areas.Creative problem-solving. Excitement to continue developing your own relationship to Judaism.
+
+What You’ll Receive
+
+Competitive salary in the nonprofit marketplace. The salary range for this role is $45,000-$47,000. A comprehensive benefits package, including health insurance, retirement plan, Life, AD&D and Long Term Disability (LTD) insurances, Flexible Spending accounts, generous vacation/sick time, and parental leave. High-level professional development to help develop core skills in experiential education, including learning from some of the most innovative organizations in Jewish education today. $3,200 in professional development funds from the Springboard Fellowship to utilize over the course of two years. Intensive Jewish summer and year-long learning experiences that will provide you with the knowledge, passion, and critical tool kit to fuel your work building our Jewish communities. Mentoring and career coaching to help you during and after your Fellowship.A network of terrific colleagues from across the Hillel movement. Travel opportunities, both domestically and internationally, multiple times per year (if permitted, following COVID-19 safety guidelines).
+
+About GW Hillel
+
+GW Hillel proudly serves more than 3,000 Jewish undergraduates and 1,500 Jewish graduate students of GW. For the last five years, GW Hillel has transformed our presence and program our campus, fostering unique and innovative ways for our students to engage in Jewish life, while committed to the development and growth of our talented staff. GW Hillel is also about to embark on a capital campaign within the coming year, an exciting new chapter for our organization. Located in historic Foggy Bottom in Washington DC, George Washington University is one of the most dynamic campuses in the world. Our students have unparalleled opportunity to study and work alongside leaders and practitioners in every discipline, to take part in the interchanges that shape our community and the world. It is this backdrop that animates the work at GW Hillel each and every day.
+
+About Hillel International
+
+In 1923, Rabbi Benjamin Frankel started Hillel with humble means, a noble mission and a breathtaking vision: to convey Jewish civilization to a new generation. Today, Hillel International continues to enrich the lives of Jewish students and is the largest Jewish campus organization in the world at more than 550 colleges and universities across North America and around the world. As Hillel evolves as an organization, the mission remains steadfast: to create lasting connections with every Jewish student that foster an enduring commitment to Jewish life, learning, and Israel and train them to become the next Jewish leaders.
+
+Hillel is an equal opportunity employer. We are committed to creating an accepting and inclusive environment for all.",Teamwork; Critical Thinking; Problem Solving
+3901977316,Project Manager,"Project Manager11 months+Hybrid; Seattle, WA 
+Top requirements: Case Management ResearchSomeone who comes from a consumer electronics background / understanding Project Management - 5+ years 
+Responsible for the coordination and completion of project/program. Oversees all aspects of projects. Sets deadlines, assigns responsibilities, and monitors and summarizes progress of project/program. Prepares reports for upper management regarding status of project/program. 
+May require a bachelor's degree and 4-7 years of experience in the field or in a related area. Familiar with a variety of the field's concepts, practices, and procedures. Relies on extensive experience and judgment to plan and accomplish goals. Performs a variety of tasks. Leads and directs the work of others. A wide degree of creativity and latitude is expected. Typically reports to a manager or head of a unit/department.
+Team Role Specifics:- Contractor will be responsible for following and participating in Customer Experience case management supporting the organizations processes to help the team scale up as the number of inbound requests fluctuate.- Contractor will action end to end case management processing of inbound requests from intake tickets that includes solving replacement level issues for warranty support and lead Right to Repair requests. Right to Repair requests include support of logistics execution of requested spare parts and repair guides to end customers in adherence with government policy that reflects compliance with new regulations and policy developments. Warranty support includes research and feedback on configurations and resolving with partner teams.- Contractor will effectively work with relevant internal teams when intake requests that are incomplete and need further clarification for the team to monitor and support.- Contractor will provide program management level support through pulling and reporting KPIs for internal reviews including intake requests and resolutions, creating and deploying Customer Satisfaction Surveys for customers, compile the results and share findings with teams",Project Management
+3902746756,Coder - Patient Accounting - Full Time 8 Hour Days (Non-Exempt) (Non-Union),"Codes and abstracts documents such as patient charts and pathology reports utilizing diagnostic codes. Enters data into computer system(s).
+
+Essential Duties
+
+
+Codes, abstracts and SMARTS, inpatient, concurrent and/or Ambulatory Surgery and/or Outpatient Records accurately and in a timely period of time in accordance with regulatory agencies, corporate and Hospital specific guidelines/criteria. Assist in ensuring that all medical records contain information necessary for optimal and accurate coding and abstracting. Assist in the retrieval of statistical data from inpatient and outpatient records, as requested by the medical staff and other hospital departments for use in their evaluation and planning and health care related programs, and for research programs.POLICIES AND PROCEDURES Implements policies and procedures as directed by Lead Coder and/or Director Understands all coding, abstracting principles and provides input into coding guidelines for all staff. Ability to evaluate and operate systems to determine whether or not current policies and procedures are functioning and makes recommendations to the lead coder for changes.CODING Codes Inpatient and Outpatient records utilizing ICD-9-CM and CPT Classification Systems Ability to utilize encoding system to optimize reimbursementCodes all cases in accordance with hospital policy and established coding guidelinesCODING ACCURACY Ability to achieve a 95% accuracy rate as determined by an annual review of coding and/or department quality review(s).ABSTRACTING ACCURACY Abstracts pertinent information and achieves a 95% abstracting accuracy rate.TIMELINESS OF CODING/PRODUCTIVITY Works with Lead Coder to ensure 95% of patient bills are dropped within 5 days after patient discharge/date of service Works with Lead Coder to ensures the remaining 5% of patient bills are dropped within 2 weeks of discharge/date of service Maintains minimum productivity standards (See HIM Practice Guidelines) and strives to maintain a steady level of productivity and provides consistent effort. Assist other coders in performance of duties including answering questions and providing guidance. Assists Business Office, Admitting and other departments in answering coding questions and/or providing information so that an interim bill can be generated. Assists with physicians, physician office staff and hospital ancillary department staff with diagnostic or procedural coding questions. Assists the Lead Coder in monitoring unbilled accounts to ensure that the oldest records are coded and/or given priority. Assists in the correction of regulatory reports as requested.Demonstrates an understanding of policies and procedures and priorities, seeking clarification as needed.Participates in continuously assessing and improving departmental performance.Works and communicates in a positive manner with management and supervisory staff, medical staff, co-workers and other healthcare personnel.SYSTEMS Understands EPF Functionality Understands PBAR Functionality and it’s Interface with Clin-Trac Understands Clin-Trac Functionality and it’s Interface with PBAR Understands and knowledgeable about SMARTPerforms other duties as requested/assigned by Director, Lead Coder or designee.
+
+
+Required Qualifications
+
+
+Req High school or equivalentReq Specialized/technical training; Combined experience/education as substitute for minimum education Successful completion of college courses in Medical Terminology, Anatomy & Physiology and a certified coding class.Req 1 year One to three years experience in ICD-9-CM and CPT-4 coding of inpatient and/outpatient records in an acute care facility and experience in using a computerized abstracting, encoding and database systems is required.Req Experience in using a computerized coding & abstracting software and an encoding/code-finder database systems.Req Demonstrates excellent verbal and written communication skills.Req Organization/time management skills.Req Able to function independently and as a member of a team.Req Demonstrate excellent customer service behavior.
+
+
+Preferred Qualifications
+
+Required Licenses/Certifications: 
+
+
+Req Fire Life Safety Training (LA City) If no card upon hire, one must be obtained within 30 days of hire and maintained by renewal before expiration date. (Required within LA City only)Req Certified Professional Coder - CPC (AAPC) AHIMA Certified Coding Associate (CCA); or AHIMA Certified Coding Specialist - Physician (CCS-P); or AHIMA Certified Coding Specialist (CCS); or AAPC Certified Professional Coder – Hospital (CPC-H). If there is the absence of a national coding certificate and the coder possesses any one of the following national certifications, the coder will be required to pass any of the national coding examinations Re: the aforementioned coding certificates within six (6) months of employment: 1. AHIMA Registered Health Information Technician (RHIT) 2. AHIMA Registered Health Information Administrator (RHIA) Successful completion of the hospital specific coding test – with a passing score of ≥70%.
+
+
+The hourly rate range for this position is $33.00 - $54.02. When extending an offer of employment, the University of Southern California considers factors such as (but not limited to) the scope and responsibilities of the position, the candidate’s work experience, education/training, key skills, internal peer equity, federal, state, and local laws, contractual stipulations, grant funding, as well as external market and organizational considerations.",Communication; Time Management; Teamwork; Customer Service
+3902834649,Lean Specialist,"Here at UPG, our motto is “Stronger Together”! Our success continues to be driven from within, starting with our dedicated employees who operate with a sense of urgency, commitment to customers and flexibility to do what is right. Founded in 2014, UPG Enterprises, LLC is a high growth, privately held operator of world-class diversified industrial businesses. Our family of companies has been built from more than 15 acquisitions in the metals, manufacturing, distribution, and logistics segments. Approaching $1.5B in annual revenue, the UPG portfolio of companies operates across the U.S., Canada, and Mexico.If you’re looking for a unique opportunity with a company that offers strong benefits, professional expertise, a dynamic work environment that champions entrepreneurial spirit, hands-on responsibility, and real opportunity for career development, we want to hear from you!The Lean Specialist role will assist with implementing and sustaining Lean Initiatives for the organization. They will partner with the CI team and facilitate Kaizen Events and Process Improvement throughout the organization. This person will serve as a key player in helping develop a world class Lean manufacturing and continuous improvement culture. This will include training employees on Lean tools, planning and coordination/leading of Kaizen events, monitoring performance vs. improvement targets, sustaining changes made during events and execution of continuous improvement projects. This person will work closely with operations across all levels of the organization and will report to the Lean Manufacturing Manager. Primary Duties and Responsibilities: Organize and coordinate Kaizen activities, including the planning and execution of Kaizen events/teams. Perform the role of Facilitator, Team Leader, or Team Member on Kaizen events, and facilitate event training.Assist in the collection and preparation of clean data for each Kaizen event. Partner with local leadership team to ensure 90-day sustainment of Kaizen event improvements.Facilitate training sessions on UPG Playbook. This includes Principles of Lean Manufacturing, Daily Management, Gemba, Standard Work, 5S, Standard Work Cell Layout, Value Stream Mapping, and other Lean Manufacturing techniques.Contribute to and promote Continuous Improvement throughout the plant including methods, tools, roadmaps, elaboration, and deployment.Partner with local leadership to identify Lean opportunities and create action plan.Implement and monitor sustainable visual management programs throughout the plant.Coordinate and collaborate with other Lean personnel across UPG Enterprise. Support and promote plant-wide Safety initiatives.Additional duties as assigned.Position Requirements:Bachelor’s degree in engineering, Business, Project Management, or related manufacturing area such as Quality, Supply Chain, etc.4-7 years of demonstrated qualified Continuous Improvement experience in a leadership role.Experience establishing and managing quality performance metrics and Continuous Improvement throughout product and process value streams.Ability to lead strategic Kaizen Events across sites within a cross functional group.Experience delivering training, coaching, and developing at all levels.Demonstrated analytical skills and understanding of problem-solving techniques. Proficiency in analyzing business needs, determining appropriate solutions and/or opportunities, and deploying them.Strong Microsoft Office experience.Strong interpersonal skills with the ability to influence, communicate, motivate, instill confidence, and persuade in difficult or complex situations.Lean Six Sigma qualification is preferred.Incentives:Annual bonus eligibilityFull benefits package: Medical -Vision-Dental-Life-Disability-HSA-FSA401(k) Match: 50% on the first 6% of contributionsTuition Reimbursement offered.Diversity & Inclusion StatementUPG Enterprises LLC and its Affiliates is an equal opportunity employer committed to a diverse and inclusive workforce.",Project Management; Leadership; Mentoring; Problem Solving; Communication; Microsoft Office software; Teamwork
+3902835537,Senior Accountant,"Job Description:An A-rated property & casualty company is looking for a Senior Statutory Accountant to join their growing team. This professional will deliver accurate & on-time financial reporting on both a GAAP & Stat basis, assist with quarterly/annual statutory filing submissions, process gross & ceded technical account journals and reconciliations, maintain/reconcile balance sheets & general ledger accounts, and build out and formalize process documentation. This opportunity is direct hire; candidate must be local to Rolling Meadows, IL or Jacksonville, FL and able to commute into the office.
+Requirements:3-5+ years of accounting experience within the property & casualty insurance industry2+ years of experience assisting with statutory filingsMust be local Rolling Meadows, IL or Jacksonville, FL and able to commute into the office",
+3902841988,Senior Field Service Engineer- Controls ,"Looking for more than just a job? MKD Electric offers careers. Rewarding careers at that! We provide excellent benefits, training, educational opportunities, and promote from within the company. Powercor is the specialty services division of MKD Electric we are a NICET-certified electrical testing, engineering, controls, and automation company. Our controls and engineering consultants are ready to support organizations providing best-in-class services in electrical testing, system design, electrical engineering, systems integration, commissioning, equipment servicing, and retrofit services.For over twenty years, we have designed, built, installed, and maintained our clients’ systems, projects, and facilities with a wide range of service offerings. We focus on safety, value, and quality as well as building and maintaining lasting relationships with a variety of national clients in renewables, data centers, oil and gas, food and beverage, manufacturing, chemical, and pharmaceutical fields. Quickly moving into other industries, we are a fast-paced and agile company looking for a best-in-class Senior Field Service Engineer willing to roll up their sleeves and exude a passion for the field.
+MKD Electric is seeking an experienced Senior Field Service Engineer. As part of this role…A Senior Field Service Engineer is responsible for providing preventative maintenance, repair services, and commissioning support on low, medium, and high voltage (Up to 500kV) electrical systems. The Senior Field Service Engineer is required to have a basic understanding of mechanical and electrical systems and components, as well as a fundamental understanding of the tools and processes required to complete system maintenance and repair activities.A Senior Field Service Engineer is responsible for delivering high quality service and customer satisfaction, as well as, working well with the team and providing support/coverage as per business needs. What you will do...
+• Provide high-level technical service to all customers, to include engineering support, assist with network topology planning and system controls design functionality.• Provide customer support and work with the project engineers, other system engineers, end-users, to assist in developing cost effective methods for an efficient SCADA controls design and system solution. Work with essential/key team members to understand their systems requirements to ensure the correct IP infrastructure, points list, critical alarms, and scaling set points are integrated as designed.• Knowledge/understanding of HMI system integration concepts and SCADA applications.• Update company BMS/EPMS standards, specifications, management, philosophies, duties, and responsibilities.• Work on construction sites, assisting the site controls engineer with BMS system deployments, validations of design and installation, PLC code development & deployment, ventilation, chiller plant alarming, monitoring of feedback associated with valves, fans and controls associated with BMS system and integration.• Knowledge of SCADA, BMS, and PLC systems and low voltage controls systems and how they operate within the BMS/EPMS umbrella.• Assist in validating BMS system sequences of operation and alarm points. Validate and provide CX support for system testing and point to point verifications during levels 1 through 5 commissioning.• Develop and implement QA procedures to ensure quality control performed by others is properly implemented throughout projects.• Write detailed daily reports pertaining to jobsite milestones related to mechanical engineers and integration on BMS projects.• Develop ISA data sheets for temperature, level, flow, and pressure transmitter/sensors, along with control valves, positioners, and other types of mechanical instrumentation.• Perform inspections, testing and commission facility monitoring systems.• Be willing and able to run a BMS field team.• Coordinate project work internally within the department and externally with other departments to ensure all projects are completed on time and within budget. What you will need to succeed...
+• B.S. in an engineering-related discipline (preferred in mechanical or electrical engineering) or 5 years of field experience.• Field service experience, preferably with the following programs/software: Rockwell Factory Talk; Tridium; Schneider Electric: Powerlogic/Struxureware; Siemens: Apogee; Ignition: Inductive Automation; Eaton Networks; Field Servers; Jace Controllers; Bacnet; Niagara.• Minimum 2 years of system integration experience working in a role as a team lead or project manager.• Ignition certification is a plus.• Experience in the mission critical data center sector is highly valued.• Must have a working knowledge with MQTT-Sequel Server-Ignition core protocols.• Knowledge and experience with the Power User Level of Windows and the associated skillset.• Understand electrical and mechanical schematic diagrams, control diagrams, prints, MOP-building operations, understanding of electrical theory, chiller control circuits and industrial HVAC systems.• Solid foundation of all communication protocols-Modbus, Modbus-TCP, etc.• Must have excellent communication and collaboration skills, ability to work in a fast-paced environment, be organized, and have good problem-solving skills.• Able to manage large scale controls projects, specifications, track project schedules, and customer requirements.  Physical demands…
+The Physical demands described within are representative of those that must be met by an employee to successfully perform the essential functions of this job.• Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. • Must be able to lift to 60 pounds independently; lifting from knee to shoulder heights; other lifting required from various levels.• Must be able to carry and transport up to 60 pounds up to 20 feet.• Requires standing for extended period with frequent stretching, reaching, walking, and stooping, pushing and/or pulling in an environment that may be cold, hot, noisy, and wet and may have fumes or odors. What you’ll love about us… 
+MKD employees are the company’s greatest assets. To ensure employees are living life to the fullest we offer a wide range of benefits to ensure a well-balanced and healthy lifestyle in the office and at home. From mental wellbeing, physical health, and financial planning, to engaging perks and discounts, we are in the business of celebrating and supporting all of the moments that matter. Along with flexible vacation, and parental leave, we prioritize initiatives that support the growth, development, and happiness of our people. • On the job training with fully accredited training programs • Eligibility to Medical, Dental, and Vision benefits and 401K with company match • Access to opportunities to expand your skill set and share your knowledge with others across the organization• Company culture of promotions from within, with a start-up atmosphere allowing for varied and rapid career growth & development This role is not eligible for visa sponsorship.
+MKD Electric is an equal employment opportunity employer. All applicants receive consideration for employment without regard to race, color, religion, gender, sexual orientation, gender identity or expression, marital status, national origin, age, mental or physical disability, protected veteran status, or genetic information, or any other basis protected by applicable law. MKD Electric also prohibits harassment of applicants or employees based upon any of these protected categories.Please note this job description a comprehensive listing of activities, duties, or responsibilities that are required of the employee for this job. Duties, responsibilities, and activities may change at any time with or without notice.",Customer Service; Communication; Teamwork; Problem Solving; Project Management; Microsoft Windows
+3902877529,Inpatient Pharmacy Technician 2 (Pharm Tech),"Prepares and delivers medications to patients and/or nursing units under the direct supervision of a licensed pharmacist/licensed independent practitioner. Demonstrates the ability to competently work in different (omit) general and specialized areas of pharmacy practice.
+
+Demonstrates the ability to competently work in general and specialized areas of pharmacy practice.Participates in the training of new employees.Fills and delivers medications under the supervision of a licensed pharmacist/licensed independent practitioner.Policies and procedures are followed consistently.Ensures adequate supplies are available for continuous patient care.Triages and escalates any questions or issues outside the pharmacy technician scope of practice to the staff pharmacist or supervisor as needed.Uses appropriate systems for processing of patient information.Ensures quality assurance is maintained according to departmental and legal requirements.Operates pharmacy equipment appropriately.In addition to the above job responsibilities, other duties may be assigned.
+
+Position Compensation Range: $20.68 - $32.05 Hourly
+
+Minimum Requirements
+
+Education: High School Graduate or Equivalent
+
+Experience: 6 months minimum relevant experience required
+
+License/Certification: Commonwealth of Virginia Pharmacy Technician Registration required. CPhT credential through National Healthcareer Association (NHA) or Pharmacy Technician Certification Board (PTCB) required. For team members hired prior to February 1, 2020, certification as CPhT through NHA or PTCB is required by January 31, 2022.
+
+PHYSICAL DEMANDS
+
+Job requires standing for prolonged periods. Proficient communicative, auditory and visual skills; Attention to detail and ability to write legibly; Ability to lift/push/pull less than 20lbs.
+
+The University of Virginia, including the UVA Health System which represents the UVA Medical Center, Schools of Medicine and Nursing, UVA Physician’s Group and the Claude Moore Health Sciences Library, are fundamentally committed to the diversity of our faculty and staff. We believe diversity is excellence expressing itself through every person's perspectives and lived experiences. We are equal opportunity and affirmative action employers. All qualified applicants will receive consideration for employment without regard to age, color, disability, gender identity or expression, marital status, national or ethnic origin, political affiliation, race, religion, sex (including pregnancy), sexual orientation, veteran status, and family medical or genetic information.",Communication; Attention to Detail
+3902940947,Assistant Store Manager,"The Fresh Market & You
+
+Our mission is to make everyday eating extraordinary for our guests, and we are looking for a new team member who will commit to helping us deliver on this mission.
+
+Our Added Benefits For Joining The Fresh Market Team
+
+Team Member discount of 30% Early Earn Wage Access (You can access up to 50% (max $500) of your earned wages on-demand per pay period)401K contribution and company matchFinancial Wellness ProgramPersonal time off and additional time off purchase plans are availableMedical, Dental, Vision, Disability, and Life Insurance for individual, spouse, partner, and familyDiscounts on pet insurance, daycare, event tickets, and many more.
+
+About The Position
+
+Do you have a passion for food? Are you committed to delivering a excellent experience for guests? If so, this may be the perfect job for you. As our Assistant Store Manager, you are an ambassador of the store, demonstrating excellent hospitality for both guests and team members. In conjunction with the Store Manager, you will help strengthen team engagement, maximize team productivity, and play a role in driving business results.
+
+What You'll Do
+
+With the Store Manager, you are a store ambassador and leading example of exemplary hospitality to our guests and team members; educating team members and guests on products and services to provide meal solutions Create and manage team schedules with the store manager, aligning with guest shopping hours to ensure guests receive an excellent shopping experience Assist in analyzing sales reports, P&L reports, and other metrics to make and execute business decisions and design plans that drive business success Assist in forecasting and maintaining store teams by collaborating with Store Manager and Talent Acquisition in the sourcing, selecting, and hiring of new team members Assist the store manager in partnering with the Guest Services Manager provide team members a hospitable orientation and onboarding experience team members Assist with the training of the team through The Fresh Market Academy and “on-the-job” training to provide excellent guest service in a safe and secure manner Coach team members to optimize operations and further team development and increase retention Assist in managing the store, inventories and teams for effective minimization of product loss Ensure that your team members are adhering to The Fresh Market standards and policies Manage the store’s social media presence, following The Fresh Market guides and standards Partner with store and department managers to enhance teamwork and team engagement With store manager, ensure department adherence to all safety requirements and protocols including food safety per TFM policies, and per law.
+
+Availability:
+
+This position requires the willingness to work a flexible schedule, including weekends, days, evenings, and holidays. 
+
+Qualifications
+
+At a minimum, what you’ll need:
+
+Must have a High School Diploma or equivalent and a minimum of 5-7 years of retail experience and at least years in a leadership role Strong working knowledge of MS Office; Word, Excel, Outlook Proven oral and written communication skills that allow for productive communication with team members, management, and guests Ability to read, understand and follow planograms, layouts, and schematics of the department for merchandising Ability to read, understand, and follow policies and procedures 
+
+Preferred Qualifications
+
+Perishable, Hospitality, and/or Grocery Retail experience Production Planning Software experience Experience in Applicant Tracking Software (iCIMS preferred) 
+
+Physical and Work Conditions
+
+Repetitive hand/arm movements, grasping, bending, reaching, ability to lift, push or pull up to 50 pounds by oneself, exposure to extreme temperatures Ability to use tools and equipment: knives, ladders, stepstools, box cutters, pallet jacks, and other equipment (unless under the age of 18) Required to spend long periods of time on feet and stand or walk without a break (for up to 4 hours or as required by law) Required to wear an approved hat, hair net, and/or beard guard, and personal protective equipment 
+
+We are proud to be an Equal Opportunity Employer:
+
+The Fresh Market is a proud, equal-opportunity employer that is committed to creating a diverse, equitable, and inclusive workplace. 
+
+Reasonable Accommodation: Consistent with applicable laws, The Fresh Market will provide reasonable accommodations for qualified applicants and team members, unless doing so would result in an undue hardship to The Fresh Market. This guiding principle applies to all aspects of employment, including hiring and job assignment, compensation, discipline, termination, and access to benefits and training. 
+
+The statements in this job posting describe the general nature and level of work expected in this role but are not all inclusive. The Fresh Market looks forward to talking with interested candidates to share additional details about the applicable responsibilities, duties and skills required
+
+IND123
+
+",Teamwork; Leadership; Microsoft Word; Excel; Microsoft Outlook; Communication; Applicant tracking software; Mentoring
+3902946046,Electrical Engineer,"Company DescriptionFirst Aviation Services Inc. is a leading provider of repair and overhaul, rotables management, and engineering services to the aviation industry worldwide. The company's principal operating subsidiaries are Aerospace Turbine Rotables, Inc., and Evōlution Aerospace, Inc. in Wichita, KS, and Piedmont Propulsion Systems, LLC in Winston-Salem, North Carolina. Piedmont Propulsion Systems is recognized for its propeller maintenance and overhaul solutions and is the largest dedicated propeller facility in the world with FAA and EASA certifications. Aerospace Turbine Rotables specializes in the repair and overhaul of various aircraft system components for corporate, paramilitary, and military markets.
+Role DescriptionThis is a full-time on-site role for an Electrical Engineer located in Fort Lauderdale, FL. The Electrical Engineer will be responsible for electrical design, power distribution, and power systems. They will work on designing and implementing electrical solutions, ensuring the efficient and safe operation of electrical systems, and collaborating with a multidisciplinary team to meet project goals and timelines.
+QualificationsElectrical Design and Engineering skillsStrong analytical and problem-solving skillsAbility to work independently and collaborativelyExcellent communication and interpersonal skillsBachelor's degree in Electrical Engineering or related fieldExperience in military or the aviation industry is a plus",Problem Solving; Teamwork; Communication
+3903459542,LPN,"How We Care For You
+
+At Rochester Regional Health, we are dedicated to getting health care right. Our robust benefits and total rewards foster employee wellbeing, professional development and personal growth. We care for your career while caring for the community.
+
+Personal Time that includes Vacation Time, Sick Time & HolidaysHealth & Wellness Benefits starting Your First DayMedical, Dental & Vision Programs tailored to Your NeedsStudent Loan Repayment ProgramFree ASN to BSN Program through Advance UTuition Assistance & Reimbursement ProgramClinical LadderEmployee Referral Program with Bonuses up to $10kCertification Support and PayRelocation AssistanceAdvancement OpportunitiesRetirement Savings ProgramEmployee Assistance Program including free Mental HealthSame Day Pay through Daily Pay
+
+STATUS: Per Diem
+
+LOCATION: Wilson
+
+DEPARTMENT: Primary Care
+
+SCHEDULE: M-F Days
+
+ATTRIBUTES
+
+Medical Assistant Certification or medical assistant experience preferredStrong customer service, computer, and communication skillsBilingual preferred
+
+Responsibilities
+
+Patient Care & Physician Assistance. Room patients in a timely fashion, complete patient work-up, obtain vital signs, assist physicians with procedures; manage physician orders and complete appropriate forms/requests; report issues to a licensed staff member when necessaryMaintenance. Ensure treatment rooms are stocked as needed; update and maintain patients’ e-recordCompliance. Adhere to required department and system protocols, HIPAA regulations and local, state and federal requirements
+
+Education
+
+LICENSES / CERTIFICATIONS: 
+
+BLS - Basic Life Support - American Heart Association (AHA), LPN - Licensed Practical Nurse - New York State Education Department (NYSED)
+
+Physical Requirements
+
+M - Medium Work - Exerting 20 to 50 pounds of force occasionally, and/or 10 to 25 pounds of force frequently, and/or greater than negligible up to 10 pounds of force constantly to move objects; Requires frequent walking, standing or squatting.
+
+For disease specific care programs refer to the program specific requirements of the department for further specifications on experience and educational expectations, including continuing education requirements. 
+
+Any physical requirements reported by a prospective employee and/or employee’s physician or delegate will be considered for accommodations. 
+
+Pay Range
+
+$17.25 - $18.90
+
+City
+
+Rochester
+
+Postal Code
+
+14621
+
+The listed base pay range is a good faith representation of current potential base pay for a successful full time applicant. It may be modified in the future and eligible for additional pay components. Pay is determined by factors including experience, relevant qualifications, specialty, internal equity, location, and contracts.
+
+Rochester Regional Health is an Equal Opportunity/Affirmative Action Employer.
+
+Minority/Female/Disability/Veterans by a prospective employee and/or employee’s Physician or delegate will be considered for accommodations.",Customer Service; Communication
+3903807846,Inventory Control Clerk I with Forklift,"Location: Cummins Building MDC 1(Memphis, TN)
+
+Shift: 1st Shift 
+
+About FedEx Supply Chain
+
+FedEx Supply Chain, a subsidiary of FedEx Corp. (NYSE: FDX), is a leader in the third-party logistics industry offering a diverse service portfolio that enables commerce for businesses. With a proven track record of innovation and operational excellence, FedEx Supply Chain takes a consultative approach to optimize logistics processes, implement innovative technology and drive continuous improvement. By leveraging best practices and the world-renowned FedEx network, FedEx Supply Chain delivers leading solutions that provide flexibility, enable scalability and improve cost-effectiveness for customers. Through more than 11,000 employees, 130 operations and 35 million square feet of warehouse space, FedEx Supply Chain manages nearly 150 million packages and processes 358 million returns each year. For more information, go to supplychain.fedex.com.
+
+We Have….
+
+ A strong FedEx brand consistently ranked among the world’s most admired and trusted employers. A top notch leadership team with the experience needed to grow and develop your career. An open mind for new ideas and creative methods. A strong compensation and benefits package, including health, vision, dental, 401k with a strong match and much more!
+
+General Summary….
+
+The Inventory Control Clerk I-forklift is responsible for maintaining accurate records of inventory. The Inventory Control Clerk handles all paperwork and procedures necessary to meet this goal. They verify all orders received and shipped and ensure that the orders properly recorded in the company’s records. The Inventory Control Clerk accounts for all defective or damaged products and follows with appropriate corrective action.
+
+This position will be responsible for…..
+
+ Administers cycle count program. Maintains and reports all inventory metrics. Liaison between departments regarding inventory accuracy issues. Audits, corrects, tracks and reports all errors to identify opportunities for accuracy improvements. Researches and creates reports regarding any losses or variances. Prints and assigns daily pick lists and resolves any missing items. Manages all recall inventory and reporting. Monitors and reports warehouse capacity. Follows all safety rules and regulations per company guidelines. Clean and report all breakage according to company guidelines. Maintains 100% quality work and 100% accuracy levels. Participates in departmental continuous improvement opportunities. Thorough understanding and adherence of safety rules and regulations, and reporting requirements. Relies on instructions and pre-defined guidelines to perform the functions of the job. Requires immediate supervision. Other duties as assigned or requested
+
+You might be a great fit if….
+
+Education/Experience
+
+ High School Diploma or equivalent education and 0-2 years relevant experience. 1 year of warehouse experience preferred. 1 year of forklift operating experience strongly preferred. Proficient in Microsoft Office Applications Excellent verbal and written communications skills.
+
+Physical/Cognitive Requirements
+
+With or without accommodation:
+
+ Ability to follow policies and procedures. Ability to read, write and interpret information. Ability to add, subtract, multiply and divide. Ability to use hands to finger, handle, or feel. Ability to sit/walk/stand for up to 8 hours per day. Must possess visual acuity, i.e., close, distance, and color vision, depth perception and the ability to adjust focus.
+
+FedEx Supply Chain, Inc., as well as its subsidiary companies, is an equal opportunity employer. We evaluate qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, veteran status, and other legally protected characteristics.
+
+The FedEx Logistics companies are committed to providing access, equal opportunity, and reasonable accommodation for qualified individuals with disabilities in its application procedures, hiring, and other terms and conditions of employment. To request a reasonable accommodation, please contact Fxl.talentacquisition@fedex.com.
+
+Job ID: 52158
+
+Schedule: Full-time",Microsoft Office software; Communication
+3903887808,Weekend-Only Housekeeper,"Job Summary
+
+Información disponible en español a continuación.
+
+A Housekeeper is primarily responsible for maintaining clean and attractive guest rooms hallways and public areas in the hotel servicing guest rooms daily in accordance with hotel procedures stocking cart with room supplies and replacing bed linens and replenishing guest room supplies while following company standards and safety/security procedures. In some instances this role would also be responsible for conducting ‘deep cleaning’ activities within the guest room in conjunction with preventative maintenance tasks.
+
+Recamarera tiene la responsabilidad de mantener limpias ordenadas y atractivas las habitaciones de los clientes pasillos áreas públicas del hotel limpiando los cuartos de acuerdo a los procedimientos del hotel llenar los carros con material reemplazando la línea y reabastecer el cuarto de amenidades siguiendo las normas de la empresa y los procedimientos de seguridad. En algunos casos esta función también sería responsable de realizar actividades de 'limpieza profunda' dentro de la habitación de invitados junto con tareas de mantenimiento preventivo.
+
+Qualifications
+
+ Responsibilities 
+
+High School diploma or equivalent and/or experience in a hotel or a related field preferred.This position requires strong attention to detail ability to communicate effectively with guests and team members verbally or in written form.Must be able to convey information and ideas clearly.Must be able to evaluate and select among alternative courses of action quickly and accurately.Must work well in stressful high pressure situations.Diploma de enseñanza secundaria o equivalente y de preferencia con experiencia en trabajos de hotelería o similares.Esta posición requiere altos niveles de atención al detalle habilidad de comunicarse efectivamente con huéspedes y compañeros de equipo oralmente o de forma escritaComunicar las informaciones e ideas en forma clara.Evaluar y seleccionar en forma rápida y precisa los mejores cursos de acción.Desempeñarse correctamente aun cuando haya sobrecarga de trabajo.
+
+Responsibilities
+
+Approach all encounters with guests and employees in a friendly service-oriented manner.Maintain regular attendance in compliance with Aimbridge Hospitality standards as required by scheduling which will vary according to the needs of the hotel.Maintain high standards of personal appearance and grooming which include wearing the proper uniform and name tag when working (per brand standards).Comply at all times with Aimbridge Hospitality standards and regulations to encourage safe and efficient hotel operations.Thoroughly clean and restock the required number of guest rooms per shift.Complete all pre-cleaning duties including but not limited to guest supplies cleaning supplies and linen for housekeeping cart set-up.Remove all trash and dirty linen from guest rooms.Perform other tasks/jobs as assigned by the supervisor or manager.May be required to disassemble furniture or items in the guest room to conduct deep cleaning.Deep cleaning tasks may include but are not limited to changing the AC filter cleaning the AC coils touching up paint on walls/molding touching up scratched furniture or rehanging closed slide doors.Mantener un trato cordial y servicial hacia los clientes y entre los empleados.Presentarse regularmente al trabajo tal como lo establecen las normas de Aimbridge Hospitality y según lo exija el programa de trabajo el cual variará según las necesidades del hotel.Mostrar una apariencia personal e higiene impecables. Ello incluye usar adecuadamente el uniforme y la placa con el nombre de la persona (basado en normas de marca)Acatar siempre las normas y reglamentaciones de Aimbridge Hospitality para asegurar una operación eficiente del hotel.Limpiar y surtir totalmente las habitaciones que se requieran en un turno.Completar todos los deberes de limpieza previa incluyendo pero sin limitarse a la preparación del carro de limpieza con los artículos para los clientes productos de limpieza y ropa de cama.Eliminar todos los desechos y retirar la ropa de cama toallas y demás artículos sucios de las habitaciones.Llevar a cabo otra tarea según asignada por el supervisor o gerente.Puede ser necesario desmontar muebles o artículos en la habitación de invitados para realizar una limpieza profunda.Las tareas de limpieza profunda pueden incluir entre otras cambiar el filtro de CA limpiar las bobinas de CA retocar la pintura en las paredes / molduras retocar muebles rayados o cambiar puertas correderas cerradas.
+
+Company Overview
+
+As the global leader in third-party hotel management, our growing portfolio represents over 1,550 hotels in all 50 states and 22 countries, from top international lodging brands to luxury hotels, destination resorts and lifestyle hotels. Our associates around the globe are passionate about serving our guests and driving exceptional results, and thrive in a culture where everyone is inspired to be the best. Join a world of possibility with Aimbridge Hospitality.
+
+Benefits
+
+After an initial waiting period, those hired into full time positions are eligible for a competitive benefits package that includes the following:
+
+ Now offering Daily Pay! Ask your Recruiter for more details  Medical, Dental, and Vision Coverage  Short-Term and Long-Term Disability Income  Term Life and AD&D Insurance  Paid Time Off  Employee Assistance Program  401k Retirement Plan",Attention to Detail; Communication
+3904063290,Physician Psychiatry,"Bring your passion for child and adolescent psychiatry to work in Florida. The state's leading mental health provider is looking for a C/A psychiatrist to be part of their integrated healthcare approach. You will be joining five other psychiatrists on staff and two NPs. You will work with a strong clinical team to offer patients the continual, top-notch care they deserve.
+
+You will receive 30 days of PTO and a great comp package with bonuses to be able to enjoy all that your new home has to offer. Benefits also include a sign-on bonus, relocation assistance, 5 days of CM and $3,000 stipend, malpractice insurance, a retirement plan, and comprehensive benefits.
+
+CompHealth is a national leader in healthcare staffing, serving providers in more than 100 specialties. CompHealth was founded in 1979 and is now the largest healthcare staffing agency in the U.S. Because we work with thousands of healthcare facilities throughout the country, we can find the right job and location for you.
+
+For additional information, contact Nancy Montgomery at 203.663.9426 or nancy.montgomery@comphealth.com. Refer to job #2614103.
+
+Strong clinical teamChild and adolescents, adults associated to childCombination of inpatient/outpatientEmployed position, open due to doctor retirementMonday through Friday, 8 am to 5 pm scheduleCompetitive salary with incentives30 days of PTO per yearHealth, dental, and pharmacy benefitsOur services are free for youWe help negotiate your salary and contractWe coordinate interviews and help with licensesSpecialized recruiters match your career preferencesExperienced support teams take care of every detail",
+3904082616,Construction Operations Manager,"Job Summary:Responsible for daily oversight of construction operations, including project planning, budgets, scheduling, materials supply and general oversight of construction teams within assigned area. 
+Main Responsibilities:• Embrace the Company’s safety culture, actively support all safety initiatives, and adhere to defined accountabilities implemented by the Safety Steering and Continuous Improvement teams• Support, promote, and practice the Company’s core values, vision, and mission; follow code of ethics, workplace conduct, safety, and other established policies • Promotes safety of all operations in assigned area; actively involved in continuously improving safety processes• Supports and promotes company strategy initiatives• Supervises all aspects of construction operations in assigned area/region• Hires, directs and promotes development of supervisory personnel, holds general oversight of subcontractors and staff engaged in planning and implementing construction projects• Communicates goals and objectives to construction teams; holds teams accountable for performance• Assigns projects and work to superintendents and others reporting under the scope of the role • Develops and coordinates implementation of plans for efficient use of materials, machines, and employees • Coordinates with asset management personnel to ensure required equipment is received on a timely basis• Assists with forecasting, budgeting, and scheduling; analyzes variances and recommends improvements• Monitors all aspects of construction performance and construction cash flow• Reviews and approves construction methods, schedules and performance and coordinates use of equipment• Reviews construction costs and product quality; modifies programs to maintain and enhance profitable operations• Develops and maintains positive relationships with regulatory, government, and industry officials • Assures compliance with applicable laws and regulations issued by all regulatory agencies
+Education:• Bachelor's degree in Engineering, Construction Management, or similar area of study, and/or equivalent combination of education and experience• Valid driver's license and ability to maintain a clean motor vehicle record required
+Skills:• 5 or more years of progressive experience handling paving, utility, and/or road and bridge construction projects• Ability to lead and motivate others; at least 5 years of experience effectively managing and leading teams• Working knowledge of applicable federal, state, and local agency (OSHA/MSHA, DEQ, DOT, etc.) regulations• Experience handling budgets and performing financial analysis• Self-directed, results-oriented, and highly motivated, requiring minimal direct guidance• Ability to effectively manage multiple priorities, problem-solve, and work under consistent pressure of deadlines• Demonstrated proficiency using computer programs, including MS Office (Excel, Outlook, Word, PowerPoint, etc.), and production/scheduling planning software
+Physical Requirements:• Wear and maintain personal protective equipment (PPE), as required by company safety guidelines• Occasionally required to lift and /or move up to 50 pounds with or without assistance• Regularly required to drive a vehicle to worksites and offices; may be required to occasionally operate heavy equipment • Regularly required to stand, walk, sit, reach with hands and arms, and stoop, kneel, crouch, or crawl• Regularly required to sit for long periods at a desk using a computer• Work performed in office and field environments; frequent exposure to typical construction site conditions, including dust and loud noise, and all types of weather conditions• Regularly required to stand and walk over uneven terrain• Occasionally required to stoop, kneel, crouch, or crawl• Extensive travel with overnight stays away from home may be required• Regularly required to use hands to feel, handle and manipulate objects, write, use a keyboard and/or mobile device• Regularly required to communicate (talk and hear), and perform tasks requiring visual acuity
+Benefits and Perks:• Choice of 3 Medical Plan Options• Prescription Drug Coverage• Dental and Vision Plans• Flexible Spending Account or Health Savings Options• Access to Telemedicine and Healthcare Advocacy Services• Paid Parental Leave• Employee Assistance Program • Life and AD&D Insurance • Disability Insurance • Paid Time Off and Paid Holidays• 401(k) Savings Plan with Company Match• Product and Service Group Discount Programs
+The information contained herein is not intended to be an all-inclusive list of the duties and responsibilities of the job, nor are they intended to be an all-inclusive list of the skills and abilities required to do the job. Management may, at its discretion, assign or reassign duties and responsibilities to this job at any time. Benefit offerings subject to change.
+ Colas Inc. and its subsidiaries are an Equal Opportunity Employer. For details on the specifics of this commitment, please click here to view the EEO document. If you are an individual with a disability and require a reasonable accommodation to:to meet the requirements of the role in which you are applyingcomplete any part of the application processaccess or use the online application process and need an alternative method for applying Please contact Colas Inc. at 973-290-9082 or send an email to ColasRecruiter@colasinc.com.",Leadership; Problem Solving; Excel; Microsoft Outlook; Microsoft Word; Microsoft PowerPoint; Communication
+3904086121,"Senior Specialist Solutions Architect, GenAI, Media & Entertainment","Description
+
+Are you a customer-obsessed builder with a passion for helping customers achieve their full potential? Do you have the business savvy, Generative AI background, and sales skills necessary to help position AWS as the cloud provider of choice for customers? Do you love building new strategic and data-driven businesses? Join the Worldwide Specialist Organization (WWSO) Generative AI team as a GTM Specialist Solutions Architect!
+
+The Worldwide Specialist Organization (WWSO) works backwards from our customer’s most complex and business critical problems to build and execute go-to-market plans that turn AWS ideas into multi-billion-dollar businesses. WWSO teams include business development, specialist and technical solutions architecture. As part of WWSO, you'll provide expertise across the entire life cycle of an AWS customer initiative, from developing ideas for new services to accelerating the adoption of established businesses. We pride ourselves on thinking big, delivering exceptional results for our customers, and working across AWS as #OneTeam.
+
+In this role, you will help some of our largest Media, Entertainment, Games and Sports (MEGS) customers build, fine-tune and deploy GenAI models and applications using AWS GenAI services such as Amazon Bedrock, Amazon SageMaker, and Amazon Q. You also will influence how we Go to Market (GTM) for GenAI in the MEGS industry, and engage with AWS product owners to influence product direction. You will interact with MEGS customers directly to understand the business problem, help and aid them in implementation of GenAI solutions, deliver briefing and deep dive sessions to customers and guide customer on adoption patterns and paths for GenAI. You will work closely with other Solution Architects from across AWS to enable large-scale MEGS use cases and drive the adoption of AWS GenAI services in the MEGS industry.
+
+AWS is looking for a GenAI Senior Solutions Architect who will be the Subject Matter Expert (SME) for helping MEGS customers to design solutions that leverage our GenAI services specifically for MEGS industry use cases. You will interact with MEGS customers directly to understand the business problem, help and aid them in implementation of GenAI solutions, deliver briefing and deep dive sessions to customers and guide customer on adoption patterns and paths for GenAI. You will work closely with other Solution Architects from across AWS to enable large-scale MEGS use cases and drive the adoption of AWS GenAI services in the MEGS industry. You will develop demos, white papers, blogs, reference implementations, and presentations to enable customers and partners to fully leverage AWS GenAI services for MEGS use cases. You also will create field enablement materials for the broader technical field population, to help them understand how to integrate AWS GenAI solutions into MEGS customers' architectures.
+
+Key job responsibilities
+
+ Represent the voice of the customer; collaborate with field and central teams to bring customer feedback to product teams. Lead curation of custom feature and availability requests for unique customer use cases. Provide advanced technical knowledge to your aligned GTM teams to unblock our customers’ largest and most critical business challenges. Along with your extended team, own the technical bar for specialist technical artifacts and standards. Collaborate with your GTM colleagues to provide technical insights into GTM strategy and support field marketing to execute local technical events, campaigns, and customer engagements. Act as a thought leader sharing best practices through forums such as AWS blogs, whitepapers, reference architectures and public-speaking events such as AWS Summit, AWS re: Invent, etc. Guide and Support an AWS internal community of technical subject matter experts aligned to your customers. Create field enablement materials for the broader SA population to help them understand how to integrate new AWS solutions into customer architectures.
+
+We are open to hiring candidates to work out of one of the following locations:
+
+Irvine, CA, USA | San Francisco, CA, USA | Santa Clara, CA, USA | Santa Monica, CA, USA | Seattle, WA, USA
+
+Basic Qualifications
+
+ 10+ years design/implementation/consulting experience of distributed applications 7+ years management of technical, customer facing resources
+
+Preferred Qualifications
+
+ Master's degree in a quantitative field such as statistics, mathematics, data science, business analytics, engineering, or computer science Experience with optimizing ML workloads using model compression, distillation, pruning, sparsification, quantization. Experience with Transformer-based models and related issues such as FlashAttention, PagedAttention, Speculative decoding, and hardware-informed efficient model architectures. Experience with distributed training, inference optimization, and optimizing performance versus costs. Experience with open source frameworks for building LLM applications such as LangChain, LlamaIndex. Experience with designing, developing, and optimizing high-quality prompts and templates that guide the behavior and responses of LLMs. Experience with design, deployment, and evaluation of LLM-powered agents and tools and orchestration approaches. Customer-facing skills to represent AWS well within the customer’s environment and drive discussions with senior personnel regarding trade-offs, best practices, and risk mitigation. Should be able to interact with Chief Data Science Officers, as well as CxO-level business stakeholders within their organizations. Experience with AWS services such as Amazon SageMaker, Step Functions, OpenSearch, PgVector, S3, IAM, Cognito, EC2, Glue, & EMR. Demonstrated ability to think strategically about business, product, and technical challenges in an enterprise environment. Track record of thought leadership and innovation around Machine Learning. Led a cloud initiative as an AWS customer, or otherwise consulted with an AWS customer about their cloud transformation. Experience with performance benchmarking and developing prescriptive guidance on optimally building, deploying and monitoring ML models on AWS, with a focus on driving actions at scale to provide low prices and increased selection for customers.
+
+Amazon is committed to a diverse and inclusive workplace. Amazon is an equal opportunity employer and does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status. For individuals with disabilities who would like to request an accommodation, please visit https://www.amazon.jobs/en/disability/us.
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+Our compensation reflects the cost of labor across several US geographic markets. The base pay for this position ranges from $122,900/year in our lowest geographic market up to $239,000/year in our highest geographic market. Pay is based on a number of factors including market location and may vary depending on job-related knowledge, skills, and experience. Amazon is a total compensation company. Dependent on the position offered, equity, sign-on payments, and other forms of compensation may be provided as part of a total compensation package, in addition to a full range of medical, financial, and/or other benefits. For more information, please visit https://www.aboutamazon.com/workplace/employee-benefits. This position will remain posted until filled. Applicants should apply via our internal or external career site.
+
+
+Company - Amazon Web Services, Inc.
+
+Job ID: A2617679",AWS; Statistics; Machine Learning; LangChain; Teamwork; Presentation Skills; Leadership
+3904089412,Frontend Developer,"Software Tester (QA) - Remote, USA
+About RTeams:RTeams is a forward-thinking software development company committed to delivering innovative solutions that drive success and efficiency for our clients. Specializing in web and mobile application development, we leverage the latest technologies to create products that meet the high expectations of our users. As we continue to expand our capabilities, we are seeking a dedicated Software Tester to ensure our software products are of the highest quality. This full-time, remote position is open to candidates across the United States, offering flexible working hours between 9-5pm or 10-6pm. RTeams offers both contract and regular employment options, focusing on finding the ideal match for our team and the successful candidate.
+Your Role:As a Software Tester at RTeams, you will play a critical role in our development process, ensuring that our software products are robust, reliable, and ready for market. Your primary responsibilities will include designing and implementing tests, debugging, and defining corrective actions. You will also review system requirements and track quality assurance metrics (e.g., defect densities and open defect counts).
+Key Responsibilities:Review and analyze system specifications to develop effective testing strategies and plans.Execute test cases (manual or automated) and analyze results to report and document technical issues.Evaluate product code according to specifications.Create logs to document testing phases and defects.Conduct post-release/post-implementation testing.Work with cross-functional teams to ensure quality throughout the software development lifecycle.
+Technical Requirements:Proven experience as a Software Tester or similar role.Familiarity with Agile frameworks and regression testing.Ability to document and troubleshoot errors.Working knowledge of test management software (e.g., qTest, Zephyr) and SQL.Experience with automated testing tools is a plus.Excellent communication skills.Attention to detail and a passion for quality.
+Experience:2+ years of experience in software testing or quality assurance.Demonstrated experience in developing effective testing plans and identifying defects in software products.Experience working in a remote setting and collaborating with distributed teams.
+Who You Are:A problem solver with a keen eye for detail and a commitment to excellence.Able to work independently, managing your workload effectively in a remote setting.Strong communicator, capable of effectively articulating technical issues and working collaboratively with a distributed team.Passionate about software quality and continuous improvement.
+Join Us:At RTeams, you’ll be part of a dynamic company that values innovation, quality, and the positive impact of technology. Enjoy the flexibility of remote work across the US, with standard working hours that support a healthy work-life balance. Here, we believe in empowering our employees to excel and make a significant impact.",Agile; SQL; Communication; Attention to Detail; Problem Solving; Teamwork
+3904094700,Registered Nurse - 2 C Observation Overflow,"Department:  2 C Observation Overflow
+
+ Shift:  Nights
+
+ Daily Work Times:  7:00 p.m. - 7:30 a.m.
+
+ Scheduled Hours per Pay:  72
+
+Position Summary:
+
+Responsible for assessing physiological, emotional, and spiritual needs of each patient within assigned unit area and planning nursing care to meet those needs.Responsible to see that nursing care plans are carried out through performance and/or leadership of subordinate personnel.
+
+Essential Functions and Responsibilities:
+
+Adheres to standards of nursing practice of McLaren Regional Medical Center, which consists of systematic approach to nursing practice by using nursing process.Assesses and documents patient’s status on admission and continuously thereafter.Develops written plan of care, including long and short range goals and nursing actions. 
+
+Required:
+
+2 years of related formal education/training beyond high school required.Licensed to practice as a Registered Nurse in the State of Michigan .ACLS certification within 6 months of hire
+
+Preferred:
+
+ 6 months to 1 year of job related experience.
+
+ Equal Opportunity Employer of Minorities/Females/Disabled/Veterans 
+
+We are committed to encouraging and sustaining a work environment free of unlawful harassment, discrimination, and/or retaliation. We are an Affirmative Action/Equal Opportunity Employer committed to providing employment opportunity without regard to an individual’s race, color, age, religion, sex/pregnancy (including pregnancy/childbirth or pregnancy/childbirth-related conditions), sexual orientation, gender identity, national origin, disability, veteran status, genetic information, or any other status prohibited by applicable laws. We also make good faith efforts to recruit, hire, and promote qualified women, minorities, individuals with disabilities, and veterans.
+
+Additional Information
+
+ Schedule: Full-time  Requisition ID: 24002774  Daily Work Times: 7:00pm - 7:30am  Hours Per Pay Period: 72  On Call: No  Weekends: Yes",Leadership
+3904379547,Affordable Compliance Specialist - Tampa,"Company Overview
+
+Asset Living is a third-party management firm and a proven partner in fostering thriving communities nationwide. Founded in 1986, Asset Living has decades of experience delivering exceptional value to our partners. Since the beginning, our undeniable passion has driven our organic growth from a small property management firm to one of the most trusted allies in real estate. Asset Living's growing portfolio includes a multitude of properties across the country that span the multifamily, single-family home rentals, affordable housing, build-to-rent, active adult, and student housing divisions.
+
+Asset Living is a fast-growing company made up of talented individuals from diverse backgrounds that differentiate us and help us drive innovation and results for our clients and communities across the US. At Asset Living, we wholeheartedly believe 'Together We Lead, Together We Succeed’. We empower each other to lead by example, collaborate, and evolve – inspired by our belief that we can continually improve as individuals and as an organization. Together, we create an environment where every voice is heard, every idea is valued, and every individual experiences opportunities to grow as our company grows. When you join Asset Living, you become part of a dynamic team that thrives on unity, unique talents, and a universal culture of winning.
+
+Recognized as one of the nation's Best and Brightest Places to Work and ranked in the NMHC top 50 professionals, join Asset Living because of its reputation as the most trusted partner in real estate, workplace culture, and growth opportunities. Asset Living is a member of The Institute of Real Estate Management (IREM) and is recognized as an Accredited Management Organization (AMO). Together, we lead the way, and together, we achieve excellence in all that we do. Join a workplace where success is a collective journey and leadership is a shared responsibility.
+
+Affordable Housing Compliance Specialist
+
+The Compliance Specialist is responsible for reviewing Affordable Housing applications and ensuring they are eligible and compliant with applicable and current regulatory requirements.
+
+Essential Duties & Responsibilities
+
+
+The review of Affordable Housing resident files for eligibility and compliance with all required laws.Review the files based on information presented by the applicants and ensure review of files within 24 hours of receiving.Adherence to all policies and procedures as set forth in the personnel manual.Monitoring changes in LIHTC regulations and requirements and implementing modifications as indicated.Attendance at TDHCA trainings annually. The requirement to attend HCCP training within the first two years of employment and include a passing score on the exam to receive the HCCP designation.Participates in all tax credit reviews by outside entities.
+
+
+Position Requirements:
+
+
+Individuals in this position should possess strong organizational skills and a detail-oriented approach.Strong computer literacy skills are essential to this position, including RealPage Onesite Tax Credit software.Housing Credit Certified Professional certification a plus. If not already certified, the requirement to attend HCCP training within the first 2 years of employment and include a passing score on the exam.Knowledge of the HUD program is a plus.Good verbal and written communication skills are also required.Travel required. 
+
+
+This job description should not be considered all-inclusive. It is merely a guide of expected duties. The employee understands that the job description is neither complete nor permanent and may be modified at any time. At the request of their supervisor, an employee may be asked to perform additional duties or take on additional responsibilities without notice.",Attention to Detail; Communication
+3904385510,Customer Service Representative- Bilingual Spanish Preferred,"Overview
+
+ PLS ® : People. Location. Service 
+
+PLS—which stands for People – Location – Service—is a leading retail provider of alternative financial services. The PLS Group, headquartered in Chicago, is comprised of over 200 financial service centers in 12 states. Through our check cashing stores, we provide consumers with convenient financial products and services to help them manage their day-to-day financial needs. Although many of our customers have banking relationships, we believe that our customers use our financial services because they are convenient, transparent, and frequently more affordable than available traditional alternatives. PLS was founded in 1997 by Bob and Dan Wolfberg, who serve as Co-Presidents.
+
+Responsibilities
+
+ Position Overview: 
+
+Successful Customer Service Representatives (CSR) are the primary point-of-contact with our customers. They are the “face"" of PLS. As such, they are accountable for delivering superior customer service. They also sell company products and services. The CSR is accountable for maintaining company standards of quality and complying with all policies and procedures.
+
+ Job Responsibilities: 
+
+ Providing outstanding customer service to ensure repeat business  Promoting our products and services to current and potential customers  Ensuring all transactions are completed in compliance with federal, state, and local regulations  Following company policies and procedures  Maintaining a balanced cash drawer  Completing all transactions accurately, including cash handling  Using multiple computer applications to access information and process transactions  Resolving customer complaints or referring complaints to the Store Manager for resolution  Maintaining a safe, organized, and clean environment  Performing other duties as instructed by management 
+
+Qualifications
+
+ Job Requirements: 
+
+ Previous customer service experience in industries such as hospitality, financial services, retail or restaurant is preferred  Ability, willingness, and comfort to engage with customers  Strong verbal communication  Ability to drive sales  Exceptional attention to detail and ability to multi-task  Professional appearance and demeanor  Able to work flexible hours, including early morning, evenings, weekends, and holidays  English fluency is required  English/Spanish bilingual is a plus 
+
+ Physical Requirements: 
+
+ Must be able to sit and/or stand for long periods of time.  Ability to lift 15 lbs.  Must be able to work in restrictive spaces and keep their concentration in a busy environment with moderate to high noise levels 
+
+ Benefits: 
+
+Benefits for eligible employees include medical/dental/vision, 401k, vacation, opportunities for advancement, on-going training available.
+
+ Pay: 
+
+The approximate hourly wage range for the Customer Service Representative in New York is between $16.00 and $17.00.
+
+ We strive to demonstrate our Core Values in all positions at PLS: 
+
+Communication
+
+Customer FocusIntegrity and TrustTeamworkResults
+
+PLS Financial Services is an Equal Employment Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, age, sexual orientation, gender identity, national origin, disability, marital status, protected veteran status, or any other characteristic protected by law. PLS Financial Services is a drug-free workplace. PLS provides reasonable accommodations to applicants with disabilities. If you need a reasonable accommodation for any part of the application and hiring process, please notify your Recruiter or a member of our Human Resources team talent@PLS247.com to make arrangements. The decision on granting reasonable accommodation will be made on a case-by-case basis.
+
+ Min 
+
+USD $16.00/Hr.
+
+ Max 
+
+USD $17.00/Hr.",Customer Service; Communication; Attention to Detail; Teamwork
+3904408313,Technical Lead,"We are seeking a driven Tech Lead to guide our taxonomy development efforts and serve as the primary technical liaison with both our client and internal project teams. You'll mentor data analysts, ensure work quality, streamline findings, and drive collaboration across various workstreams. This is a highly visible role, involving client interaction and shaping the success of our data-driven initiatives.Responsibilities:Team Leadership & Work Oversight:Directly manage and mentor data analysts working on data taxonomy development.Conduct thorough reviews of analyst work, ensuring quality, alignment with data standards, and adherence to best practices.Provide technical guidance and resolve complex data-related issues.Workstream Integration & Client CommunicationConsolidate and synthesize findings from the taxonomy workstream, distilling key insights and recommendations.Prepare clear and compelling presentations for client steering committees and regular updates.Collaborate closely with other workstream leads to ensure project-wide integration and efficient knowledge sharing.Act as the key technical point of contact for client teams, proactively addressing questions, feedback, and technical concerns.Taxonomy Training & Adoption:Develop and conduct comprehensive training sessions on the taxonomy structure, usage, and best practices for internal users.Partner with stakeholders to understand user needs and pain points, proactively refining the taxonomy to enhance usability.Qualifications:Required Skills & Experience:Bachelor's degree in Computer Science, Data Science, Information Management, or a related field.3+ years of experience in data analysis, data modeling, or taxonomy development.3+years of experience in a technical leadership or team management role.Expertise in data governance principles and data quality standards.Proven ability to synthesize complex data concepts and communicate effectively to both technical and non-technical audiences.Desired Qualities:Experience in client-facing roles, with excellent relationship-building skills.Strong project management skills and attention to detail.Passionate about empowering teams and driving user adoption of data-driven tools.",Mentoring; Teamwork; Leadership; Presentation Skills; Stakeholder Management; Communication; Project Management; Attention to Detail
+3904720495,Housekeeper - $15 /hr,"Job Summary
+
+Información disponible en español a continuación.
+
+A Housekeeper is primarily responsible for maintaining clean and attractive guest rooms hallways and public areas in the hotel servicing guest rooms daily in accordance with hotel procedures stocking cart with room supplies and replacing bed linens and replenishing guest room supplies while following company standards and safety/security procedures. In some instances this role would also be responsible for conducting ‘deep cleaning’ activities within the guest room in conjunction with preventative maintenance tasks.
+
+Recamarera tiene la responsabilidad de mantener limpias ordenadas y atractivas las habitaciones de los clientes pasillos áreas públicas del hotel limpiando los cuartos de acuerdo a los procedimientos del hotel llenar los carros con material reemplazando la línea y reabastecer el cuarto de amenidades siguiendo las normas de la empresa y los procedimientos de seguridad. En algunos casos esta función también sería responsable de realizar actividades de 'limpieza profunda' dentro de la habitación de invitados junto con tareas de mantenimiento preventivo.
+
+Qualifications
+
+ Responsibilities 
+
+High School diploma or equivalent and/or experience in a hotel or a related field preferred.This position requires strong attention to detail ability to communicate effectively with guests and team members verbally or in written form.Must be able to convey information and ideas clearly.Must be able to evaluate and select among alternative courses of action quickly and accurately.Must work well in stressful high pressure situations.Diploma de enseñanza secundaria o equivalente y de preferencia con experiencia en trabajos de hotelería o similares.Esta posición requiere altos niveles de atención al detalle habilidad de comunicarse efectivamente con huéspedes y compañeros de equipo oralmente o de forma escritaComunicar las informaciones e ideas en forma clara.Evaluar y seleccionar en forma rápida y precisa los mejores cursos de acción.Desempeñarse correctamente aun cuando haya sobrecarga de trabajo.
+
+Responsibilities
+
+Approach all encounters with guests and employees in a friendly service-oriented manner.Maintain regular attendance in compliance with Aimbridge Hospitality standards as required by scheduling which will vary according to the needs of the hotel.Maintain high standards of personal appearance and grooming which include wearing the proper uniform and name tag when working (per brand standards).Comply at all times with Aimbridge Hospitality standards and regulations to encourage safe and efficient hotel operations.Thoroughly clean and restock the required number of guest rooms per shift.Complete all pre-cleaning duties including but not limited to guest supplies cleaning supplies and linen for housekeeping cart set-up.Remove all trash and dirty linen from guest rooms.Perform other tasks/jobs as assigned by the supervisor or manager.May be required to disassemble furniture or items in the guest room to conduct deep cleaning.Deep cleaning tasks may include but are not limited to changing the AC filter cleaning the AC coils touching up paint on walls/molding touching up scratched furniture or rehanging closed slide doors.Mantener un trato cordial y servicial hacia los clientes y entre los empleados.Presentarse regularmente al trabajo tal como lo establecen las normas de Aimbridge Hospitality y según lo exija el programa de trabajo el cual variará según las necesidades del hotel.Mostrar una apariencia personal e higiene impecables. Ello incluye usar adecuadamente el uniforme y la placa con el nombre de la persona (basado en normas de marca)Acatar siempre las normas y reglamentaciones de Aimbridge Hospitality para asegurar una operación eficiente del hotel.Limpiar y surtir totalmente las habitaciones que se requieran en un turno.Completar todos los deberes de limpieza previa incluyendo pero sin limitarse a la preparación del carro de limpieza con los artículos para los clientes productos de limpieza y ropa de cama.Eliminar todos los desechos y retirar la ropa de cama toallas y demás artículos sucios de las habitaciones.Llevar a cabo otra tarea según asignada por el supervisor o gerente.Puede ser necesario desmontar muebles o artículos en la habitación de invitados para realizar una limpieza profunda.Las tareas de limpieza profunda pueden incluir entre otras cambiar el filtro de CA limpiar las bobinas de CA retocar la pintura en las paredes / molduras retocar muebles rayados o cambiar puertas correderas cerradas.
+
+Company Overview
+
+As the global leader in third-party hotel management, our growing portfolio represents over 1,550 hotels in all 50 states and 22 countries, from top international lodging brands to luxury hotels, destination resorts and lifestyle hotels. Our associates around the globe are passionate about serving our guests and driving exceptional results, and thrive in a culture where everyone is inspired to be the best. Join a world of possibility with Aimbridge Hospitality.
+
+Benefits
+
+After an initial waiting period, those hired into full time positions are eligible for a competitive benefits package that includes the following:
+
+ Now offering Daily Pay! Ask your Recruiter for more details  Medical, Dental, and Vision Coverage  Short-Term and Long-Term Disability Income  Term Life and AD&D Insurance  Paid Time Off  Employee Assistance Program  401k Retirement Plan",Attention to Detail; Communication
+3904724418,Speech Language Pathologist: Clinical Fellow (CF),"Company Description
+
+$5,000 Sign On Bonus
+
+Our Speech Language Pathologist: Clinical Fellow (CFY) is committed to the pediatric population; our home-based services provide a platform of growth and opportunity for you and your client. Our clinicians serve a wide range of ages and deficits. We do our very best to match your skillset, interests, location, and availability to the right homes for you.
+
+Expert Pediatric Speech Therapy: Pediatric patients (birth to 21), addressing a spectrum of challenges including speech/communication, language, hearing, voice, and feeding/swallowing deficits. Comprehensive Patient Evaluation: Conduct thorough evaluations for all assigned patients, crafting, implementing, and adapting treatment plans in alignment with individual patient needs. Patient and Family Instruction: Provide clear and supportive instruction to patients and their families. Meticulous Documentation: Uphold high standards of accuracy and timeliness in documentation. Multidisciplinary Collaboration: Strategize and evaluate collective goals for each patient, fostering a holistic approach to patient care. 
+
+Job Description
+
+Why MGA Homecare?
+
+Competitive Compensation ranging from $65,280 to $108,000 annually. Compensation is dependent on experience, tenure, and caseload volume. The bottom range indicates little to no experience at typical starting rates, reaching full-time status at 20 visits completed weekly. The top range indicates highly skilled and experienced clinicians surpassing the full-time minimum requirement of 20 visits completed weekly. Mentorship ProgramBenefits after 30 days include Paid Time Off, 401K, Medical, Dental, Vision Insurance, and more. Sign-On Bonus and Referral BonusesFlexible schedule to balance your work and personal life with our accommodating schedules. Full-time and part-time positions available. 1:1 Patient Care24/7 SupportCareer Development opportunities for career development
+
+Embark on an exciting journey with MGA Homecare, where we go beyond home health services to create impactful experiences for patients and families. Our commitment to high-quality care with compassion and integrity sets us apart. Chart your own path to success with a dynamic work schedule, immersing yourself in medically fragile pediatrics for continuous skill development.
+
+Qualifications
+
+Master’s degree in Speech Language PathologyBachelor’s in communication sciences and disorders or related degreeCurrent BLS CPR Certification per state regulationsLicensed to Practice Speech Therapy in the State
+
+Additional Information
+
+Join a mission-driven team at MGA, where your passion thrives, and be part of an extraordinary effort making a lasting impact on our community! we've been at the forefront of transformative home healthcare for over a decade! Specializing in Private Duty Nursing, Skilled Nursing Visits, Occupational Therapy, Physical Therapy, Speech Therapy, and Applied Behavior Analysis (ABA) Therapy.
+
+Proudly serving Arizona, Colorado, North Carolina, Tennessee, Texas, and Washington, MGA Homecare is more than just a workplace; it's a resource and a community dedicated to enhancing the well-being of those we serve. Come be a part of our exciting journey as we continue to redefine home healthcare with passion and purpose!
+
+#IND012-CO",Teamwork
+3904729334,Field Service Engineer II - Kansas City,"Job Description Summary
+
+The Field Engineer II will perform preventative maintenance, installations, troubleshooting, and repairs on our life-changing medical equipment for CT/MR modalities within a hospital or healthcare system in the Kansas City Area.
+
+GE HealthCare is a leading global medical technology and digital solutions innovator. Our mission is to improve lives in the moments that matter. Unlock your ambition, turn ideas into world-changing realities, and join an organization where every voice makes a difference, and every difference builds a healthier world. 
+
+Responsibilities
+
+Job Description
+
+Perform timely and accurate preventative maintenance, installations, and troubleshooting on medical equipment within a hospital or healthcare system to ensure optimal delivery of healthcare services to patients. Maintain relationships with customers and ensure timely communication, resolution and proper follow-up to drive customer satisfaction. Adhere to company policies, procedures, and hospital protocols, to ensure regulatory and compliance requirements are met; ensure documentation of all work performed is captured, including the ordering of parts. 
+
+ 
+
+Basic Qualifications
+
+Associates degree, Bachelor’s degree, military education or High School Diploma/GED with 6+ years of experience servicing electrical equipment 2+ years of experience servicing Imaging equipment Valid Driver's License Legal authorization to work in the U.S. is required. We will not sponsor individuals for employment visas, now or in the future, for this job opening. 
+
+Preferred Qualifications
+
+Ability to lift, carry, push, and pull up to 35 lbs. unassisted and frequently bend, stoop, twist, climb, crouch or squat, kneel or crawl, sit and stand for long periods of time. Must also be able to reach at, above and below shoulder level, flex or extend neck and have good hand and finger dexterity. Ability to be available after-hours and/or work a rotating on-call schedule, including weekends. 
+
+ 
+
+We expect all employees to live and breathe our behaviors: to act with humility and build trust; lead with transparency; deliver with focus, and drive ownership – always with unyielding integrity.
+
+ 
+
+Our total rewards are designed to unlock your ambition by giving you the boost and flexibility you need to turn your ideas into world-changing realities. Our salary and benefits are everything you’d expect from an organization with global strength and scale, and you’ll be surrounded by career opportunities in a culture that fosters care, collaboration and support.
+
+GE HealthCare offers a great work environment, professional development, challenging careers, and competitive compensation. GE HealthCare is an Equal Opportunity Employer. Employment decisions are made without regard to race, color, religion, national or ethnic origin, sex, sexual orientation, gender identity or expression, age, disability, protected veteran status or other characteristics protected by law.
+
+GE HealthCare will only employ those who are legally authorized to work in the United States for this opening. Any offer of employment is conditioned upon the successful completion of a drug screen (as applicable).
+
+While GE HealthCare does not currently require U.S. employees to be vaccinated against COVID-19, some GE HealthCare customers have vaccination mandates that may apply to certain GE HealthCare employees.
+
+Relocation Assistance Provided: Yes
+
+",Problem Solving; Communication
+3904932153,Construction Superintendent,"The Axel Group is seeking a Superintendent to join our client's team in Ocean County, NJ! Our client is a well known local homebuilder that offers competitive compensation and growth opportunity!
+Benefits:60-70K salaryHealth, Dental, VisionGrowth potential15 days PTO
+Responsibilities:Assist the superintendent in overseeing construction projects from start to finishRead and interpret blueprints and schematics to ensure accurate implementation of construction plansCollaborate with project team members to coordinate and schedule construction activitiesMonitor and enforce quality control measures to ensure work meets industry standards and client expectationsConduct regular site inspections to identify any potential issues or safety hazardsCommunicate effectively with subcontractors, suppliers, and other stakeholders to ensure project progress
+Requirements:2-5 years of experience in the construction industry, preferably as a Supervisor or Assistant SuperintendentExcellent organizational and time management skillsAbility to work collaboratively in a team environmentStrong attention to detail and commitment to quality controlEffective communication skills, both written and verbal",Teamwork; Time Management; Attention to Detail; Communication
+3904934637,TEACHER-SOCIAL STUDIES,"JOB GOAL 
+ Plan, organize and implement an appropriate instructional program in a learning environment that guides and encourages students to develop and fulfill their academic potential. 
+ POSITION QUALIFICATIONS:
+  Bachelor’s Degree from an accredited college or university 
+ DUTIES AND RESPONSIBILITIES:
+  Understands and supports the mission, vision and values of Harmony Public Schools. Models and instills a love of learning Designs and implements appropriate instruction of content area(s) assigned in with the school standards, curriculum, and student needs Plans, prepares, and delivers lesson plans and instructional materials that maximize student engagement and learning. Utilizes a variety of teaching practices and methodologies that reflect diverse educational, cultural, and linguistic backgrounds in order to meet the individual needs of students. Instructs and monitors students in the use of learning materials and equipment. Uses relevant technology to support and differentiate instruction. Conducts tutoring sessions to meet all students’ needs. Manages student behavior in the classroom by establishing and enforcing rules and procedures Maintains discipline in accordance with the rules and disciplinary systems of the school Implements a clear and consistent behavior management system while developing students’ character and sense of community in the classroom. Encourages and monitors the progress of individual students and uses information to adjust teaching strategies Attends department, school, district and parent meetings. Participates in district and campus staff development and serves on staff committees. Maintains a professional relationship with colleagues. Maintains accurate, complete, and correct records as required by law, district policy, and administrative regulations. Prepares required reports on students and activities Establishes and communicates clear objectives for all learning activities Assigns and grades classwork, homework, tests, and assignments. Takes daily attendance Communicates necessary information regularly to students, colleagues and parents regarding student progress and student needs Establishes and maintains open lines of communication with students, parents, and community members. Takes necessary and reasonable precautions to protect the students, equipment, materials, and facilities. Performs other duties as assigned. 
+SKILLS AND ABILITIES:
+  Knowledge of curriculum and instruction Ability to communicate effectively in both written and oral forms with all levels of management, both internal and external to the district. Ability to establish and maintain effective working relationships both internal and external to the district. Ability to use effective organizational, interpersonal, and communication skills Ability to use computer including software, database used by the district, spreadsheet and word processing software, calculator, copy machine and telephone. Ability to analyze data. 
+ WORK ENVIRONMENT AND PHYSICAL REQUIREMENTS:
+  Light Work: may require the occasional light lifting. Nights and weekend activities will be occasionally required. Position is in classroom setting and intermittent speaking, standing, walking and writing. Moderate travel is required.",Communication
+3905210300,Assistant Director of Conference Services,"To act as the liaison between the client and all concerned departments and to provide the
+
+services and requirements necessary for a successful and failsafe conference at The Woodlands Resort.
+
+ Strategize for upsell revenue Develop a line of communication with the client planner.  Interpret and satisfy customer’s needs and requirements.  Maintain client time tables for scheduled events.  Develop future business through successful meetings.  Support management and coaching of existing conference services staff to ensure a high quality of service
+
+Responsibilities
+
+Implements and maintains the policies and procedures for each area of Conference Services. Coordinate certain key accounts assigned by Director of Catering and Conference ServicesDevelop comprehensive event plans, including catering arrangements, room setup, and special requests. Communicate professionally with clients to understand their needs and ensure all requirements are met. Negotiate client requests for services after contract has been signed, balancing profitability while maintaining the Resorts reputation and client relationship. Conduct pre-planning site visitsPlan strategy in upsell for those managers who need daily coaching. Assist in daily revenue monitoring and monthly revenue forecastingContinue self development through cross training, membership in professional organizations devoted to the industryAssist the Director of Catering and Conference Services as needed. Participate in Conference Service meetings or lead as needed, by the Director of Catering and Conference Services
+
+CRITERIA FOR EVALUATION
+
+Key result percentage of completion and qualityFinancial performance to budgetManagement supervisory skillsPersonal development
+
+Qualifications
+
+Professional appearanceExcellent communication skillsExcellent organizational skillsExcellent interpersonal skillsExcellent at professional internation with the entire conference services and sales teamFlexible to work varying schedules
+
+Experience Required
+
+Must have experience dealing with meeting planner and guests, getting information from meeting contacts and distributing that information to respective departments, especially with large scale groups and at hotels with high volume group. Elevated knowledge of audio visual, food and beverage and all other departments of the property, as well as successful upsell strategies that influence meeting banquet revenue goals, are required.
+
+EDUCATION
+
+High School Diploma is a mustCollege degree is a plus
+
+Physical Requirements
+
+Lift up to 20 poundsPerform bending, stooping, kneeling, crouching, climbing, reaching, standing, walking, pushing, pulling, lifting and grasping. 
+
+Verbal and listening ability.
+
+Driving skillsVisual skillsProblem solving rationalizing, critical thinking
+
+This job description does not state or imply that the above are the only duties and responsibilities assigned to this position. Employees holding this position will be required to perform any other job related duties as requested. All requirements are subject to possible modification to reasonably accommodate individuals with a disability.",Communication; Mentoring; Negotiation; Problem Solving; Critical Thinking
+3905284825,Development Manager,"Development Manager  Position Summary:  Junior Achievement of Southwestern Indiana is seeking a Development Manager. Junior Achievement of Southwestern Indiana (JASWIN) is on a mission to prepare kindergarten through 12th grade students within southwestern Indiana and southeastern Illinois to become young people attaining success. JASWIN partners with local, regional, state, and national businesses; government representatives; community representatives; and other non-profit organizations to create meaningful experiences for students.  This could be the right career opportunity if you: Are inspired by our core values, mission, and opportunity to inspire and prepare students within life skills of financial literacy, career and postsecondary readiness, and entrepreneurialism to experience success. Partners with the Director of Development to implement, analyze, and revise the funds development plan. Collaborate and steward all stakeholders to support volunteerism and create and deliver funding and sponsorship proposals. Possess strong technology skills including crafting documents and materials, using Microsoft Office, inputting, and analyzing data within our CRM. Have exemplary professional communication skills, both written and verbal. You have a unique gift for the spoken and written word, are highly articulate and can adapt your approach to resonate effectively with diverse audiences. Experience with authorship, implementation, and analysis of grants to support strategic initiatives and programs. Flexible enough to handle multiple projects simultaneously and pivot to address the opportunities of the new day while meeting deadlines. Desiring a collegial environment, you are bright, warm, engaging, and open to serving others to meet the demands of the organization. You are professional, resourceful, and enjoy building into others. You listen to input and solve problems with grace and poise. Readily admit mistakes and seek assistance; actively participate and candid; be real, raw, open, and honest in your communication; provide exceptional service and response to internal and external customers; contribute to a culture of accountability; be adaptable, flexible, and ready to pivot; engage with others in a bright, warm, engaging way; go out of your way to help and serve others.  Responsibilities:  Work closely with the Director of Development to strategically communicate with our stakeholders and community the impact we are making with our students. Support and participate with the Development Team to manage a portfolio of existing investors, partners, and aligning organizational priorities to support the financial stability of the mission.  Qualifications:  Bachelor’s Degree preferred Ability to work with a diverse staff and manage multiple tasks and projects simultaneously Must have excellent Microsoft Office skills  
+Compensation:  $41,000 – $45,000 / year Excellent benefits offered  TO APPLY: If your background and qualifications match this position, please send your updated resume to:  Vicki Hubiak, President / CEO  vhubiak@hrsolutions-inc.com  Please know that, due to volume of responses, only those candidates who meet the requirements described above will be contacted.  To see all of our career opportunities, visit us at:  www.hrsolutions-inc.com   HR Solutions, Inc. is proud to be an Equal Opportunity Employer  At HR Solutions, Inc. we take pride in developing effective and professional relationships with our clients. We have been selective in building our own staff from the most highly qualified, certified, and experienced individuals in the Tri-State area. Our team of consultants has accumulated extensive Human Resources experience in Staffing, Executive Recruiting, Corporate Outplacement, Executive Coaching, Training and Organizational Development.",Teamwork; Microsoft Office software; Communication; Adaptability; Problem Solving
+3905308346,Summer Student- Engineering,"Job Description
+
+Job Title: Summer Student- Engineering
+
+City: Jacksonville / State: Illinois
+
+Job Description
+
+Join Reynolds Consumer Products… a world of opportunities! At Reynolds Consumer Products we are passionate about achieving results and have fun winning as a team! We provide amazing job opportunities for growth with competitive salaries and benefits in an exciting, dynamic, fast-paced, and fun workplace environment. Are you looking to build a strong career and make a positive impact? Then we have an opportunity for you! We are searching for a Summer Student- Engineering to join our team located at our facility in Jacksonville, IL.
+
+Your Role:
+
+As a Summer Student- Engineering who is currently enrolled in college, you will build on classroom learning through paid work directly related to your field. We embrace and accept individual experiences and backgrounds to achieve a diverse and inclusive workplace.
+
+You will have the opportunity to:
+
+Learn and follow the Kaizen continuous improvement process to reduce risks and mitigate hazards related to employee safety, quality issues, machine stoppages, and manufacturing costs.Work closely with a full-time engineer to learn the field of their discipline.Assist with day-to-day engineering activities regarding quality, production, and maintenance.Update prints, perform PPE audits, perform time studies, implement workflow improvements, and work on other special projects.Gain valuable hands-on experience.
+
+Ultimately, this experience will help you get a head start in your career and will allow you to use your skills to make an impact on our company. We strive to build a diverse, inclusive, and talented workforce who will contribute to the Company’s vision, mission, and goals.
+
+You will love it here if…
+
+You are eager to learnYou seek an opportunity in which you can use your education and develop new skillsYou are a creative problem-solverYou are independent but enjoy working with a team
+
+We need you to have:
+
+Current enrollment and pursuit of a BS degree in Electrical or Manufacturing Engineering, or a related field.Completed at least 1 year of course work at an accredited university.Minimum GPA of 3.0.Minimum 18 years of age.Excellent capabilities in Microsoft Office.
+
+Icing on the cake:
+
+Prior experience in a manufacturing environment.Interest in the consumer product goods industry.
+
+Want to know more? Check out our website or connect with us on LinkedIn!
+
+Apply today to join a fast-growing innovative company!
+
+Not a good fit but know someone who is? Please refer them!
+
+Local candidates only, no relocation assistance available
+
+Join Reynolds Consumer Products and 
+
+Drive Your Career across a world of opportunities! 
+
+For applicants or employees who are disabled or require a reasonable accommodation for any part of the application or hiring process, you may request assistance by emailing us at Recruitment@ReynoldsBrands.com.
+
+No recruiter calls or emails please.
+
+Reynolds Consumer Products is an Equal Opportunity Employer EEO AA M/F/Vet/Disability.
+
+Qualified applicants will receive consideration for employment without regard to their age, race, color, religion, national origin, sex, sexual orientation, protected veteran status, genetics, or disability.
+
+Reynolds Consumer Products is an Equal Opportunity Employer that complies with the laws and regulations set forth in the following EEO is The Law Poster: http://www.dol.gov/ofccp/regs/compliance/posters/pdf/eeopost.pdf
+
+The Pay Transparency Regulations Frequently Asked Questions can be found on this link:
+
+Pay Transparency Regulations Frequently Asked Questions | U.S. Department of Labor (dol.gov)
+
+The poster and the supplement can be found on this link.
+
+http://www.dol.gov/ofccp/regs/compliance/posters/ofccpost.htm",Problem Solving; Teamwork; Microsoft Office software
+3905310116,Desktop Support Analyst,"Company Overview
+
+Every firm has a culture – the values, beliefs, methodology, attitudes and standards that reflect an organization’s DNA. But the truly inspiring firms – the game-changers, the industry leaders and the disruptors – have cultures that propel them to innovate and stand out. At Brown Advisory, we aim to be one of those inspired firms. Over the years, we have purposefully built and nurtured our client-first culture.
+
+Brown Advisory is an independent investment management and strategic advisory firm committed to delivering a combination of first-class performance, strategic advice and the highest level of client service with offices in Austin, Baltimore, Boston, Delaware, Frankfurt, London, Nashville, New York, North Carolina, San Francisco, Singapore, Southern California, Tokyo, Virginia and Washington, D.C. The firm’s institutional and private clients are based in 50 states and more than 44 countries and territories and are served by over 850 colleagues worldwide, all of whom are equity owners of the firm.
+
+Job Description
+
+We are looking for a Desktop Support Analyst to provide technology assistance for a wide range of IT services to our colleagues, over the phone, remotely, and in person. Being in a customer support role, you will have the opportunity to identify the technology needs of your colleagues and provide feedback to your management and the technology team. You will be proactive in resolving issues and find ways to enhance efficiency and quality of service to our colleagues.
+
+You Are:
+
+Customer oriented - You will need to be able to deliver a high level of customer support and training to employees at all levels of the company, and explain and resolve complex technical issues to a non-technical audience. You possess excellent customer service and interpersonal skills. In this role, you are the face of the Technology Team and the first person to provide assistance on a technology issue.
+
+A self-starter - You are quick to respond to operational tasks and are able to find opportunities for process improvement and work with the Help Desk and greater Technology Team to achieve these goals. You possess the time management skills to prioritize your tasks. You have the discipline to work independently and remotely to accomplish a set of tasks and can efficiently supervise vendor visits and ensure site work gets done.
+
+A natural problem solver - You identify challenges, analyze the root causes, seek to understand rationale behind current setups, and offer changes to improve where needed.
+
+Able to take ownership of tasks and see them to their resolution - When gaps in processes or a lack of accountability are identified, you take ownership and ensure that these needs are met.
+
+Comfortable with a wide array of technology – We are responsible for supporting a number of technology systems and provide comprehensive support to employees that require support.
+
+A team player – You will be working with teammates and supporting colleagues in multiple office locations. Being based in our Baltimore Office, you will be part of a local technology team and responsible for providing effective technology support to the Baltimore Office colleagues as well as remote support to colleagues in other locations.
+
+Periodic travel to our other offices is required. You will also work with the greater technology team and will need to be able to take into account differing office cultures and communication styles.
+
+Qualifications
+
+3 years of recent, professional, hands-on and over-the-phone technical support experience.Experience with imaging solutions (both Windows and macOS).Experience managing Windows endpoints in an enterprise environment.Ability to manage user accounts and groups through Microsoft Active Directory.Experience with common network connectivity (LAN, DNS, TCP/IP, Wi-Fi) and remote access/Citrix.Ability to troubleshoot printing issues.Ability to resolve common issues with mobile devices (e.g. iPhone, Android).Experience with managing vendors, working with building personnel to get telco services installed.Experience with hardware asset management and tracking solutions.Ability to manage access and accounts, and deploy technology equipment during new employee onboarding and offboarding.Experience with providing remote support assistance for server and network devices.Ability to work in an office location.
+
+Preferred Qualifications
+
+Strong analytical and creative problem-solving skills to resolve highly complex technical incidents and improve existing processes.Experience acting as an on-call resource and provide remote support to colleagues.Experience with working with and keeping vendors and installers on track.Be familiar with the ITIL framework and ITIL methodologies.Understanding of enterprise security remediation and patch management.A Bachelor’s degree or advanced training and experience in a technical discipline is preferred.
+
+Benefits
+
+At Brown Advisory we offer a competitive compensation package, including full benefits.
+
+ Medical Dental Vision Wellness program participation incentive Financial wellness program Gym membership discounts Fitness event fee reimbursement Corporate gym membership discounts Colleague Assistance Program Telemedicine Program (for those enrolled in Medical) Adoption Benefits Daycare late pick-up fee reimbursement Basic Life & Accidental Death & Dismemberment Insurance Voluntary Life & Accidental Death & Dismemberment Insurance Short Term Disability Paid parental leave Group Long Term Disability Pet Insurance 401(k) (50% employer match up to IRS limit, 4 year vesting)
+
+Brown Advisory is an Equal Employment Opportunity Employer.",Customer Service; Time Management; Teamwork; Communication; Microsoft Windows; Microsoft Active Directory; Citrix cloud computing software; Problem Solving
+3905348456,Part time Leasing Professional - Lineage at Willow Creek,"Schedule: Friday-Saturday, or Saturday and one other day during the week.
+
+This position is responsible for coordinating the community’s marketing, leasing, and renewal strategies to achieve occupancy, revenue, and resident retention goals by performing all activities related to leasing to new residents, providing resident satisfaction throughout the term of the lease, and securing resident lease renewals.
+
+Job Description
+
+Essential Responsibilities:
+
+ Performs all sales and leasing activities to achieve the community’s revenue and occupancy goals by greeting and qualifying prospects, conducting community tours and showing apartments, processing applications, credit screening, and criminal background checks, preparing the lease and move-in package, and ensuring a smooth resident move-in and lease signing.  Inspects apartments prior to resident move-in and ensures apartments are in move-in ready condition and schedules any outstanding item to be addressed with the maintenance team.  Stays informed about current market and competitor conditions that may impact the community’s occupancy and sales results, develops and implements short- and long-term marketing plans and goals to sustain occupancy, and follows the community’s established policies related to concessions, specials, and other programs to boost occupancy.  Designs and executes marketing activities to create and drive traffic to the community, including implementing resident referral and employer outreach programs, using internet marketing tools (Craigslist, Facebook, e-mail, and other websites), and following other community-specific marketing plans, drives, and special programs.  Uses the on-site property management software (OneSite, Yardi, etc.) to track apartment availability, record traffic and leasing activities, manage resident and prospect data, and capture critical demographic and other information about existing and future residents.  Ensures that the community and show units meet the Company’s standards for show quality by daily inspecting the marketing corridor and leasing tour, communicating maintenance and upkeep needs to the community’s maintenance team members, merchandising and ensuring a physically appealing show unit and/or model and amenities, and preparing the leasing office for daily leasing activities.  Follows-up with prospects and new residents to ensure satisfaction by sending e-mail, thank-you notes, and cards or making telephone calls or other contacts to finalize decisions to lease and/or renew.  Executes and performs activities in support of the community’s lease renewal program by preparing lease renewal letters and packages for residents, meeting with and contacting renewing residents in advance of move-out dates, and ensuring that lease renewal documents are signed and implemented on time.  Responds quickly and courteously to resident and client/owner concerns and questions, and takes prompt action to solve problems and/or document and convey resident or other requests to the appropriate individual(s). 
+
+Required Licenses or Certifications:
+
+ Incumbents must have all licenses and/or certifications as required by State and Local jurisdictions Incumbents must have valid driver’s license to operate a golf cart on property. 
+
+The hourly range for this role is $17.00-$20.0
+
+Compensation is based on geographic location and individual pay decisions will vary based on demonstrated job related skills, knowledge, experience, education, certifications, etc.
+
+Corporate Positions: In addition to the base salary, may be eligible for an annual performance bonus that is based on individual and company performance.
+
+Onsite Property Positions: In addition to the base salary, may be eligible for a discretionary weekly, monthly and/or quarterly bonus based on budget.
+
+Greystar seeks to attract, recruit, advance and retain top talent. Greystar’s compensation strategy is tailored to appropriately reward the skillset and experience that a team member will bring to the organization.
+
+Benefits Offered for Part-time Team Members:
+
+401(k) with Company Match (eligibility required)Employee Assistance ProgramPaid sick time
+
+For Union and Prevailing Wage roles compensation and benefits may vary from the listed information above due to Collective Bargaining Agreements and/or local governing authority.
+
+Greystar will consider for employment qualified applicants with arrest and conviction records.
+
+",Facebook
+3905835841,Production Systems Specialist - Indianapolis Indiana,"Konica Minolta currently has an exciting opportunity for a Production Systems Specialist!ResponsibilitiesProfessionally represent the company as responsive, reliable, and customer-oriented technically proficient, cost effective and timely service of the Konica Minolta High Volume Production Line.Install, service and troubleshoot all printing and scanning issues of all production systems.Develop and maintain effective relationships with customers and fellow employees.Follow company policies and procedures while maintaining the minimum calls per day, response time and other core performance metric averages.Establishes an up-to-date file of service manuals, part books and other service literature using the issued laptop and develops familiarity with contents.Maintain tool kit, supplies, and accurate inventory for assigned territory.Seek opportunities to improve territory parts budget and inventory control.Assist other technicians as needed with more complex service calls.Provides sales support as required (i.e. advising sales on problems as accounts, service leads).Installs multiple protocol and/or multiple network operating systems in conjunction with software based solutions, i.e. Barr System, AHT, TR Systems, etc.Accurate and timely completion of invoices and expense reports.QualificationsMinimum of a High School diploma or GED required. Technical School training preferred.2-3 years of experience related to technical/repair of business equipment.A+ and Net+ certification or equivalent experience.Demonstrated electro-mechanical, digital electronic, and PC expertise.Ability to use appropriate technology for the position (i.e. handheld computer, phone, laptop).Must have reliable transportation and a valid driver’s license.Position requires use of personal car which is eligible for vehicle maintenance compensation program.Must be able to travel locally on a daily basis to various customer sites.Excellent verbal, written, and interpersonal skills.Must have excellent daily time management skills and be capable of prioritizing activities and schedule to obtain effective results.Ability to be work independently with very little supervision.About UsKonica Minolta’s journey started 150 years ago, with a vision to see and do things differently. We innovate for the good of society and the world. The same purpose that kept us moving then, keeps us moving now. Konica Minolta Business Solutions U.S.A., Inc. is reshaping and revolutionizing the workplace to achieve true connectivity through the Intelligent Connected Workplace. The company guides and supports its clients’ digital transformation through its expansive office technology portfolio, including IT Services (All Covered), intelligent information management, managed print services and industrial and commercial print solutions. Konica Minolta has been included on CRN’s MSP 500 list nine times and The World Technology Awards named the company a finalist in the IT Software category. Konica Minolta has been recognized as the #1 Brand for Customer Loyalty in the MFP Office Copier Market by Brand Keys for sixteen consecutive years, and is proud to be ranked on the Forbes 2021 America’s Best-in-State employers list. The company received Keypoint Intelligence’s BLI 2021 A3 Line of The Year Award and BLI 2021-2023 Most Color Consistent A3 Brand Award for its bizhub i-Series. Konica Minolta, Inc. has been named to the Dow Jones Sustainability World Index for nine consecutive years and has spent six years on the Global 100 Most Sustainable Corporations in the World list. Konica Minolta partners with its clients to give shape to ideas and works to bring value to our society. For more information, please visit us online and follow Konica Minolta on Facebook, YouTube, LinkedIn and Twitter.",Problem Solving; Time Management
+3905838071,Workday Functional,"Net2Source is a Global Workforce Solutions Company headquartered at NJ, USA with its branch offices in Asia Pacific Region. We are one of the fastest growing IT Consulting company across the USA and we are hiring ""Workday Functional - HCM "" for one of our clients. We offer a wide gamut of consulting solutions customized to our 450+ clients ranging from Fortune 500/1000 to Start-ups across various verticals like Technology, Financial Services, Healthcare, Life Sciences, Oil & Gas, Energy, Retail, Telecom, Utilities, Technology, Manufacturing, the Internet, and Engineering.
+Position: Workday Functional - HCM Location: Atlanta, GA (Onsite) - Only local consultantsType: ContractInterview Mode: F2F
+Note: workday functional, complete HCM modules , some testing, more functional than technical testing
+Job Description:Experience working on HR/HCM modules like: Benefit , absenteeism, Compensation Payroll, HR, Time tracking …etc with some testing experience.
+Qualifications:Bachelor’s degree in computer science, Engineering, or related field.Proven experience in functional and manual testing.Familiarity with version control systems (e.g., Git).Excellent problem-solving and debugging skills.Strong communication and collaboration skills within a cross-functional team environment.
+Preferred Skills:Experience in testing web applications and APIs.Knowledge of Agile/Scrum methodologies.Familiarity with testing mobile applications.Ability to adapt and learn new technologies quickly.
+
+About Net2Source, Inc.Net2Source is an employer-of-choice for over 2200+ consultants across the globe. We recruit top-notch talent for over 40 Fortune and Government clients coast-to-coast across the U.S. We are one of the fastest-growing companies in the U.S. and this may be your opportunity to join us!Want to read more about Net2Source?, Visit us at
+Equal Employment Opportunity CommissionThe United States Government does not discriminate in employment on the basis of race, color, religion, sex (including pregnancy and gender identity), national origin, political affiliation, sexual orientation, marital status, disability, genetic information, age, membership in an employee organization, retaliation, parental status, military service, or other non-merit factor.Net2Source Inc. is one of the fastest growing Global Workforce Solutions company with a growth of 100% YoY for last consecutive 3 years with over 2200+ employees globally and 30 locations in US and operations in 20 countries. With an experience of over a decade we offer unmatched workforce solutions to our clients by developing an in-depth understanding of their business needs. We specialize in Contingent hiring, Direct Hires, Statement of Work, Payroll Management, IC Compliance, VMS, RPO and Managed IT Services.
+Madhukar SinghOffice: (201) 340-8700 x 468| Cell: (201) 479-3246 Email:madhukar@net2source.com",Git; Problem Solving; Communication; Teamwork; Agile; Adaptability
+3906225901,Watch Engineer,"When you join Verizon
+
+Verizon is one of the world's leading providers of technology and communications services, transforming the way we connect around the world. We're a human network that reaches across the globe and works behind the scenes. We anticipate, lead, and believe that listening is where learning begins. In crisis and in celebration, we come together-lifting up our communities and striving to make an impact to move the world forward. If you're fueled by purpose, and powered by persistence, explore a career with us. Here, you'll discover the rigor it takes to make a difference and the fulfillment that comes with living the #NetworkLife.
+
+What you'll be doing...
+
+You're an expert with HVAC, plumbing, electrical and even building mechanicals... and if there's a maintenance problem with our building, you've got it covered! Your know-how and commitment to excellence will ensure that Verizon's building systems always operate at maximum efficiency.
+
+Your responsibilities will include, but are not limited to:
+Starting, operating, repairing and maintaining various types of heating and air conditioning plants and associated equipment (i.e. air handling equipment, refrigeration equipment, etc.).
+Maintaining and repairing motor controller and associated electrical equipment and control circuits.
+Installing, repairing and calibrating various makes of pneumatic and/or electric controls required for the operation of temperature and humidity control equipment.
+Performing inspections and making repairs on equipment/systems as required by company practices and/or regulations/ordinances.
+Reviewing and interpreting word orders, operating instructions, diagrams, building plans and mechanical equipment drawings.
+Climbing ladders, working aloft, and moving/lifting items generally not exceeding 100 lbs.
+Working evenings, weekends, holidays and unscheduled shifts as determined by the needs of the business.
+Work tour hours are 7am to 4pm, Monday through Friday (hours may vary). Overtime is as needed by the business.
+
+What we're looking for...
+
+You know HVAC and other building systems like the back of your hand, and are anxious to put your knowledge and skills to work for the V Team. You like to be busy and well-organized to stay on top of things. You take pride in a job well done because you know better matters!
+
+You'll need to have:
+Valid refrigeration license and ability to pass, obtain and maintain a current certificate of fitness for one or all of the following: fire standpipe, sprinkler, welding, oil burner and air compressor operation.
+Universal Technician Certification as designated by EPA regulations-40 CFR Part 82 Subpart H.
+Valid Driver's License with a satisfactory driving record. 
+
+Even better if you have one or more of the following:
+Relevant vocational or technical training or 3 or more years of relevant work experience.
+
+If Verizon and this role sound like a fit for you, we encourage you to apply even if you don't meet every ""even better"" qualification listed above.
+
+Test(s) Required
+Building Maintenance Qualification Test, Verizon Job Fit Test B
+
+Test Previews
+
+Where you'll be working
+In this worksite-based role, you'll work onsite at a defined location(s).
+
+Scheduled Weekly Hours
+40
+
+Equal Employment Opportunity
+
+We're proud to be an equal opportunity employer - and celebrate our employees' differences, including race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, and Veteran status. At Verizon, we know that diversity makes us stronger. We are committed to a collaborative, inclusive environment that encourages authenticity and fosters a sense of belonging. We strive for everyone to feel valued, connected, and empowered to reach their potential and contribute their best. Check out our diversity and inclusion page to learn more.
+
+Our benefits are designed to help you move forward in your career, and in areas of your life outside of Verizon. From health and wellness benefits, 401(k) Savings Plan, stock incentive programs, paid time off, adoption assistance and tuition assistance, we've got you covered with our award-winning total rewards package.
+
+If you are hired into a California, Colorado, Connecticut, Nevada, New York, Rhode Island or Washington work location, the compensation range for this position is between $731.00 and $2,035.00 weekly based on a full-time schedule. The salary will vary depending on your location and confirmed job-related skills and experience. This is an incentive based position with the potential to earn more. For part time roles, your compensation will be adjusted to reflect your hours.",

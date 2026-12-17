@@ -24,7 +24,7 @@ import argparse
 import csv
 from collections import Counter
 from pathlib import Path
-from config import DEFAULT_POSTINGS, REPO_ROOT, normalize_row
+from config import DEFAULT_POSTINGS, RAW_POSTINGS, REPO_ROOT, normalize_row
 
 from skill_dictionary import (
     DEFAULT_DICTIONARY_PATH,
@@ -32,7 +32,7 @@ from skill_dictionary import (
     load_skill_dictionary,
 )
 
-DEFAULT_OUT = REPO_ROOT / "data" / "postings_with_skills.csv"
+DEFAULT_OUT = REPO_ROOT / "data" / "processed" / "postings_with_skills.csv"
 
 SKILL_SEPARATOR = "; "
 FLAG_OK = "ok"
@@ -73,29 +73,37 @@ def split_skills(value: str) -> list[str]:
 
 
 def main(argv: list[str] | None = None) -> None:
+    default_postings = DEFAULT_POSTINGS if DEFAULT_POSTINGS.exists() else RAW_POSTINGS
     parser = argparse.ArgumentParser(
         description="Add a skills column to every job posting."
     )
-    parser.add_argument("--postings", type=Path, default=DEFAULT_POSTINGS)
+    parser.add_argument("--postings", type=Path, default=default_postings)
     parser.add_argument("--dictionary", type=Path, default=DEFAULT_DICTIONARY_PATH)
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     args = parser.parse_args(argv)
 
     sd = load_skill_dictionary(args.dictionary)
-    with args.postings.open(encoding="utf-8", newline="") as f:
-        reader = csv.DictReader(f)
-        fieldnames = list(reader.fieldnames or []) + ["skills", "skills_flag"]
-        rows = list(reader)
-
-    result = add_skill_columns(rows, sd)
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    with args.out.open("w", encoding="utf-8", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames)
-        writer.writeheader()
-        writer.writerows(result)
+    flags: Counter[str] = Counter()
+    total = 0
 
-    flags = Counter(r["skills_flag"] for r in result)
-    print(f"Wrote {len(result)} postings to {args.out}")
+    with (
+        args.postings.open(encoding="utf-8", newline="") as fin,
+        args.out.open("w", encoding="utf-8", newline="") as fout,
+    ):
+        reader = csv.DictReader(fin)
+        fieldnames = list(reader.fieldnames or []) + ["skills", "skills_flag"]
+        writer = csv.DictWriter(fout, fieldnames=fieldnames)
+        writer.writeheader()
+        for row in reader:
+            skills, flag = extract_skills(row, sd)
+            writer.writerow(
+                {**row, "skills": SKILL_SEPARATOR.join(skills), "skills_flag": flag}
+            )
+            flags[flag] += 1
+            total += 1
+
+    print(f"Wrote {total} postings to {args.out}")
     for flag in (FLAG_OK, FLAG_NO_SKILLS, FLAG_NO_DESCRIPTION):
         print(f"  {flag:<15} {flags[flag]}")
 

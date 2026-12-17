@@ -8,7 +8,7 @@ from fastapi.testclient import TestClient
 
 from api.data import AppDataError, load_app_data
 from api.main import create_app
-from api.models import Role, Skill, TopSkillsResponse
+from api.models import Role, Skill, SkillGapResponse, TopSkillsResponse
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 FIXTURE = REPO_ROOT / "tests" / "fixtures" / "app"
@@ -65,6 +65,40 @@ def test_top_skills_unknown_role(client):
 @pytest.mark.parametrize("params", [{}, {"role": ""}, {"role": "Data Analyst", "n": 0}])
 def test_top_skills_bad_params(client, params):
     assert client.get("/api/top-skills", params=params).status_code == 422
+
+
+def test_skill_gap_normal_skills(client):
+    res = client.get("/api/skill-gap", params={"skills": ["sql", "Python3", "Excel"]})
+    assert res.status_code == 200
+    body = SkillGapResponse(**res.json())
+    assert body.skills == ["SQL", "Python", "Excel"]
+    assert body.matches[0].role == "Data Analyst"
+    assert body.matches[0].matched_skills == ["SQL", "Excel", "Python"]
+    missing_shares = [m.share for m in body.matches[0].missing_skills]
+    assert missing_shares == sorted(missing_shares, reverse=True)
+    assert "Prompt Engineer" not in {m.role for m in body.matches}
+
+
+def test_skill_gap_comma_separated_and_excludes_zero_matches(client):
+    res = client.get("/api/skill-gap", params={"skills": "Docker,Java"})
+    assert res.status_code == 200
+    body = SkillGapResponse(**res.json())
+    assert body.skills == ["Docker", "Java"]
+    roles = [m.role for m in body.matches]
+    assert set(roles) == {"Data Engineer", "ETL Developer", "Big Data Engineer"}
+
+
+@pytest.mark.parametrize("params", [{}, {"skills": ""}, {"skills": ["", "  "]}])
+def test_skill_gap_empty_skills(client, params):
+    res = client.get("/api/skill-gap", params=params)
+    assert res.status_code == 200
+    assert res.json() == {"skills": [], "matches": []}
+
+
+def test_skill_gap_unmatched_skills(client):
+    res = client.get("/api/skill-gap", params={"skills": ["Cobol"]})
+    assert res.status_code == 200
+    assert res.json() == {"skills": ["Cobol"], "matches": []}
 
 
 def test_missing_data_dir_has_helpful_error(tmp_path):

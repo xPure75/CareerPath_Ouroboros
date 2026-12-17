@@ -18,7 +18,8 @@ from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.staticfiles import StaticFiles
 
 from . import data as app_data
-from .models import Role, Skill, TopSkillsResponse
+from .models import CompareResponse, Role, Skill, SkillGapResponse, TopSkillsResponse
+from role_insights import compare_roles, resolve_skills, skill_gap
 from top_skills import DEFAULT_N, UnknownRoleError, top_skills
 
 WEB_DIST = Path(__file__).resolve().parent.parent / "web" / "dist"
@@ -59,6 +60,21 @@ def create_app(data_dir: str | Path | None = None, web_dist: Path | None = WEB_D
             raise HTTPException(status_code=404, detail=str(e)) from None
         name = counts.resolve(role)
         return {"role": name, "role_postings": counts.roles[name], "skills": ranked}
+
+    @app.get("/api/skill-gap", response_model=SkillGapResponse)
+    def get_skill_gap(request: Request, skills: list[str] = Query(min_length=1)):
+        """Closest roles for the user's skills, and what each is missing (CP-32)."""
+        data = get_data(request)
+        mine = resolve_skills(skills, [s["skill"] for s in data.skills])
+        return {"skills": mine, "matches": skill_gap(mine, data.counts)}
+
+    @app.get("/api/compare", response_model=CompareResponse)
+    def get_compare(request: Request, role_a: str = Query(min_length=1), role_b: str = Query(min_length=1)):
+        """Skills two roles share and those only one asks for (CP-92)."""
+        try:
+            return compare_roles(role_a, role_b, get_data(request).counts)
+        except UnknownRoleError as e:
+            raise HTTPException(status_code=404, detail=str(e)) from None
 
     if web_dist and web_dist.is_dir():
         app.mount("/", StaticFiles(directory=web_dist, html=True), name="web")

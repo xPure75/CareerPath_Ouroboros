@@ -1,0 +1,101 @@
+role,skill,postings,share
+Analytics Analyst,SQL,49,0.9608
+Analytics Analyst,Excel,38,0.7451
+Analytics Analyst,Tableau,33,0.6471
+Analytics Analyst,Communication,31,0.6078
+Analytics Analyst,Data Visualization,30,0.5882
+Analytics Analyst,Power BI,27,0.5294
+Analytics Analyst,Statistics,23,0.451
+Analytics Analyst,Python,22,0.4314
+Analytics Analyst,R,11,0.2157
+Big Data Engineer,SQL,35,0.9459
+Big Data Engineer,Python,34,0.9189
+Big Data Engineer,Spark,25,0.6757
+Big Data Engineer,ETL,24,0.6486
+Big Data Engineer,AWS,21,0.5676
+Big Data Engineer,Git,17,0.4595
+Big Data Engineer,Java,16,0.4324
+Big Data Engineer,PostgreSQL,13,0.3514
+Big Data Engineer,Docker,10,0.2703
+Big Data Engineer,Azure,8,0.2162
+Business Analyst,Communication,186,0.8857
+Business Analyst,Excel,153,0.7286
+Business Analyst,SQL,116,0.5524
+Business Analyst,Project Management,98,0.4667
+Business Analyst,Agile,87,0.4143
+Business Analyst,Power BI,80,0.381
+Business Analyst,Data Visualization,79,0.3762
+Business Analyst,Tableau,56,0.2667
+Business Systems Analyst,Communication,35,0.875
+Business Systems Analyst,Excel,28,0.7
+Business Systems Analyst,Project Management,25,0.625
+Business Systems Analyst,Agile,18,0.45
+Business Systems Analyst,SQL,17,0.425
+Business Systems Analyst,Tableau,16,0.4
+Business Systems Analyst,Data Visualization,14,0.35
+Business Systems Analyst,Power BI,11,0.275
+Data Analyst,SQL,238,0.9189
+Data Analyst,Excel,195,0.7529
+Data Analyst,Data Visualization,155,0.5985
+Data Analyst,Communication,150,0.5792
+Data Analyst,Python,147,0.5676
+Data Analyst,Tableau,147,0.5676
+Data Analyst,Power BI,116,0.4479
+Data Analyst,R,63,0.2432
+Data Analyst,Statistics,58,0.2239
+Data Engineer,Python,166,0.8783
+Data Engineer,SQL,160,0.8466
+Data Engineer,ETL,118,0.6243
+Data Engineer,AWS,115,0.6085
+Data Engineer,Spark,83,0.4392
+Data Engineer,Docker,73,0.3862
+Data Engineer,Git,71,0.3757
+Data Engineer,Java,65,0.3439
+Data Engineer,PostgreSQL,63,0.3333
+Data Engineer,Azure,44,0.2328
+Data Ninja,Python,22,0.9167
+Data Ninja,Machine Learning,18,0.75
+Data Ninja,Statistics,13,0.5417
+Data Ninja,R,12,0.5
+Data Ninja,SQL,10,0.4167
+Data Ninja,TensorFlow,10,0.4167
+Data Ninja,AWS,8,0.3333
+Data Ninja,Git,5,0.2083
+Data Ninja,Communication,4,0.1667
+Data Scientist,Python,103,0.9364
+Data Scientist,Machine Learning,87,0.7909
+Data Scientist,Statistics,67,0.6091
+Data Scientist,SQL,62,0.5636
+Data Scientist,R,40,0.3636
+Data Scientist,Communication,38,0.3455
+Data Scientist,TensorFlow,38,0.3455
+Data Scientist,AWS,31,0.2818
+Data Scientist,Git,28,0.2545
+ETL Developer,Python,35,0.875
+ETL Developer,SQL,35,0.875
+ETL Developer,ETL,25,0.625
+ETL Developer,AWS,22,0.55
+ETL Developer,Docker,18,0.45
+ETL Developer,Git,18,0.45
+ETL Developer,Spark,17,0.425
+ETL Developer,Azure,15,0.375
+ETL Developer,PostgreSQL,10,0.25
+ETL Developer,Java,7,0.175
+ML Scientist,Python,22,1.0
+ML Scientist,Machine Learning,19,0.8636
+ML Scientist,SQL,15,0.6818
+ML Scientist,R,13,0.5909
+ML Scientist,Statistics,12,0.5455
+ML Scientist,TensorFlow,9,0.4091
+ML Scientist,Communication,8,0.3636
+ML Scientist,Git,5,0.2273
+ML Scientist,AWS,4,0.1818
+Research Data Scientist,Python,32,0.9697
+Research Data Scientist,Machine Learning,29,0.8788
+Research Data Scientist,Statistics,24,0.7273
+Research Data Scientist,SQL,22,0.6667
+Research Data Scientist,Communication,16,0.4848
+Research Data Scientist,Git,13,0.3939
+Research Data Scientist,R,13,0.3939
+Research Data Scientist,TensorFlow,12,0.3636
+Research Data Scientist,AWS,11,0.3333

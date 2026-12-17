@@ -1,22 +1,358 @@
 skill,category,postings
-SQL,Programming,759
-Python,Programming,583
-Communication,Soft Skills,468
-Excel,BI & Visualization,414
-Data Visualization,BI & Visualization,278
-Tableau,BI & Visualization,252
-Power BI,BI & Visualization,234
-AWS,Cloud,212
-Statistics,Analytics,197
-ETL,Data Engineering,167
-Git,DevOps,157
-Machine Learning,Analytics,153
-R,Programming,152
-Spark,Data Engineering,125
-Project Management,Methods,123
-Agile,Methods,105
-Docker,DevOps,101
-Java,Programming,88
-PostgreSQL,Databases,86
-TensorFlow,Analytics,69
-Azure,Cloud,67
+Communication,Soft Skills,33710
+Teamwork,Soft Skills,20591
+Problem Solving,Soft Skills,14229
+Leadership,Soft Skills,13984
+Customer Service,Soft Skills,12467
+Time Management,Soft Skills,9348
+Excel,BI & Visualization,9095
+Attention to Detail,Soft Skills,8197
+Microsoft Office software,Office suite software,7992
+Mentoring,Soft Skills,7982
+Stakeholder Management,Soft Skills,7069
+Project Management,Methods,5488
+Presentation Skills,Soft Skills,4499
+Adaptability,Soft Skills,4307
+Agile,Methods,3212
+Microsoft PowerPoint,Presentation software,3087
+Negotiation,Soft Skills,2892
+SQL,Programming,2405
+R,Programming,2384
+Python,Programming,2363
+AWS,Cloud,1782
+Critical Thinking,Soft Skills,1657
+Azure,Cloud,1582
+Java,Programming,1489
+Google,Data base user interface and query software,1369
+Microsoft Word,Word processing software,1308
+Facebook,Web page creation and editing software,1206
+Statistics,Analytics,1161
+Machine Learning,Analytics,1090
+Ada,Development environment software,1081
+Git,DevOps,1055
+Instagram,Web page creation and editing software,1016
+JavaScript,Web platform development software,1016
+Hypertext markup language HTML,Web platform development software,908
+React,Web platform development software,867
+Linux,Operating system software,845
+Power BI,BI & Visualization,736
+Kubernetes,Application server software,677
+Docker,DevOps,632
+Cascading style sheets CSS,Web platform development software,613
+Tableau,BI & Visualization,596
+C++,Object or component oriented development software,576
+C#,Object or component oriented development software,541
+Spark,Data Engineering,510
+ETL,Data Engineering,509
+Microsoft SQL Server,Data base user interface and query software,502
+Conflict Resolution,Soft Skills,488
+Microsoft .NET Framework,Development environment software,453
+TikTok,Video creation and editing software,445
+Data Visualization,BI & Visualization,411
+Zoom,Video conferencing software,378
+NoSQL,Data base management system software,372
+PostgreSQL,Databases,350
+TypeScript,Object or component oriented development software,349
+UNIX,Operating system software,335
+Snowflake,Data mining software,291
+ServiceNow,Data base user interface and query software,290
+Bash,Operating system software,278
+VMware,Clustering software,277
+MySQL,Data base user interface and query software,269
+Microsoft Outlook,Electronic mail software,266
+Node.js,Web platform development software,233
+Figma,Graphical user interface development software,225
+Scala,Object or component oriented development software,225
+Spring Boot,Application server software,225
+Google Analytics,Data mining software,202
+MongoDB,Data base management system software,199
+SAS,Analytical or scientific software,188
+Slack,Cloud-based data access and sharing software,188
+Microsoft Project,Project management software,187
+Microsoft Teams,Project management software,187
+Swift,Object or component oriented development software,166
+HubSpot software,Sales and marketing software,163
+PHP,Web platform development software,159
+jQuery,Object or component oriented development software,142
+PyTorch,Data base user interface and query software,136
+Ruby,Development environment software,135
+Selenium,Program testing software,132
+Adobe Acrobat,Document management software,126
+TensorFlow,Analytics,124
+Perl,Object or component oriented development software,123
+Microsoft Windows,Operating system software,121
+WordPress,Web page creation and editing software,114
+Asana,Cloud-based data access and sharing software,111
+Redis,Data base management system software,109
+Google Sheets,Spreadsheet software,104
+Microsoft Dynamics,Enterprise resource planning ERP software,102
+Canva,Graphics or photo imaging software,100
+Microservices Architecture,Application server software,96
+JUnit,Program testing software,94
+GraphQL,Data base user interface and query software,93
+Scheduling software,Calendar and scheduling software,91
+Puppet,Configuration management software,86
+Google Docs,Word processing software,85
+Bootstrap,Web platform development software,84
+Estimating software,Project management software,83
+Prometheus,Data base user interface and query software,83
+Adobe Analytics,Analytical or scientific software,76
+Minitab,Analytical or scientific software,74
+Postman,Operating system software,73
+Django,Web platform development software,72
+Database management systems,Data base management system software,70
+Google Ads,Sales and marketing software,70
+Database software,Data base user interface and query software,67
+Oracle Database,Data base user interface and query software,66
+Spring Framework,Web platform development software,64
+Statistical software,Analytical or scientific software,62
+AJAX,Web platform development software,60
+ERP software,Enterprise resource planning ERP software,60
+SolarWinds,Cloud-based protection or security software,60
+Elasticsearch,Data base management system software,59
+Citrix cloud computing software,Access software,57
+RESTful API,Web platform development software,55
+Vue.js,Web platform development software,54
+Google Meet,Video conferencing software,53
+Scikit-learn,Development environment software,52
+pandas,Data base user interface and query software,52
+Google Drive,Cloud-based data access and sharing software,51
+Reporting software,Data base reporting software,51
+Ruby on Rails,Web platform development software,50
+Pinterest,Information retrieval or search software,48
+NumPy,Data base user interface and query software,46
+Tax software,Accounting software,46
+Microsoft Access,Data base user interface and query software,45
+Skype,Desktop communications software,45
+Verilog,Development environment software,44
+Wireshark,Network monitoring software,44
+Adobe Illustrator,Graphics or photo imaging software,43
+Adobe Photoshop,Graphics or photo imaging software,43
+UNIX Shell,Operating system software,42
+Ubuntu,Operating system software,42
+Payroll software,Time accounting software,41
+Case management software,Medical software,40
+Dropbox,Cloud-based data access and sharing software,40
+Adobe XD,Graphics or photo imaging software,38
+Billing software,Billing and invoicing software,35
+Inventory management systems,Inventory management software,35
+Software development tools,Development environment software,35
+ADP Workforce Now,Human resources software,32
+Semrush,Web platform development software,32
+REST Assured,Program testing software,31
+Appium,Program testing software,30
+ETAP,Geographic information system,30
+Drupal,Web platform development software,29
+Apache Kafka,Development environment software,28
+SAP ERP,Enterprise resource planning ERP software,28
+Simulation software,Analytical or scientific software,26
+Google Slides,Presentation software,25
+Microsoft Visio,Process mapping and design software,25
+Airtable,Data base user interface and query software,24
+MicroStrategy,Business intelligence and data analysis software,23
+Microsoft SharePoint,Document management software,23
+Articulate Storyline,Computer based training software,22
+Microsoft Active Directory,Internet directory services software,22
+TestNG,Program testing software,22
+Adobe InDesign,Desktop publishing software,20
+Microsoft Windows Server,Application server software,20
+Autodesk Inventor,Computer aided design CAD software,19
+LexisNexis,Information retrieval or search software,19
+Red Hat Enterprise Linux,Operating system software,19
+Cisco IOS,Operating system software,18
+Blink,Instant messaging software,17
+Google Tag Manager,Sales and marketing software,17
+Microsoft Exchange,Electronic mail software,17
+NetSuite ERP,Enterprise resource planning ERP software,17
+Productivity software,Project management software,17
+LangChain,Object or component oriented development software,16
+Video editing software,Video creation and editing software,16
+Data analysis software,Analytical or scientific software,15
+HEC-RAS,Analytical or scientific software,15
+HMS,Medical software,15
+McAfee,Transaction security and virus protection software,15
+Siemens NX,Computer aided manufacturing CAM software,15
+Apache Tomcat,Web platform development software,14
+Autodesk Revit,Computer aided design CAD software,14
+Prolog,Development environment software,14
+Version control software,File versioning software,14
+Yardi software,Data base user interface and query software,14
+Apache Airflow,Procedure management software,13
+Microsoft Visual Studio,Development environment software,13
+Oracle PL/SQL,Data base management system software,13
+Data entry software,Data base user interface and query software,12
+IBM DB2,Data base user interface and query software,12
+IBM WebSphere,Cloud-based management software,12
+Nagios,Network monitoring software,12
+Statistical analysis software,Analytical or scientific software,12
+Adobe After Effects,Video creation and editing software,11
+Bentley MicroStation,Computer aided design CAD software,11
+Database management software,Data base management system software,11
+FaceTime,Video conferencing software,11
+Mozilla Firefox,Internet browser software,11
+Objective C,Object or component oriented development software,11
+SAP software,Enterprise resource planning ERP software,11
+Shell script,Operating system software,11
+Adobe Captivate,Computer based training software,10
+Adobe Premiere Pro,Video creation and editing software,10
+Atlassian JIRA,Content workflow software,10
+Business software applications,Office suite software,10
+Jenkins CI,Enterprise application integration software,10
+SAP Concur,Accounting software,10
+eMASS,Risk management data and analysis software,10
+HEC-HMS,Analytical or scientific software,9
+Maintenance management software,Facilities management software,9
+Order management software,Procurement software,9
+Social media sites,Web page creation and editing software,9
+SystemVerilog,Development environment software,9
+Tcpdump,Network monitoring software,9
+ADO.NET,Data base management system software,8
+Ab Initio,Enterprise resource planning ERP software,8
+Bing Ads,Sales and marketing software,8
+Help desk software,Helpdesk or call center software,8
+Online databases,Data base user interface and query software,8
+Adobe FrameMaker,Desktop publishing software,7
+Data acquisition software,Analytical or scientific software,7
+Data visualization software,Analytical or scientific software,7
+Eiffel,Object or component oriented development software,7
+G-code,Object or component oriented development software,7
+Mapping software,Map creation software,7
+Microsoft Power Automate,Enterprise application integration software,7
+Oracle Hyperion,Enterprise resource planning ERP software,7
+Amazon Kinesis,Data base management system software,6
+Autodesk AutoCAD,Computer aided design CAD software,6
+Esri ArcGIS,Geographic information system,6
+Hugging Face,Development environment software,6
+Human resource information system (HRIS),Human resources software,6
+Lumion,Computer aided design CAD software,6
+Microsoft Dynamics AX,Enterprise resource planning ERP software,6
+Oracle Java,Object or component oriented development software,6
+PVsyst,Analytical or scientific software,6
+Procore software,Analytical or scientific software,6
+Tenable Nessus,Cloud-based protection or security software,6
+Apache Cassandra,Data base management system software,5
+Apache Hadoop,Data base management system software,5
+Apple iOS,Operating system software,5
+Cost estimating software,Financial analysis software,5
+DaVinci Resolve,Video creation and editing software,5
+Loom,Video creation and editing software,5
+Microsoft Team Foundation Server,Project management software,5
+Nmap,Transaction security and virus protection software,5
+Optimization software,Analytical or scientific software,5
+Purchasing software,Procurement software,5
+Snort,Network monitoring software,5
+Solidity,Development environment software,5
+Adobe Dreamweaver,Web page creation and editing software,4
+Amazon Redshift,Data base user interface and query software,4
+Bookkeeping software,Accounting software,4
+Budgeting software,Accounting software,4
+Debugging software,Program testing software,4
+Graphics software,Graphics or photo imaging software,4
+Oracle Eloqua,Customer relationship management CRM software,4
+QGIS,Geographic information system,4
+Software libraries,Development environment software,4
+Apache Struts,Web platform development software,3
+Atlassian Confluence,Project management software,3
+Cisco Webex,Video conferencing software,3
+ESRI software,Geographic information system,3
+Email software,Electronic mail software,3
+Ext JS,Web platform development software,3
+Financial accounting software,Accounting software,3
+Fund accounting software,Accounting software,3
+Google Classroom,Project management software,3
+HCSS HeavyJob,Project management software,3
+IBM WebSphere MQ,Cloud-based management software,3
+Inventory control software,Inventory management software,3
+Jupyter Notebook,Object or component oriented development software,3
+KornShell,Operating system software,3
+Microsoft Dynamics GP,Enterprise resource planning ERP software,3
+Moodle,Computer based training software,3
+National Instruments LabVIEW,Development environment software,3
+OpenRoads Designer,Computer aided design CAD software,3
+Operational databases,Data base user interface and query software,3
+Oracle Fusion Middleware,Enterprise application integration software,3
+Red Hat OpenShift,Application server software,3
+Rockwell RSLogix,Program testing software,3
+Salesforce software,Customer relationship management CRM software,3
+Splunk Enterprise,Cloud-based management software,3
+Timekeeping software,Time accounting software,3
+Adobe Creative Cloud software,Graphics or photo imaging software,2
+Ansible software,Expert system software,2
+Applicant tracking software,Human resources software,2
+Audacity,Music or sound editing software,2
+Calibration software,Analytical or scientific software,2
+ESRI ArcGIS software,Geographic information system,2
+Google Earth Pro,Geographic information system,2
+HCSS HeavyBid,Project management software,2
+Metasploit,Transaction security and virus protection software,2
+Microsoft Edge,Internet browser software,2
+Microsoft PowerShell,Development environment software,2
+Oracle Fusion Applications,Enterprise resource planning ERP software,2
+Oracle JD Edwards EnterpriseOne,Enterprise resource planning ERP software,2
+Oracle PeopleSoft,Enterprise resource planning ERP software,2
+Oracle SQL Developer,Development environment software,2
+Oracle Solaris,Operating system software,2
+Oracle WebLogic Server,Application server software,2
+Pascal,Development environment software,2
+Quicken,Accounting software,2
+SAP Business Objects,Enterprise resource planning ERP software,2
+Siemens Teamcenter,Project management software,2
+Snakemake,Analytical or scientific software,2
+Transact-SQL,Data base user interface and query software,2
+Access management software,Access software,1
+Act!,Customer relationship management CRM software,1
+Adobe Audition,Music or sound editing software,1
+Adobe ColdFusion,Web platform development software,1
+Amazon DynamoDB,Data base management system software,1
+Apache HBase,Data base management system software,1
+Apache HTTP Server,Portal server software,1
+Apache Maven,Development environment software,1
+Apache Solr,Data base management system software,1
+Apple macOS,Operating system software,1
+Atlassian Bitbucket,Application server software,1
+Autodesk AutoCAD Civil 3D,Computer aided design CAD software,1
+Backbone.js,Web platform development software,1
+Cerner Millennium,Medical software,1
+Cost accounting software,Accounting software,1
+Dassault Systemes Abaqus,Analytical or scientific software,1
+Dassault Systemes CATIA,Computer aided design CAD software,1
+Deployment software,Configuration management software,1
+Eclipse IDE,Development environment software,1
+Embarcadero Delphi,Object or component oriented development software,1
+Enterprise JavaBeans,Web platform development software,1
+Epic Practice Management,Medical software,1
+Epic Systems,Medical software,1
+Evernote,Word processing software,1
+FileMaker Pro,Data base user interface and query software,1
+Firewall software,Network security and virtual private network VPN equipment software,1
+Google Workspace software,Office suite software,1
+Hibernate ORM,Object oriented data base management software,1
+IBM Middleware,Transaction server software,1
+IBM Rational ClearQuest,Development environment software,1
+Image analysis software,Analytical or scientific software,1
+Intuit QuickBooks,Accounting software,1
+Inventory control system software,Inventory management software,1
+Job costing software,Accounting software,1
+Kali Linux,Program testing software,1
+Laboratory information system LIS,Medical software,1
+Microsoft ASP.NET,Web platform development software,1
+Microsoft ASP.NET Core MVC,Web platform development software,1
+Microsoft Azure Data Factory,Cloud-based management software,1
+Microsoft Publisher,Desktop publishing software,1
+Microsoft Visual Basic,Development environment software,1
+OrCAD Capture,Computer aided design CAD software,1
+Oracle HRIS,Human resources software,1
+Oracle Reports,Data base reporting software,1
+PTC Creo Parametric,Computer aided design CAD software,1
+PTV Vissim,Analytical or scientific software,1
+ParentSquare,Desktop communications software,1
+Patient management software,Medical software,1
+Qualtrics Insight,Project management software,1
+QuarkXPress,Desktop publishing software,1
+Requirements management software,Requirements analysis and system architecture software,1
+Sage 50 Accounting,Accounting software,1
+Salesforce Visualforce,Graphical user interface development software,1
+Social media software,Web page creation and editing software,1
+Warehouse management system WMS,Materials requirements planning logistics and supply chain software,1
+Zemax,Computer aided design CAD software,1
+dBASE,Data base user interface and query software,1

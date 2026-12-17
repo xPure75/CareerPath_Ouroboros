@@ -1,12 +1,302 @@
 role,postings
-Data Analyst,259
-Business Analyst,210
-Data Engineer,189
-Data Scientist,110
-Analytics Analyst,51
-Business Systems Analyst,40
-ETL Developer,40
-Big Data Engineer,37
-Research Data Scientist,33
-Data Ninja,24
-ML Scientist,22
+Registered Nurses,2664
+Software Developers,2248
+Retail Salespersons,1718
+"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",1549
+Accountants and Auditors,1194
+Purchasing Managers,1174
+Project Management Specialists,1159
+Sales Managers,1023
+Producers and Directors,991
+General and Operations Managers,978
+Customer Service Representatives,867
+Financial Managers,864
+Industrial Engineers,846
+Marketing Managers,798
+Nursing Assistants,796
+Human Resources Specialists,770
+"Laborers and Freight, Stock, and Material Movers, Hand",769
+Licensed Practical and Licensed Vocational Nurses,757
+First-Line Supervisors of Retail Sales Workers,732
+Lawyers,660
+"Purchasing Agents, Except Wholesale, Retail, and Farm Products",634
+Market Research Analysts and Marketing Specialists,623
+Computer Systems Analysts,565
+"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",551
+Data Scientists,503
+Computer User Support Specialists,501
+Financial and Investment Analysts,490
+Management Analysts,488
+Electrical Engineers,470
+"Maintenance and Repair Workers, General",469
+Advertising and Promotions Managers,468
+"Bookkeeping, Accounting, and Auditing Clerks",433
+Medical Assistants,407
+Database Architects,404
+Executive Secretaries and Executive Administrative Assistants,399
+Computer Network Architects,396
+Construction Managers,396
+Physical Therapists,395
+Mechanical Engineers,374
+Receptionists and Information Clerks,355
+Web Developers,351
+Information Technology Project Managers,348
+Paralegals and Legal Assistants,336
+Software Quality Assurance Analysts and Testers,325
+Treasurers and Controllers,322
+Logistics Engineers,317
+Chief Executives,315
+First-Line Supervisors of Office and Administrative Support Workers,307
+Network and Computer Systems Administrators,297
+Civil Engineers,289
+"Production, Planning, and Expediting Clerks",286
+Medical and Health Services Managers,283
+"Physicians, All Other",263
+Graphic Designers,262
+Heavy and Tractor-Trailer Truck Drivers,258
+Light Truck Drivers,256
+Radiologic Technologists and Technicians,251
+Personal Financial Advisors,244
+Tellers,242
+Patient Representatives,237
+Information Security Analysts,234
+Database Administrators,232
+Cost Estimators,222
+Computer and Information Research Scientists,220
+First-Line Supervisors of Production and Operating Workers,219
+Wind Energy Development Managers,218
+Human Resources Managers,217
+Administrative Services Managers,216
+Merchandise Displayers and Window Trimmers,216
+"Cooks, Restaurant",215
+Team Assemblers,213
+Nurse Practitioners,204
+"Social Workers, All Other",203
+Architectural and Engineering Managers,200
+Maids and Housekeeping Cleaners,200
+Loan Officers,199
+"Property, Real Estate, and Community Association Managers",198
+Electro-Mechanical and Mechatronics Technologists and Technicians,196
+Payroll and Timekeeping Clerks,194
+Logisticians,189
+Insurance Sales Agents,187
+Manufacturing Engineers,187
+Computer Network Support Specialists,183
+Mental Health Counselors,182
+Industrial Production Managers,179
+Psychiatric Technicians,177
+Computer Programmers,172
+Public Relations Managers,170
+"Transportation, Storage, and Distribution Managers",168
+Phlebotomists,167
+Home Health Aides,166
+Quality Control Analysts,166
+Physician Assistants,164
+Occupational Therapists,163
+Food Service Managers,161
+Healthcare Social Workers,160
+"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",160
+"Managers, All Other",160
+Operations Research Analysts,159
+Cashiers,157
+Security Guards,156
+"First-Line Supervisors of Mechanics, Installers, and Repairers",153
+"Shipping, Receiving, and Inventory Clerks",153
+Speech-Language Pathologists,153
+Industrial Engineering Technologists and Technicians,152
+Physical Therapist Assistants,152
+Clinical and Counseling Psychologists,147
+"Securities, Commodities, and Financial Services Sales Agents",146
+Automotive Service Technicians and Mechanics,145
+"Business Operations Specialists, All Other",143
+Medical and Clinical Laboratory Technicians,143
+Occupational Health and Safety Specialists,139
+Business Intelligence Analysts,137
+Writers and Authors,134
+Billing and Posting Clerks,133
+"Child, Family, and School Social Workers",131
+Computer and Information Systems Managers,130
+Facilities Managers,130
+Real Estate Sales Agents,130
+Audio and Video Technicians,129
+"Claims Adjusters, Examiners, and Investigators",126
+Pharmacy Technicians,126
+Chefs and Head Cooks,125
+Public Relations Specialists,123
+Bus and Truck Mechanics and Diesel Engine Specialists,121
+"Tax Examiners and Collectors, and Revenue Agents",120
+Veterinary Technologists and Technicians,116
+"Architects, Except Landscape and Naval",114
+Biological Technicians,114
+Food Preparation Workers,112
+Stockers and Order Fillers,112
+Compliance Officers,111
+Dental Hygienists,110
+Respiratory Therapists,109
+Technical Writers,108
+Dental Assistants,106
+"Office Clerks, General",104
+"Dentists, General",101
+Quality Control Systems Managers,99
+Industrial Truck and Tractor Operators,98
+"Hotel, Motel, and Resort Desk Clerks",96
+Pharmacists,94
+"Engineering Technologists and Technicians, Except Drafters, All Other",93
+Fast Food and Counter Workers,93
+Web and Digital Interface Designers,92
+Computer Hardware Engineers,91
+Clinical Research Coordinators,88
+Machinists,88
+"Educational, Guidance, and Career Counselors and Advisors",87
+"Elementary School Teachers, Except Special Education",86
+"Compensation, Benefits, and Job Analysis Specialists",85
+Data Entry Keyers,85
+Medical and Clinical Laboratory Technologists,85
+Electricians,84
+"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",84
+Sales Engineers,83
+Information Security Engineers,82
+Machine Feeders and Offbearers,82
+"Medical Scientists, Except Epidemiologists",82
+Waiters and Waitresses,82
+"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",81
+Medical Records Specialists,80
+Surgical Technologists,80
+"Inspectors, Testers, Sorters, Samplers, and Weighers",77
+Diagnostic Medical Sonographers,76
+Chemical Engineers,75
+Chemists,75
+Veterinarians,75
+Instructional Coordinators,74
+Compliance Managers,73
+Legal Secretaries and Administrative Assistants,72
+Occupational Therapy Assistants,72
+Supply Chain Managers,72
+Brokerage Clerks,71
+"Switchboard Operators, Including Answering Service",71
+Insurance Underwriters,70
+Health Education Specialists,69
+Art Directors,68
+Logistics Analysts,68
+Cardiovascular Technologists and Technicians,67
+Driver/Sales Workers,66
+"Electronics Engineers, Except Computer",66
+Electrical and Electronic Engineering Technologists and Technicians,65
+Orderlies,65
+Animal Caretakers,64
+Regulatory Affairs Specialists,64
+Dietitians and Nutritionists,63
+Search Marketing Strategists,63
+Cleaners of Vehicles and Equipment,62
+Nanotechnology Engineering Technologists and Technicians,61
+Financial Quantitative Analysts,59
+Order Clerks,59
+Training and Development Specialists,59
+Automotive Glass Installers and Repairers,58
+Computer Systems Engineers/Architects,58
+First-Line Supervisors of Food Preparation and Serving Workers,57
+Parts Salespersons,57
+Dishwashers,56
+"Welders, Cutters, Solderers, and Brazers",56
+Medical Secretaries and Administrative Assistants,55
+Bill and Account Collectors,54
+"Education Administrators, Kindergarten through Secondary",54
+First-Line Supervisors of Material-Moving Machine and Vehicle Operators,54
+Mental Health and Substance Abuse Social Workers,54
+"Plumbers, Pipefitters, and Steamfitters",54
+First-Line Supervisors of Construction Trades and Extraction Workers,53
+Penetration Testers,53
+Real Estate Brokers,53
+"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",53
+Magnetic Resonance Imaging Technologists,52
+"Meeting, Convention, and Event Planners",52
+Family Medicine Physicians,51
+Medical Equipment Preparers,51
+Automotive Body and Related Repairers,50
+"Biological Scientists, All Other",50
+"Dispatchers, Except Police, Fire, and Ambulance",49
+Clinical Nurse Specialists,48
+Compensation and Benefits Managers,48
+Private Detectives and Investigators,48
+Validation Engineers,48
+Counter and Rental Clerks,47
+Credit Analysts,47
+Video Game Designers,47
+Demonstrators and Product Promoters,46
+First-Line Supervisors of Housekeeping and Janitorial Workers,46
+Security Managers,46
+Training and Development Managers,46
+Chemical Technicians,45
+Editors,45
+"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",45
+"Human Resources Assistants, Except Payroll and Timekeeping",45
+Interior Designers,45
+Architectural and Civil Drafters,44
+"Insurance Appraisers, Auto Damage",44
+Laundry and Dry-Cleaning Workers,44
+Ophthalmic Medical Technicians,44
+Personal Care Aides,44
+Pest Control Workers,44
+Social and Community Service Managers,44
+Wind Turbine Service Technicians,44
+Data Warehousing Specialists,43
+Baristas,42
+Broadcast Announcers and Radio Disc Jockeys,42
+"Drafters, All Other",42
+Construction and Building Inspectors,41
+Document Management Specialists,41
+Online Merchants,41
+Photonics Technicians,41
+Carpenters,40
+"Environmental Scientists and Specialists, Including Health",40
+"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",40
+Health Informatics Specialists,40
+"Preschool Teachers, Except Special Education",40
+Financial Risk Specialists,39
+Landscaping and Groundskeeping Workers,39
+Bartenders,38
+Coaches and Scouts,38
+"Eligibility Interviewers, Government Programs",38
+Residential Advisors,38
+Geographic Information Systems Technologists and Technicians,37
+Recreation Workers,37
+"Therapists, All Other",37
+Emergency Medical Technicians,36
+"Hairdressers, Hairstylists, and Cosmetologists",36
+Insurance Claims and Policy Processing Clerks,36
+Marriage and Family Therapists,36
+Nuclear Technicians,36
+Optometrists,36
+Procurement Clerks,36
+Security Management Specialists,36
+Surgical Assistants,36
+Fundraisers,35
+Operating Engineers and Other Construction Equipment Operators,35
+Water/Wastewater Engineers,35
+Environmental Engineers,34
+Exercise Trainers and Group Fitness Instructors,34
+Fitness and Wellness Coordinators,34
+"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",34
+Concierges,33
+First-Line Supervisors of Non-Retail Sales Workers,33
+Industrial Machinery Mechanics,33
+Packaging and Filling Machine Operators and Tenders,33
+"Special Education Teachers, Elementary School",33
+Transportation Engineers,33
+Bakers,32
+"Loading and Moving Machine Operators, Underground Mining",32
+Actuaries,31
+Business Continuity Planners,31
+Postal Service Clerks,31
+Social and Human Service Assistants,31
+Transportation Planners,31
+Baggage Porters and Bellhops,30
+Butchers and Meat Cutters,30
+"Control and Valve Installers and Repairers, Except Mechanical Door",30
+"Entertainment and Recreation Managers, Except Gambling",30
+"Health Technologists and Technicians, All Other",30
+Lodging Managers,30
+"Opticians, Dispensing",30
+Orthoptists,30
+Radiation Therapists,30
+Special Effects Artists and Animators,30
